@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteca Espírita — Temas Espíritas para o Dia a Dia.</title>
+<meta name="description" content="E-books espíritas gratuitos para ler e baixar, sem cadastro.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,"Times New Roman",serif;background:#f4f1e6;color:#22343a;line-height:1.6}
+header{background:linear-gradient(160deg,#123c42,#1d5a5e);color:#f7f2df;padding:38px 20px 32px;text-align:center;border-bottom:5px solid #c9a227}
+header .colecao{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;letter-spacing:2.5px;font-size:13px;color:#e5c766;text-transform:uppercase}
+header h1{font-size:38px;line-height:1.15;font-weight:600;margin:12px 0 10px}
+header p{font-size:18px;max-width:620px;margin:0 auto}
+main{max-width:760px;margin:0 auto;padding:22px 16px 34px}
+.instrucao{background:#fffdf4;border:1.5px solid #d9c37a;border-radius:14px;padding:14px 18px;text-align:center;font-size:16px;margin-bottom:22px}
+.cartao{background:#fffdf8;border:1.5px solid #ddd2ae;border-radius:20px;padding:22px;margin-bottom:22px;display:flex;gap:24px;box-shadow:0 3px 14px rgba(18,60,66,.08)}
+.cartao img{width:170px;height:auto;border-radius:8px;align-self:flex-start;box-shadow:0 2px 10px rgba(18,60,66,.25)}
+.vol{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;letter-spacing:2px;color:#9a7b14;font-size:13px;text-transform:uppercase}
+.cartao h2{font-size:28px;line-height:1.2;color:#123c42;margin:6px 0 8px;font-weight:600}
+.cartao .desc{font-size:17px;text-align:justify}
+.paginas{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;color:#9a7b14;font-size:13px;letter-spacing:1px;margin:12px 0 16px;text-transform:uppercase}
+.botoes{display:flex;flex-direction:column;gap:11px}
+.botoes a{display:block;text-align:center;text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:17px;line-height:1.3;padding:15px 14px;border-radius:999px}
+.ler{background:#17565c;color:#fff}
+.baixar{background:#fffdf4;color:#17565c;border:2px solid #17565c}
+.nota-leitura{font-size:15px;text-align:center;color:#4c5b60;margin-top:2px}
+
+.indice{background:#fffdf8;border:1.5px solid #ddd2ae;border-radius:20px;padding:20px;margin-bottom:22px;box-shadow:0 3px 14px rgba(18,60,66,.08)}
+.indice h2{font-size:26px;line-height:1.2;color:#123c42;margin-bottom:6px;font-weight:600}
+.indice .ajuda{font-size:16px;text-align:justify;margin-bottom:14px}
+.indice label{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:15px;color:#123c42;margin-bottom:7px}
+.indice input{width:100%;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:18px;line-height:1.3;color:#22343a;background:#fffdf4;border:2px solid #17565c;border-radius:14px;padding:15px 16px;outline:none}
+.indice input:focus{border-color:#c9a227;box-shadow:0 0 0 3px rgba(201,162,39,.25)}
+.assuntos{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 4px}
+.assuntos button,.assuntos .em-breve{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:15px;line-height:1.25;border-radius:999px;padding:11px 15px}
+.assuntos button{background:#fffdf4;color:#17565c;border:2px solid #17565c;cursor:pointer}
+.assuntos button.ativo{background:#17565c;color:#fff}
+.assuntos .em-breve{background:#f4f1e6;color:#7a6a35;border:1.5px dashed #c9b978}
+.indice h3{font-size:19px;color:#123c42;margin:18px 0 7px;font-weight:600}
+.lista-assuntos{list-style:none}
+.lista-assuntos li{border-top:1px solid #e7ddba;padding:9px 2px;font-size:17px}
+.lista-assuntos a{color:#17565c;font-weight:700;text-decoration:none}
+.lista-assuntos a:hover,.lista-assuntos a:focus{text-decoration:underline}
+.sem-resultado{background:#fffdf4;border:1.5px solid #d9c37a;border-radius:14px;padding:14px 16px;text-align:center;font-size:16px;margin-bottom:22px}
+.cartao.oculto{display:none}
+footer{text-align:center;font-size:15px;color:#5c6a6e;padding:0 18px 32px}
+@media(orientation:landscape) and (max-height:600px){
+  header{padding:24px 20px 20px}
+  header h1{font-size:32px}
+  main{max-width:880px}
+  .cartao img{width:150px}
+}
+@media(max-width:560px){
+  header h1{font-size:32px}
+  header p{font-size:17px}
+  .cartao{flex-direction:column;padding:20px 18px}
+  .cartao img{width:190px;margin:0 auto}
+  .cartao h2{text-align:center}
+  .vol,.paginas{text-align:center}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="colecao">Temas Espíritas para o Dia a Dia.</div>
+<h1>Biblioteca Espírita.</h1>
+<p>E-books gratuitos para estudar, refletir e compreender melhor os ensinamentos do Espiritismo, levando conhecimento, consolo e aprendizado para o dia a dia.</p>
+</header>
+<main>
+<p class="instrucao">Toque em <strong>Ler agora.</strong> para ler aqui mesmo, sem baixar nada.<br>Depois, toque em <strong>Virar para ler deitado.</strong> e deite o celular.<br>A página do livro aparece na barra da leitura e marcada no texto, para você anotar.<br>Para guardar o livro no celular, toque em <strong>Baixar PDF grátis.</strong></p>
+
+
+<!-- Índice de assuntos.
+     Como acrescentar o próximo livro aprovado:
+     1. Copie um cartão de livro e troque capa, título, descrição, páginas e links.
+     2. No cartão novo, preencha data-assuntos com o assunto principal, sem acento e em minúsculas, por exemplo data-assuntos="perdao".
+     3. Preencha data-busca com palavras simples e sinônimos que a pessoa comum procuraria, também sem acento.
+     4. Acrescente um botão de assunto igual aos outros, com data-assunto igual ao data-assuntos do cartão.
+     5. Acrescente o assunto na lista em ordem alfabética, ligando para o id do cartão novo.
+     6. Atualize a versão dos links internos, por exemplo de ?v=11 para ?v=13, para o celular buscar a página nova. -->
+<section class="indice" aria-labelledby="titulo-indice">
+<h2 id="titulo-indice">Índice de assuntos.</h2>
+<p class="ajuda">Escreva uma palavra ou toque em um assunto para ver somente os livros daquele tema.</p>
+<label for="busca-assunto">Procurar assunto.</label>
+<input id="busca-assunto" type="search" placeholder="Ex.: sofrimento, perdão, doença, saudade." autocomplete="off">
+<div class="assuntos" aria-label="Assuntos da biblioteca.">
+<button type="button" class="ativo" data-assunto="todos" aria-pressed="true">Todos os assuntos.</button>
+<button type="button" data-assunto="sofrimento" aria-pressed="false">Sofrimento.</button>
+<button type="button" data-assunto="perdao" aria-pressed="false">Perdão.</button>
+<button type="button" data-assunto="doenca" aria-pressed="false">Doença.</button>
+<button type="button" data-assunto="luto-e-saudade" aria-pressed="false">Luto e saudade.</button>
+<button type="button" data-assunto="prece-e-evangelho-no-lar" aria-pressed="false">Prece e Evangelho no Lar.</button>
+<button type="button" data-assunto="mediunidade" aria-pressed="false">Mediunidade.</button>
+<button type="button" data-assunto="gravidez" aria-pressed="false">Gravidez.</button>
+</div>
+<h3>Assuntos em ordem alfabética.</h3>
+<ul class="lista-assuntos">
+<li><a href="#livro-por-que-eu-adoeci" data-indice="doenca">Doença.</a> Por que eu adoeci?</li>
+<li><a href="#livro-e-se-a-gravidez-nao-for-como-eu-sonhei" data-indice="gravidez">Gravidez.</a> E se a gravidez não for como eu sonhei?</li>
+<li><a href="#livro-e-agora-como-viver-com-essa-saudade" data-indice="luto-e-saudade">Luto e saudade.</a> E agora, como viver com essa saudade?</li>
+<li><a href="#livro-e-se-eu-for-medium" data-indice="mediunidade">Mediunidade.</a> E se eu for médium?</li>
+<li><a href="#livro-e-se-eu-nao-conseguir-perdoar" data-indice="perdao">Perdão.</a> E se eu não conseguir perdoar?</li>
+<li><a href="#livro-e-se-eu-nao-souber-rezar" data-indice="prece-e-evangelho-no-lar">Prece e Evangelho no Lar.</a> E se eu não souber rezar?</li>
+<li><a href="#livro-por-que-pessoas-boas-sofrem" data-indice="sofrimento">Sofrimento.</a> Por que pessoas boas sofrem?</li>
+</ul>
+</section>
+<p class="sem-resultado" id="sem-resultado" hidden>Não encontrei livro com essa palavra ainda. Tente outra palavra ou toque em <strong>Todos os assuntos.</strong> para ver os livros disponíveis.</p>
+
+<!-- Novos e-books da coleção entram aqui, um cartão para cada livro, seguindo este mesmo modelo. -->
+<section class="cartao" id="livro-por-que-pessoas-boas-sofrem" data-assuntos="sofrimento" data-busca="sofrimento dor prova provas justica divina consolo esperanca pessoa boa pessoas boas sofrem doenca perda dificuldade fe deus">
+<img src="capas/capa-por-que-pessoas-boas-sofrem.jpg" alt="Capa do e-book Por que pessoas boas sofrem?">
+<div>
+<div class="vol">Temas Espíritas para o Dia a Dia.</div>
+<h2>Por que pessoas boas sofrem?</h2>
+<p class="desc">Uma conversa acolhedora sobre o sofrimento, as provas e a justiça divina à luz do Espiritismo, para quem já se perguntou por que uma pessoa boa também sofre. Sem culpar quem sofre, sem prometer resposta pronta para o caso de ninguém e sem substituir tratamento ou ajuda.</p>
+<p class="paginas">21 páginas · PDF gratuito.</p>
+<div class="botoes">
+<a class="ler" href="ler-por-que-pessoas-boas-sofrem.html?v=13">Ler agora.</a>
+<a class="baixar" href="pdfs/por-que-pessoas-boas-sofrem.pdf" download>Baixar PDF grátis.</a>
+</div>
+<p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
+</div>
+</section>
+<section class="cartao" id="livro-e-se-eu-nao-conseguir-perdoar" data-assuntos="perdao" data-busca="perdao perdoar magoa reconciliacao rancor odio culpa autoperdao ofensa inimigo indulgencia misericordia justica reparacao liberdade interior">
+<img src="capas/capa-e-se-eu-nao-conseguir-perdoar.jpg" alt="Capa do e-book E se eu não conseguir perdoar?">
+<div>
+<div class="vol">Temas Espíritas para o Dia a Dia.</div>
+<h2>E se eu não conseguir perdoar?</h2>
+<p class="desc">Uma conversa sobre mágoa e perdão, sem fingir que não doeu, sem aprovar o mal e sem obrigação de voltar a conviver com quem continua machucando. Para quem quer soltar o peso por dentro, sem abrir mão de justiça, proteção ou reparação.</p>
+<p class="paginas">22 páginas · PDF gratuito.</p>
+<div class="botoes">
+<a class="ler" href="ler-e-se-eu-nao-conseguir-perdoar.html?v=13">Ler agora.</a>
+<a class="baixar" href="pdfs/e-se-eu-nao-conseguir-perdoar.pdf" download>Baixar PDF grátis.</a>
+</div>
+<p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
+</div>
+</section>
+<section class="cartao" id="livro-por-que-eu-adoeci" data-assuntos="doenca" data-busca="doenca adoeci diagnostico tratamento exame remedio hospital dor fe esperanca resignacao cura medico saude depressao ansiedade cuidado">
+<img src="capas/capa-por-que-eu-adoeci.jpg" alt="Capa do e-book Por que eu adoeci?">
+<div>
+<div class="vol">Temas Espíritas para o Dia a Dia.</div>
+<h2>Por que eu adoeci?</h2>
+<p class="desc">Uma conversa acolhedora sobre diagnóstico, tratamento, espera e cansaço, sem tratar doença como castigo ou prova de culpa. A fé sustenta por dentro, sem substituir médico, remédio, exame ou ajuda profissional.</p>
+<p class="paginas">20 páginas · PDF gratuito.</p>
+<div class="botoes">
+<a class="ler" href="ler-por-que-eu-adoeci.html?v=13">Ler agora.</a>
+<a class="baixar" href="pdfs/por-que-eu-adoeci.pdf" download>Baixar PDF grátis.</a>
+</div>
+<p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
+</div>
+</section>
+<section class="cartao" id="livro-e-agora-como-viver-com-essa-saudade" data-assuntos="luto-e-saudade" data-busca="luto saudade perda morte reencontro amor que continua consolo esperanca prece falecido partida chorar lembranca">
+<img src="capas/capa-e-agora-como-viver-com-essa-saudade.jpg" alt="Capa do e-book E agora, como viver com essa saudade?">
+<div>
+<div class="vol">Temas Espíritas para o Dia a Dia.</div>
+<h2>E agora, como viver com essa saudade?</h2>
+<p class="desc">Uma conversa para quem ficou, sobre saudade, amor que continua e esperança de reencontro. Sem pressa para superar, sem medir a fé pelas lágrimas e sem promessa de mensagem, sonho ou sinal de quem partiu.</p>
+<p class="paginas">17 páginas · PDF gratuito.</p>
+<div class="botoes">
+<a class="ler" href="ler-e-agora-como-viver-com-essa-saudade.html?v=13">Ler agora.</a>
+<a class="baixar" href="pdfs/e-agora-como-viver-com-essa-saudade.pdf" download>Baixar PDF grátis.</a>
+</div>
+<p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
+</div>
+</section>
+<section class="cartao" id="livro-e-se-eu-nao-souber-rezar" data-assuntos="prece-e-evangelho-no-lar" data-busca="prece rezar oracao evangelho no lar casa familia paz agradecer pedir louvar vibracao leitura em casa">
+<img src="capas/capa-e-se-eu-nao-souber-rezar.jpg" alt="Capa do e-book E se eu não souber rezar?">
+<div>
+<div class="vol">Temas Espíritas para o Dia a Dia.</div>
+<h2>E se eu não souber rezar?</h2>
+<p class="desc">Uma conversa simples sobre rezar com as próprias palavras e fazer o Evangelho no Lar respeitando quem mora na casa. Sem fórmula mágica, sem promessa de resultado e sem transformar um momento de paz em obrigação.</p>
+<p class="paginas">22 páginas · PDF gratuito.</p>
+<div class="botoes">
+<a class="ler" href="ler-e-se-eu-nao-souber-rezar.html?v=13">Ler agora.</a>
+<a class="baixar" href="pdfs/e-se-eu-nao-souber-rezar.pdf" download>Baixar PDF grátis.</a>
+</div>
+<p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
+</div>
+</section>
+<section class="cartao" id="livro-e-se-eu-for-medium" data-assuntos="mediunidade" data-busca="medium mediunidade sensibilidade desenvolvimento mediunico faculdade sonho intuicao animismo obsessao estudo equilibrio mensagem">
+<img src="capas/capa-e-se-eu-for-medium.jpg" alt="Capa do e-book E se eu for médium?">
+<div>
+<div class="vol">Temas Espíritas para o Dia a Dia.</div>
+<h2>E se eu for médium?</h2>
+<p class="desc">Uma conversa sobre sensibilidade, estudo e equilíbrio, sem diagnosticar ninguém e sem ensinar exercício para desenvolver faculdade sozinho. Mediunidade não é privilégio, obrigação ou mercadoria, e saúde e vida comum continuam em primeiro lugar.</p>
+<p class="paginas">23 páginas · PDF gratuito.</p>
+<div class="botoes">
+<a class="ler" href="ler-e-se-eu-for-medium.html?v=13">Ler agora.</a>
+<a class="baixar" href="pdfs/e-se-eu-for-medium.pdf" download>Baixar PDF grátis.</a>
+</div>
+<p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
+</div>
+</section>
+<section class="cartao" id="livro-e-se-a-gravidez-nao-for-como-eu-sonhei" data-assuntos="gravidez" data-busca="gravidez gestante gestacao risco gemeos gemeas in vitro fertilizacao bebe maternidade pre-natal prenatal mae pai familia infertilidade reproducao assistida embriao adocao perda gestacional">
+<img src="capas/capa-e-se-a-gravidez-nao-for-como-eu-sonhei.jpg" alt="Capa do e-book E se a gravidez não for como eu sonhei?">
+<div>
+<div class="vol">Temas Espíritas para o Dia a Dia.</div>
+<h2>E se a gravidez não for como eu sonhei?</h2>
+<p class="desc">Uma conversa acolhedora sobre gravidez de risco, gêmeos e fertilização in vitro à luz do Espiritismo, para atravessar medo, espera e tratamento sem transformar dificuldade em culpa. A fé sustenta por dentro, sem substituir pré-natal, exame, remédio ou acompanhamento médico.</p>
+<p class="paginas">18 páginas · PDF gratuito.</p>
+<div class="botoes">
+<a class="ler" href="ler-e-se-a-gravidez-nao-for-como-eu-sonhei.html?v=13">Ler agora.</a>
+<a class="baixar" href="pdfs/e-se-a-gravidez-nao-for-como-eu-sonhei.pdf" download>Baixar PDF grátis.</a>
+</div>
+<p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
+</div>
+</section>
+</main>
+<footer>Biblioteca Espírita. Temas Espíritas para o Dia a Dia. Estudos gratuitos para ler, refletir e compartilhar o bem.</footer>
+<script>
+(function () {
+  var isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (!isIOS) return;
+
+  var buttons = Array.prototype.slice.call(document.querySelectorAll("a.baixar"));
+
+  function prepare(button) {
+    if (button._file || button._preparing) return button._preparing;
+    var url = button.getAttribute("href");
+    var name = url.split("/").pop();
+    var original = button.getAttribute("data-label") || button.textContent;
+    button.setAttribute("data-label", original);
+    button._preparing = fetch(url)
+      .then(function (response) {
+        if (!response.ok) throw new Error("download");
+        return response.blob();
+      })
+      .then(function (blob) {
+        button._file = new File([blob], name, { type: "application/pdf" });
+        if (button._waiting) {
+          button._waiting = false;
+          button.textContent = "Toque de novo para salvar.";
+        }
+      })
+      .catch(function () {
+        button._preparing = null;
+        if (button._waiting) {
+          button._waiting = false;
+          button.textContent = original;
+        }
+      });
+    return button._preparing;
+  }
+
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          prepare(entry.target);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "300px" });
+    buttons.forEach(function (button) { observer.observe(button); });
+  } else {
+    buttons.forEach(prepare);
+  }
+
+  buttons.forEach(function (button) {
+    button.addEventListener("click", function (event) {
+      var file = button._file;
+      if (file && navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
+        event.preventDefault();
+        button.textContent = button.getAttribute("data-label") || button.textContent;
+        navigator.share({ files: [file] }).catch(function () {});
+        return;
+      }
+      if (!file) {
+        event.preventDefault();
+        button._waiting = true;
+        button.textContent = "Preparando o PDF…";
+        prepare(button);
+      }
+      // Sem suporte a compartilhar arquivo, o link abre o PDF normalmente.
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var campo = document.getElementById("busca-assunto");
+  var cartoes = Array.prototype.slice.call(document.querySelectorAll(".cartao[data-assuntos]"));
+  var botoes = Array.prototype.slice.call(document.querySelectorAll(".assuntos button[data-assunto]"));
+  var semResultado = document.getElementById("sem-resultado");
+  var assuntoAtual = "todos";
+
+  function normalizar(texto) {
+    return (texto || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+  }
+
+  function aplicarFiltro() {
+    var termo = normalizar(campo.value);
+    var visiveis = 0;
+    cartoes.forEach(function (cartao) {
+      var assuntos = normalizar(cartao.getAttribute("data-assuntos")).split(/\s+/);
+      var textoBusca = normalizar(
+        cartao.getAttribute("data-busca") + " " + cartao.textContent
+      );
+      var combinaAssunto = assuntoAtual === "todos" || assuntos.indexOf(assuntoAtual) !== -1;
+      var combinaTermo = !termo || textoBusca.indexOf(termo) !== -1;
+      var mostrar = combinaAssunto && combinaTermo;
+      cartao.classList.toggle("oculto", !mostrar);
+      if (mostrar) visiveis += 1;
+    });
+    semResultado.hidden = visiveis !== 0;
+  }
+
+  function escolherAssunto(assunto) {
+    campo.value = "";
+    assuntoAtual = assunto;
+    botoes.forEach(function (botao) {
+      var ativo = botao.getAttribute("data-assunto") === assunto;
+      botao.classList.toggle("ativo", ativo);
+      botao.setAttribute("aria-pressed", ativo ? "true" : "false");
+    });
+    aplicarFiltro();
+  }
+
+  campo.addEventListener("input", aplicarFiltro);
+  botoes.forEach(function (botao) {
+    botao.addEventListener("click", function () {
+      escolherAssunto(botao.getAttribute("data-assunto"));
+    });
+  });
+  Array.prototype.slice.call(document.querySelectorAll("[data-indice]")).forEach(function (link) {
+    link.addEventListener("click", function () {
+      campo.value = "";
+      escolherAssunto(link.getAttribute("data-indice"));
+    });
+  });
+  aplicarFiltro();
+})();
+</script>
+</body>
+</html>
