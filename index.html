@@ -24,6 +24,10 @@ main{max-width:760px;margin:0 auto;padding:22px 16px 34px}
 .botoes a{display:block;text-align:center;text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:17px;line-height:1.3;padding:15px 14px;border-radius:999px}
 .ler{background:#17565c;color:#fff}
 .baixar{background:#fffdf4;color:#17565c;border:2px solid #17565c}
+.botoes button.ouvir{display:block;width:100%;text-align:center;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:17px;line-height:1.3;padding:15px 14px;border-radius:999px;background:#c9a227;color:#123c42;border:2px solid #c9a227;cursor:pointer}
+.player-audiolivro{background:#fffdf4;border:1.5px solid #d9c37a;border-radius:14px;padding:14px;margin-top:2px}
+.player-audiolivro p{font-size:15px;text-align:center;color:#4c5b60;margin-bottom:10px}
+.player-audiolivro audio{width:100%;display:block}
 .nota-leitura{font-size:15px;text-align:center;color:#4c5b60;margin-top:2px}
 
 .indice{background:#fffdf8;border:1.5px solid #ddd2ae;border-radius:20px;padding:20px;margin-bottom:22px;box-shadow:0 3px 14px rgba(18,60,66,.08)}
@@ -78,7 +82,7 @@ footer{text-align:center;font-size:15px;color:#5c6a6e;padding:0 18px 32px}
      3. Preencha data-busca com palavras simples e sinônimos que a pessoa comum procuraria, também sem acento.
      4. Acrescente um botão de assunto igual aos outros, com data-assunto igual ao data-assuntos do cartão.
      5. Acrescente o assunto na lista em ordem alfabética, ligando para o id do cartão novo.
-     6. Atualize a versão dos links internos, por exemplo de ?v=17 para ?v=17, para o celular buscar a página nova. -->
+     6. Atualize a versão dos links internos, por exemplo de ?v=18 para ?v=18, para o celular buscar a página nova. -->
 <section class="indice" aria-labelledby="titulo-indice">
 <h2 id="titulo-indice">Índice de assuntos.</h2>
 <p class="ajuda">Escreva uma palavra ou toque em um assunto para ver somente os livros daquele tema.</p>
@@ -114,9 +118,17 @@ footer{text-align:center;font-size:15px;color:#5c6a6e;padding:0 18px 32px}
 <div class="vol">Temas Espíritas para o Dia a Dia.</div>
 <h2>Por que pessoas boas sofrem?</h2>
 <p class="desc">Uma conversa acolhedora sobre o sofrimento, as provas e a justiça divina à luz do Espiritismo, para quem já se perguntou por que uma pessoa boa também sofre. Sem culpar quem sofre, sem prometer resposta pronta para o caso de ninguém e sem substituir tratamento ou ajuda.</p>
-<p class="paginas">21 páginas · PDF gratuito.</p>
+<p class="paginas">21 páginas · PDF gratuito · Audiolivro gratuito.</p>
 <div class="botoes">
-<a class="ler" href="ler-por-que-pessoas-boas-sofrem.html?v=17">Ler agora.</a>
+<a class="ler" href="ler-por-que-pessoas-boas-sofrem.html?v=18">Ler agora.</a>
+<button type="button" class="ouvir" id="botao-ouvir-sofrimento" aria-expanded="false" aria-controls="player-sofrimento">Ouvir o audiolivro.</button>
+<div class="player-audiolivro" id="player-sofrimento" hidden>
+<p>Audiolivro completo, cerca de 1 hora. Toque no botão de tocar para ouvir aqui mesmo, sem baixar nada e sem cadastro.</p>
+<audio id="audio-sofrimento" controls preload="none" aria-label="Audiolivro Por que pessoas boas sofrem?, completo, cerca de uma hora. Use o botão de tocar para ouvir e pausar, e a barra de progresso para avançar ou voltar.">
+<source src="audiolivros/por-que-pessoas-boas-sofrem-audiolivro.m4a" type="audio/mp4">
+Seu aparelho não conseguiu tocar o audiolivro aqui. <a href="audiolivros/por-que-pessoas-boas-sofrem-audiolivro.m4a">Toque aqui para abrir o audiolivro.</a>
+</audio>
+</div>
 <a class="baixar" href="pdfs/por-que-pessoas-boas-sofrem.pdf" download>Baixar PDF grátis.</a>
 </div>
 <p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
@@ -130,7 +142,7 @@ footer{text-align:center;font-size:15px;color:#5c6a6e;padding:0 18px 32px}
 <p class="desc">Uma conversa sobre mágoa e perdão, sem fingir que não doeu, sem aprovar o mal e sem obrigação de voltar a conviver com quem continua machucando. Para quem quer soltar o peso por dentro, sem abrir mão de justiça, proteção ou reparação.</p>
 <p class="paginas">21 páginas · PDF gratuito.</p>
 <div class="botoes">
-<a class="ler" href="ler-e-se-eu-nao-conseguir-perdoar.html?v=17">Ler agora.</a>
+<a class="ler" href="ler-e-se-eu-nao-conseguir-perdoar.html?v=18">Ler agora.</a>
 <a class="baixar" href="pdfs/e-se-eu-nao-conseguir-perdoar.pdf" download>Baixar PDF grátis.</a>
 </div>
 <p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
@@ -144,7 +156,7 @@ footer{text-align:center;font-size:15px;color:#5c6a6e;padding:0 18px 32px}
 <p class="desc">Uma conversa acolhedora sobre diagnóstico, tratamento, espera e cansaço, sem tratar doença como castigo ou prova de culpa. A fé sustenta por dentro, sem substituir médico, remédio, exame ou ajuda profissional.</p>
 <p class="paginas">20 páginas · PDF gratuito.</p>
 <div class="botoes">
-<a class="ler" href="ler-por-que-eu-adoeci.html?v=17">Ler agora.</a>
+<a class="ler" href="ler-por-que-eu-adoeci.html?v=18">Ler agora.</a>
 <a class="baixar" href="pdfs/por-que-eu-adoeci.pdf" download>Baixar PDF grátis.</a>
 </div>
 <p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
@@ -158,7 +170,7 @@ footer{text-align:center;font-size:15px;color:#5c6a6e;padding:0 18px 32px}
 <p class="desc">Uma conversa para quem ficou, sobre saudade, amor que continua e esperança de reencontro. Sem pressa para superar, sem medir a fé pelas lágrimas e sem promessa de mensagem, sonho ou sinal de quem partiu.</p>
 <p class="paginas">17 páginas · PDF gratuito.</p>
 <div class="botoes">
-<a class="ler" href="ler-e-agora-como-viver-com-essa-saudade.html?v=17">Ler agora.</a>
+<a class="ler" href="ler-e-agora-como-viver-com-essa-saudade.html?v=18">Ler agora.</a>
 <a class="baixar" href="pdfs/e-agora-como-viver-com-essa-saudade.pdf" download>Baixar PDF grátis.</a>
 </div>
 <p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
@@ -172,7 +184,7 @@ footer{text-align:center;font-size:15px;color:#5c6a6e;padding:0 18px 32px}
 <p class="desc">Uma conversa simples sobre rezar com as próprias palavras e fazer o Evangelho no Lar respeitando quem mora na casa. Sem fórmula mágica, sem promessa de resultado e sem transformar um momento de paz em obrigação.</p>
 <p class="paginas">22 páginas · PDF gratuito.</p>
 <div class="botoes">
-<a class="ler" href="ler-e-se-eu-nao-souber-rezar.html?v=17">Ler agora.</a>
+<a class="ler" href="ler-e-se-eu-nao-souber-rezar.html?v=18">Ler agora.</a>
 <a class="baixar" href="pdfs/e-se-eu-nao-souber-rezar.pdf" download>Baixar PDF grátis.</a>
 </div>
 <p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
@@ -186,7 +198,7 @@ footer{text-align:center;font-size:15px;color:#5c6a6e;padding:0 18px 32px}
 <p class="desc">Uma conversa sobre sensibilidade, estudo e equilíbrio, sem diagnosticar ninguém e sem ensinar exercício para desenvolver faculdade sozinho. Mediunidade não é privilégio, obrigação ou mercadoria, e saúde e vida comum continuam em primeiro lugar.</p>
 <p class="paginas">23 páginas · PDF gratuito.</p>
 <div class="botoes">
-<a class="ler" href="ler-e-se-eu-for-medium.html?v=17">Ler agora.</a>
+<a class="ler" href="ler-e-se-eu-for-medium.html?v=18">Ler agora.</a>
 <a class="baixar" href="pdfs/e-se-eu-for-medium.pdf" download>Baixar PDF grátis.</a>
 </div>
 <p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
@@ -200,7 +212,7 @@ footer{text-align:center;font-size:15px;color:#5c6a6e;padding:0 18px 32px}
 <p class="desc">Uma conversa acolhedora sobre gravidez de risco, gêmeos e fertilização in vitro à luz do Espiritismo, para atravessar medo, espera e tratamento sem transformar dificuldade em culpa. A fé sustenta por dentro, sem substituir pré-natal, exame, remédio ou acompanhamento médico.</p>
 <p class="paginas">19 páginas · PDF gratuito.</p>
 <div class="botoes">
-<a class="ler" href="ler-e-se-a-gravidez-nao-for-como-eu-sonhei.html?v=17">Ler agora.</a>
+<a class="ler" href="ler-e-se-a-gravidez-nao-for-como-eu-sonhei.html?v=18">Ler agora.</a>
 <a class="baixar" href="pdfs/e-se-a-gravidez-nao-for-como-eu-sonhei.pdf" download>Baixar PDF grátis.</a>
 </div>
 <p class="nota-leitura">Na leitura, toque em <strong>Virar para ler deitado.</strong> e deite o celular.</p>
@@ -332,6 +344,28 @@ footer{text-align:center;font-size:15px;color:#5c6a6e;padding:0 18px 32px}
     });
   });
   aplicarFiltro();
+})();
+</script>
+<script>
+(function () {
+  var botao = document.getElementById("botao-ouvir-sofrimento");
+  var player = document.getElementById("player-sofrimento");
+  var audio = document.getElementById("audio-sofrimento");
+  if (!botao || !player || !audio) return;
+  botao.addEventListener("click", function () {
+    var aberto = !player.hidden;
+    if (aberto) {
+      audio.pause();
+      player.hidden = true;
+      botao.setAttribute("aria-expanded", "false");
+      botao.textContent = "Ouvir o audiolivro.";
+    } else {
+      player.hidden = false;
+      botao.setAttribute("aria-expanded", "true");
+      botao.textContent = "Fechar o audiolivro.";
+      audio.play().catch(function () {});
+    }
+  });
 })();
 </script>
 </body>
