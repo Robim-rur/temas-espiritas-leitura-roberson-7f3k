@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Suicídio: quem fica e quem vai. — Biblioteca Espírita.</title>
+<meta content="Estudo espírita gratuito para ler na tela, com o celular em pé ou deitado, e baixar em PDF se quiser." name="description"/>
+<style>
+:root{--base:19px;--escala:1;--teal:#123c42;--teal2:#17565c;--dourado:#c9a227;--papel:#fbf8ee;--texto:#22343a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Times New Roman",serif;background:#f4f1e6;color:var(--texto)}
+#progresso{position:fixed;top:0;left:0;height:4px;width:0;background:var(--dourado);z-index:30}
+.barra{position:sticky;top:0;z-index:20;background:rgba(18,60,66,.97);display:flex;align-items:center;gap:8px;padding:10px 12px;flex-wrap:wrap}
+.barra a,.barra button{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:16px;line-height:1.2;border-radius:999px;padding:11px 16px;text-decoration:none;cursor:pointer;border:2px solid transparent}
+.barra .voltar{background:#f7f2df;color:var(--teal)}
+.barra .baixar{background:transparent;color:#f7f2df;border-color:#e5c766;margin-left:auto}
+.barra button{background:#1d5a5e;color:#fff;min-width:52px}
+.capa{background:linear-gradient(160deg,#123c42,#1d5a5e);color:#f7f2df;text-align:center;padding:44px 22px 38px;border-bottom:5px solid var(--dourado)}
+.capa .colecao{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;letter-spacing:2.5px;font-size:13px;color:#e5c766;text-transform:uppercase}
+.capa h1{font-size:40px;line-height:1.15;font-weight:600;margin:14px auto 12px;max-width:760px}
+.capa .subtitulo{font-size:20px;font-style:italic;line-height:1.45;max-width:680px;margin:0 auto}
+.capa .dica{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;margin:22px auto 0;max-width:620px;background:rgba(247,242,223,.12);border:1.5px solid rgba(229,199,102,.65);border-radius:14px;padding:12px 16px}
+main{background:var(--papel);max-width:44rem;margin:0 auto;padding:30px 22px 44px;font-size:calc(var(--base) * var(--escala));line-height:1.65}
+main p{text-align:justify;margin-bottom:1em;hyphens:auto}
+main h2{font-size:1.55em;line-height:1.25;color:var(--teal);font-weight:600;margin:1.5em 0 .65em;padding-bottom:.3em;border-bottom:2px solid #d9c37a}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.22em;line-height:1.3;color:var(--teal2);font-weight:600;margin:1.35em 0 .55em}
+main ul{margin:0 0 1.1em 1.25em}
+main li{text-align:justify;margin-bottom:.55em}
+blockquote{margin:1.15em 0;padding:.95em 1.05em;border-radius:0 14px 14px 0;background:#fffdf4}
+blockquote.citacao{border-left:6px solid var(--teal2)}
+blockquote.parafrase{border-left:6px solid var(--dourado);border-top:1.5px dashed #d9c37a;border-right:1.5px dashed #d9c37a;border-bottom:1.5px dashed #d9c37a}
+blockquote p{margin-bottom:.55em}
+blockquote footer{font-size:.86em;line-height:1.45;color:#5c6a6e;text-align:right}
+ul.referencias{list-style:none;margin-left:0;font-size:.92em;line-height:1.55}
+ul.referencias li{margin-bottom:.8em}
+.fim{text-align:center;padding:26px 20px 40px;font-size:16px;color:#5c6a6e}
+.fim a{display:inline-block;margin:8px 4px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:17px;text-decoration:none;border-radius:999px;padding:14px 20px;background:var(--teal2);color:#fff}
+.fim a.baixar{background:#fffdf4;color:var(--teal2);border:2px solid var(--teal2)}
+#palco{min-height:100vh;min-height:100dvh}
+#leitura{min-height:100vh;min-height:100dvh;background:#f4f1e6}
+.barra .virar{background:#e5c766;color:var(--teal);border-color:#e5c766;flex:1 1 190px}
+body.virado{--base:21px;overflow:hidden;height:100vh;height:100dvh;background:#123c42}
+body.virado #palco{position:fixed;inset:0;overflow:hidden;background:#123c42;z-index:10}
+body.virado #leitura{position:absolute;left:50%;top:50%;width:100vh;width:100dvh;height:100vw;height:100dvw;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;transform:translate(-50%,-50%) rotate(90deg);transform-origin:center center;scrollbar-width:thin}
+body.virado #progresso{display:none}
+body.virado .barra{padding:8px 14px}
+body.virado .capa{padding:30px 28px 28px}
+body.virado .capa h1{font-size:38px}
+body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.6}
+@media (orientation:landscape) and (max-height:600px){
+  :root{--base:21px}
+  .barra{padding:8px 14px}
+  .capa{padding:30px 28px 28px}
+  .capa h1{font-size:38px}
+  main{max-width:56rem;width:96vw;padding:26px 34px 40px;line-height:1.6}
+}
+@media (max-width:420px){
+  .capa h1{font-size:33px}
+  .capa .subtitulo{font-size:18px}
+  main{padding:24px 18px 38px}
+  .barra a,.barra button{font-size:15px;padding:10px 13px}
+}
+
+/* Identificação das páginas do PDF na leitura, para anotação pela página. */
+.barra .pagina-atual{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:800;font-size:15px;line-height:1.2;color:var(--teal);background:#e5c766;border:2px solid #e5c766;border-radius:999px;padding:11px 14px;white-space:nowrap}
+.pagina-marco{display:flex;align-items:center;gap:14px;margin:1.7em 0 1.25em;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;font-weight:800;letter-spacing:.4px;color:var(--teal);text-align:center;scroll-margin-top:150px}
+.pagina-marco::before,.pagina-marco::after{content:"";flex:1;border-top:1.5px solid #d9c37a}
+.pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:6px 14px;white-space:nowrap}
+.capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
+.capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
+main p.continuacao-pagina,main li.continuacao-pagina{margin-top:0}
+/* Marcador no meio de frase/partido entre páginas: respiro curto, sem espaço grande separando a continuação. */
+.pagina-marco.pagina-marco-continuacao{margin:.45em 0}
+main p:has(+ .pagina-marco-continuacao),main li:has(+ .pagina-marco-continuacao),blockquote p:has(+ .pagina-marco-continuacao){margin-bottom:0}
+@media (max-width:600px){
+  .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
+  .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
+  .barra .voltar{grid-area:voltar;justify-self:start}
+  .barra .pagina-atual{grid-area:pagina;justify-self:end;align-self:center;font-size:14px;padding:10px 12px}
+  .barra .virar{grid-area:virar;min-width:0}
+  .barra #menor{grid-area:menor}
+  .barra #maior{grid-area:maior}
+  .barra button{min-width:46px}
+  .barra .baixar{grid-area:baixar;margin-left:0}
+  .barra a,.barra button{display:flex;align-items:center;justify-content:center;line-height:1.25}
+}
+body.virado .barra{display:flex;flex-wrap:wrap}
+@media (orientation:landscape) and (max-height:600px){
+  .barra{display:flex;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<div id="palco">
+<div id="leitura">
+<div id="progresso"></div>
+<nav class="barra">
+<a class="voltar" href="index.html?v=29">Voltar à biblioteca.</a>
+<span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 17.</span>
+<button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
+<button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
+<button aria-label="Aumentar a letra." id="maior" type="button">A+</button>
+<a class="baixar" download="" href="pdfs/suicidio-quem-fica-e-quem-vai.pdf">Baixar PDF grátis.</a>
+</nav>
+<header class="capa">
+<div class="pagina-marco" data-pagina="1" id="pagina-1"><span>Página 1 de 17.</span></div>
+<div class="colecao">Biblioteca Espírita. Temas Espíritas para o Dia a Dia.</div>
+<h1>Suicídio: quem fica e quem vai.</h1>
+<p class="subtitulo">Uma conversa sobre dor, esperança, ajuda e a continuidade da vida à luz do Espiritismo.</p>
+<p class="dica">Para ler com a tela deitada, toque em <strong>Virar para ler deitado.</strong> e depois deite o celular. Para voltar, toque em <strong>Voltar para ler em pé.</strong></p>
+</header>
+<main>
+<div class="pagina-marco" data-pagina="2" id="pagina-2"><span>Página 2 de 17.</span></div>
+<h2>Como esta coleção foi feita.</h2>
+<p>Estes e-books foram idealizados, revisados e editados por mim, a partir de temas que eu escolhi e de leituras que acompanhei página por página.</p>
+<p>A produção contou com a ajuda importante de uma inteligência artificial, o Muse, que auxiliou na pesquisa das fontes, na organização do texto e na escrita.</p>
+<p>As citações foram conferidas nas obras indicadas, e as paráfrases estão identificadas, para você saber o que é palavra da fonte e o que é explicação nossa.</p>
+<p>É um trabalho de estudo e divulgação, feito com respeito pela Doutrina Espírita e por quem lê.</p>
+<p>Roberson.</p>
+<div class="pagina-marco" data-pagina="3" id="pagina-3"><span>Página 3 de 17.</span></div>
+<h2>Apresentação.</h2>
+<p>Antes de qualquer explicação, um aviso importante. Se você está em risco agora, se sente que pode se machucar ou se tem medo de não conseguir se segurar, procure ajuda agora. Não espere terminar este livro. Ligue para o CVV pelo telefone 188. A ligação é gratuita, sigilosa e funciona 24 horas por dia, em todo o Brasil. Você também pode procurar o CAPS da sua cidade, o posto de saúde mais perto da sua casa ou uma pessoa de confiança que possa ficar com você. Em emergência, ligue para o SAMU pelo telefone 192 ou procure uma UPA ou um pronto-socorro.</p>
+<p>Este livro foi escrito para três leitores que, muitas vezes, se encontram na mesma casa. Para quem está sofrendo e, em alguns momentos, pensa em desistir da vida. Para quem convive com alguém em sofrimento, percebe sinais que preocupam e não sabe como conversar nem como ajudar. E para quem perdeu uma pessoa querida que morreu por suicídio e ficou com saudade, perguntas sem resposta e uma culpa que volta no meio da noite.</p>
+<p>Se for esse o seu caso, respire um pouco antes de concluir qualquer coisa sobre si mesmo ou sobre quem você ama. Este livro não vai diagnosticar ninguém. Não vai dizer a causa do sofrimento de uma pessoa concreta. Não vai prometer cura. Não vai mandar parar remédio, abandonar terapia ou trocar acompanhamento profissional por prece. E não vai transformar a dor de ninguém em exemplo de castigo.</p>
+<p>O que ele faz é conversar, em palavras simples, sobre o que o Espiritismo ensina a respeito do suicídio, da dor que pode levar uma pessoa a pensar nele e do cuidado com quem fica. Vamos falar de Kardec com calma, ouvir autores que estudaram o tema depois dele e cuidar do corpo, da mente, da família e da vida prática. Prevenção e consolo nascem de escuta, ajuda séria, tratamento quando necessário, rede de apoio e, para quem deseja, amparo espiritual com os pés no chão.</p>
+<p>Antes de começar, uma explicação curta sobre como este livro cita as fontes. As citações literais vêm entre aspas, só da Codificação de Allan Kardec, com obra, capítulo e item ou questão, para você conferir. As paráfrases explicam um ensinamento de autores complementares com as nossas palavras, sem aspas, identificadas pelo rótulo curto “Paráfrase.” e pela fonte indicada embaixo. Os comentários são reflexões desta coleção. Eles não são palavras de Kardec, de Jesus, de Chico Xavier ou de qualquer Espírito, nem a única maneira de compreender os ensinamentos.</p>
+<p>A ideia que atravessa estas páginas é simples. Quem pensa em desistir da vida não é uma pessoa perdida, nem uma pessoa indigna. É uma pessoa em sofrimento, muitas vezes doente, que precisa ser ouvida, protegida e ajudada. Quem ama essa pessoa não é culpado, nem tem a obrigação de salvá-la sozinho. E quem morreu por suicídio não está fora do alcance da misericórdia de Deus. Há socorro, há aprendizado e há recomeço, nesta vida e na vida espiritual.</p>
+<h2>A questão central.</h2>
+<div class="pagina-marco" data-pagina="4" id="pagina-4"><span>Página 4 de 17.</span></div>
+<p>Imagine uma mulher que, por fora, parece dar conta de tudo. Trabalha, cuida da casa, responde às mensagens, sorri nas fotos. Por dentro, há meses ela dorme mal, acorda cansada, perdeu o gosto pelas coisas e sente um peso que não sabe explicar. Um dia, ela pensa que, se sumisse, o peso acabaria. Depois sente vergonha do próprio pensamento, acha que é falta de fé e guarda tudo em silêncio, com medo de assustar a família e de ser julgada.</p>
+<p>Imagine também o marido dela. Ele percebe que ela anda calada, deixou de sair e chora escondido. Quer ajudar, mas tem medo de dizer a palavra errada. Às vezes tenta animar com frases prontas. Às vezes fica bravo, porque o medo vira impaciência. À noite, reza pedindo que Deus tire aquilo dela, mas não sabe se deve procurar médico, psicólogo ou o CAPS.</p>
+<p>E imagine, numa outra casa, uma mãe que perdeu o filho. Ela repete a última conversa na cabeça e procura o sinal que não viu. Pergunta onde errou. Quer saber se o filho está sofrendo, se Deus o perdoou, se a prece dela chega até ele e se pode fazer alguma coisa por ele agora. Ao mesmo tempo, tem medo de ouvir uma resposta dura demais.</p>
+<p>A pergunta central deste livro pode ser dita assim. E se eu não quiser mais viver? O que o Espiritismo ensina sobre essa dor, sobre a vida que continua depois da morte do corpo e sobre as consequências de interromper a própria existência? Como conversar com quem está em risco, o que dizer, o que evitar e onde buscar ajuda? E como quem fica pode atravessar o luto sem culpa, e o que pode fazer, com amor, por quem desencarnou pelo suicídio?</p>
+<p>A resposta curta é esta. A vida não termina com a morte do corpo, e interromper a própria vida não apaga a dor nem resolve o problema que a pessoa queria deixar para trás. Ao mesmo tempo, não há condenação eterna, não há pena igual para todos e não há pessoa fora do alcance do socorro. As consequências variam conforme as causas e as circunstâncias, e a misericórdia de Deus acompanha cada Espírito no caminho de aprendizado e recomeço.</p>
+<h2>O que o Espiritismo nos ensina.</h2>
+<h3>A vida continua, e a dor não se apaga com a morte do corpo.</h3>
+<p>O Espiritismo parte de uma certeza que muda a maneira de olhar para este tema. A vida não acaba com a morte do corpo. O Espírito continua existindo, com sua consciência, suas lembranças, seus afetos e também com as dores que ainda não foram cuidadas. Por isso, interromper a própria vida não é apagar a existência. É interromper uma etapa dela, sem resolver o que estava doendo por dentro.</p>
+<p>Em <em>O Livro dos Espíritos</em>, quarta parte, capítulo I, intitulado “Desgosto da vida. Suicídio.”, Kardec pergunta, na questão 944, se o homem tem o direito de dispor da sua vida. A resposta registrada é direta.</p>
+<blockquote class="citacao"><p>“Não; só a Deus assiste esse direito. O suicídio voluntário importa numa transgressão desta lei.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, quarta parte, capítulo I, questão 944.</footer></blockquote>
+<div class="pagina-marco" data-pagina="5" id="pagina-5"><span>Página 5 de 17.</span></div>
+<p>Repare que a resposta fala da lei da vida, não do valor da pessoa. Ela afirma que a existência corporal tem um sentido, que não somos donos absolutos do tempo de viver e que encurtar esse tempo por vontade própria contraria essa lei. Isso é o ensinamento doutrinário, e este livro não o enfraquece.</p>
+<p>Mas repare também no que a resposta não faz. Ela não autoriza ninguém a julgar uma pessoa concreta, a apontar o dedo para uma família ou a declarar o destino eterno de quem morreu. Saber que uma lei foi transgredida não é o mesmo que conhecer todas as circunstâncias de um coração. Quem conhece por inteiro a dor, a doença, o medo e a consciência de cada pessoa é Deus. A nós cabe estudar, prevenir, acolher e orar.</p>
+<h3>Consciência diminuída pede cuidado, não rótulo.</h3>
+<p>Logo depois, na questão 944a, Kardec pergunta pelo caso de quem não sabe o que faz, de quem age sem consciência plena do ato. A ideia registrada ali é a de que, quando a pessoa não tem consciência do que faz, não há a mesma responsabilidade de quem age com plena lucidez. Este livro apresenta essa ideia em paráfrase, com linguagem atual, porque a palavra usada no século XIX virou rótulo que machuca. Nós não vamos rotular pessoa nenhuma.</p>
+<p>O que importa guardar é o princípio. Consciência diminuída muda a maneira de compreender a responsabilidade. Dor intensa, desespero, doença mental, confusão, medo e exaustão podem estreitar a capacidade de pensar, de enxergar saída e de escolher com liberdade. Isso não apaga o ensinamento sobre a lei da vida. Mas impede que a gente trate toda pessoa que pensa em suicídio, ou que morreu por suicídio, como se estivesse em plena posse de si, calculando friamente o que fazia.</p>
+<p>Hoje, a medicina e a psicologia ajudam a entender esse estreitamento. A depressão, por exemplo, pode tirar energia, sono, apetite, esperança e a capacidade de imaginar o futuro. A pessoa não enxerga saída não porque seja má ou sem fé, mas porque a doença e a dor estão tampando a vista. Dizer a ela que basta querer é como dizer a quem está com a perna quebrada que basta andar.</p>
+<h3>Quem induz ou podia impedir responde mais.</h3>
+<p>Há outra pergunta de Kardec que protege quem sofre e chama à responsabilidade quem fere. Na questão 947, ele pergunta pelo caso da pessoa que, por desespero, se deixa morrer, sem agir diretamente contra si. A resposta distingue a situação dela da situação de quem causou aquele desespero ou podia tê-lo impedido.</p>
+<blockquote class="citacao"><p>“É um suicídio, mas os que lhe foram causa, ou que teriam podido impedi-lo, são mais culpados do que ele, a quem a indulgência espera.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, quarta parte, capítulo I, questão 947.</footer></blockquote>
+<p>Indulgência é compreensão misericordiosa. A frase é preciosa para este livro por dois motivos. Primeiro, porque mostra que, para quem está em desespero, o que espera é indulgência, não desprezo. Segundo, porque desloca o peso maior para quem induz, humilha, persegue, abandona ou, podendo ajudar, escolhe não ajudar.</p>
+<p>Ao mesmo tempo, essa frase não deve ser usada para culpar famílias que fizeram o que podiam e, ainda assim, perderam alguém. Poder impedir, aqui, fala de quem </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="6" id="pagina-6"><span>Página 6 de 17.</span></div><p class="continuacao-pagina">tinha condições reais de agir e não agiu, ou de quem causou o desespero. Não fala de quem amava, tentava ajudar e não conseguiu prever o que aconteceria. Amor não é onipotência.</p>
+<h3>Consequências diversas, sem pena eterna.</h3>
+<p>Quando Kardec pergunta, na questão 957, quais são as consequências do suicídio para o Espírito, a resposta recusa a ideia de uma pena única, igual para todos, como uma sentença carimbada.</p>
+<blockquote class="citacao"><p>“Muito diversas são as consequências do suicídio. Não há penas determinadas e, em todos os casos, correspondem sempre às causas que o produziram.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, quarta parte, capítulo I, questão 957.</footer></blockquote>
+<p>Muito diversas. Sem penas determinadas. Correspondendo às causas. Essas três ideias precisam andar juntas. A Doutrina não diz que nada acontece, nem que tanto faz. Diz que as consequências existem e se ligam às causas, às circunstâncias, à consciência e ao estado de cada Espírito. E diz também que não há uma pena fixa, eterna e igual para todos, como se Deus tivesse uma tabela de castigos sem misericórdia.</p>
+<p>Na mesma questão, Kardec registra ainda a ideia do desapontamento. Quem esperava encontrar, com a morte do corpo, o fim da dor e o descanso absoluto, descobre que a vida continua e que o problema interior continua pedindo cuidado. Esse desapontamento faz parte do sofrimento de muitos Espíritos nessa situação. Não é vingança de Deus. É a consequência natural de descobrir que a porta que parecia saída não era saída.</p>
+<h3>Calma, resignação e fé no futuro como proteção.</h3>
+<p>Em <em>O Evangelho Segundo o Espiritismo</em>, capítulo V, itens 14 a 17, Kardec trata do suicídio e do sofrimento psíquico grave. Logo na primeira frase do item 14, ele apresenta uma proteção interior que nasce da maneira de encarar a vida e da confiança no futuro.</p>
+<blockquote class="citacao"><p>“A calma e a resignação hauridas da maneira de considerar a vida terrestre e da confiança no futuro dão ao espírito uma serenidade que é o melhor preservativo contra a loucura e o suicídio.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo V, item 14.</footer></blockquote>
+<p>Hauridas quer dizer tiradas, colhidas. Uma visão mais ampla da vida, em que a existência na Terra é uma etapa e o futuro continua, pode dar serenidade diante dos reveses e motivos para atravessar a fase difícil sem tratar a morte do corpo como solução.</p>
+<p>É preciso ler essa frase com cuidado, para ela não virar cobrança contra quem está doente. Calma e resignação não são ordens para parar de sofrer por decreto. Resignação, no Espiritismo, não é conformismo, não é aceitar violência, não é desistir de tratamento. É a serenidade de quem confia que a dor não é a última palavra, enquanto faz a sua parte para cuidar dela.</p>
+<div class="pagina-marco" data-pagina="7" id="pagina-7"><span>Página 7 de 17.</span></div>
+<p>Também não se deve concluir que quem pensa em suicídio é simplesmente uma pessoa sem fé. Muita gente de fé adoece e entra em depressão. A fé pode ser apoio precioso e força para buscar ajuda, mas não substitui sono, alimentação, remédio quando indicado, terapia ou acompanhamento psiquiátrico. Fé madura caminha ao lado do tratamento.</p>
+<h3>A linguagem do século XIX e a misericórdia de hoje.</h3>
+<p>Quem lê os textos antigos sobre este tema encontra, às vezes, uma linguagem dura, própria do século XIX. Naquela época, falava-se de sofrimento psíquico com palavras que hoje não usamos para falar de pessoas, e a moral da época pesava sobre quem sofria de um jeito que hoje reconhecemos como injusto e perigoso. Este livro não reproduz essa dureza como se fosse ensinamento.</p>
+<p>Isso não é enfraquecer a Doutrina. É lê-la inteira. A mesma Codificação que afirma a lei da vida afirma também a indulgência para quem está em desespero, as consequências diversas conforme as causas e a misericórdia infinita de Deus na prece por quem morreu por suicídio, como veremos adiante. É esse conjunto que orienta a nossa leitura.</p>
+<p>E é também uma questão de conhecimento. Hoje sabemos mais sobre depressão, ansiedade, transtornos mentais, trauma, uso de álcool e outras drogas, violência e outros fatores que aumentam o risco e diminuem a liberdade interior. Esse conhecimento não substitui o Espiritismo. Ele ajuda a aplicar o Espiritismo com mais verdade e mais caridade, sem culpar quem adoece e sem atrasar a ajuda profissional.</p>
+<h2>Entendendo a lição.</h2>
+<h3>Desgosto da vida e desespero não são frescura.</h3>
+<p>O título do capítulo de Kardec já diz muito. “Desgosto da vida. Suicídio.”. Antes do ato, há um estado interior. A vida perde o gosto, o futuro parece fechado e a pessoa se sente um fardo. Esses pensamentos podem vir devagar, em meses de tristeza, ou apertar de repente, depois de uma perda, de uma humilhação, de uma dívida, de uma doença ou de uma violência.</p>
+<p>Desgosto da vida não é frescura, não é preguiça e não é falta de gratidão. É sinal de sofrimento que precisa ser levado a sério. Quem ouve uma pessoa dizer que não aguenta mais, que queria sumir, que seria melhor se não estivesse aqui, deve escutar sem rir, sem mudar de assunto e sem responder com bronca. Muitas vezes, a pessoa está testando se pode confiar. Se encontra acolhimento, pode contar mais. Se encontra julgamento, aprende a esconder melhor, e o risco aumenta no silêncio.</p>
+<p>Desespero também não é escolha fria. É estreitamento. A dor ocupa tanto espaço na cabeça que as saídas somem da vista. A pessoa pode até saber, em teoria, que existem CAPS, médico, psicólogo e CVV, mas, no momento de maior aperto, não consegue enxergar passo nenhum. Por isso, ajuda concreta importa tanto. Acompanhar, ligar junto, marcar a consulta, ficar por perto, tirar a pessoa do isolamento. Quem está em desespero precisa de ponte, não de sermão.</p>
+<div class="pagina-marco" data-pagina="8" id="pagina-8"><span>Página 8 de 17.</span></div>
+<h3>Doença mental pede tratamento, não acusação.</h3>
+<p>Este livro não diagnostica ninguém. Só um profissional de saúde, avaliando a pessoa, pode dizer se há depressão, ansiedade, transtorno bipolar, esquizofrenia, trauma, dependência de álcool ou de outras drogas ou outra condição. Mas é importante saber, de forma geral, que doenças mentais existem, são tratáveis e podem aumentar muito o sofrimento e o risco quando não são cuidadas.</p>
+<p>Depressão não é tristeza comum de um dia ruim. Pode durar semanas ou meses, com tristeza ou vazio persistente, perda de interesse, cansaço, alteração de sono e de apetite, dificuldade de concentração, culpa exagerada e pensamentos de morte. Ansiedade intensa, uso de álcool e de outras drogas, falta de sono, dor crônica e luto recente também pesam e podem aumentar o risco.</p>
+<p>Nada disso é castigo. Nada disso prova débito de vida passada. Sofrimento não é sentença sobre o valor de uma pessoa, e este livro não atribui a dor de ninguém a uma culpa antiga que não podemos conhecer. O Espiritismo ensina que somos Espíritos em evolução, com história longa, mas isso não autoriza apontar a causa concreta do sofrimento de uma pessoa concreta. Quem faz isso, em nome da espiritualidade, está inventando explicação e aumentando a culpa de quem já está machucado.</p>
+<h3>Influência espiritual com equilíbrio, sem rotular.</h3>
+<p>Na visão espírita, não estamos sozinhos nem mesmo no plano invisível. Há Espíritos que nos amparam e há influências perturbadoras que podem se aproximar, sobretudo quando estamos fragilizados, em sintonia com pensamentos de desespero, culpa e autodestruição. Essa possibilidade faz parte do ensinamento e não deve ser negada por vergonha de parecer supersticioso.</p>
+<p>Mas ela também não deve ser usada como explicação única para tudo. Nem toda tristeza é obsessão. Nem toda depressão é influência espiritual. Nem todo pensamento de morte vem de um Espírito perturbador. Corpo, mente, história de vida, ambiente, violência, doença e falta de acesso a cuidado também contam, e contam muito. Rotular a pessoa como obsidiada, sem avaliação séria, pode atrasar tratamento, aumentar o medo e virar cobrança por trabalho espiritual pago.</p>
+<p>Casa espírita séria ajuda nesse equilíbrio. Ela acolhe sem cobrar, não promete cura, não vende proteção, não manda parar tratamento e não expõe a pessoa. Ela oferece estudo, prece, passe quando a pessoa deseja, conversa fraterna e encaminhamento para ajuda profissional quando percebe risco. Proteção espiritual não se vende. Quem cobra para tirar influência, para livrar do suicídio ou para garantir contato com quem morreu está explorando dor, e deve ser evitado.</p>
+<h3>Livre-arbítrio diminuído pela dor e pela doença.</h3>
+<p>O Espiritismo afirma o livre-arbítrio. Somos capazes de escolher, de resistir, de mudar de caminho e de responder pelas nossas escolhas na medida da nossa consciência e da nossa liberdade real. Sem isso, seríamos máquinas, e a evolução não faria sentido.</p>
+<div class="pagina-marco" data-pagina="9" id="pagina-9"><span>Página 9 de 17.</span></div>
+<p>Mas liberdade real varia. Ela pode estar diminuída pela doença mental, pela dor, pelo desespero, pela falta de sono, pelo uso de substâncias, pelo medo, pela violência do ambiente e pela falta de acesso a tratamento. Reconhecer isso não é dizer que a pessoa não tem nenhuma responsabilidade nunca. É dizer que responsabilidade se mede com justiça, considerando o que a pessoa podia enxergar e fazer naquele momento.</p>
+<p>Na prática, isso muda a conversa. Em vez de perguntar por que a pessoa não reagiu, perguntamos o que pode devolver a ela, aos poucos, a capacidade de reagir. Sono protegido. Tratamento. Rede de apoio. Distância de situações de risco. Rotina possível. Prece simples. Um passo de cada vez. Pedir ajuda, aliás, já é ato de vontade. Ligar para o CVV, contar a verdade para um médico, aceitar acompanhamento, voltar depois de uma crise. Tudo isso é querer, exercido do jeito possível naquele momento.</p>
+<h2>Reflexões para a vida.</h2>
+<h3>Sinais de alerta em si e nos outros.</h3>
+<p>Sinais de alerta não são diagnóstico, mas convite para cuidar cedo. Em si mesmo, preste atenção quando o pensamento de desistir da vida volta com frequência, quando você se isola, perde o gosto por tudo, dorme muito mal, sente que é um fardo, não enxerga futuro ou sente vontade de se machucar. Sentir isso não faz de você uma pessoa má. Faz de você uma pessoa que precisa de ajuda.</p>
+<p>Nos outros, pedem atenção especial falar em querer morrer, em sumir ou em ser um peso, despedidas fora de hora, isolamento crescente, abandono de cuidados e de compromissos, mudança brusca de comportamento, de sono e de humor, aumento do uso de álcool ou de outras drogas e desesperança. Diante de sinais, a atitude certa é conversar e buscar ajuda, não esperar para ver.</p>
+<p>Há um mito que precisa ser desfeito com calma. Perguntar a uma pessoa, com respeito, se ela está pensando em se machucar ou em desistir da vida não planta a ideia na cabeça dela. Pelo contrário, pode abrir a porta para ela contar o que já está pensando em silêncio. Pergunta feita com carinho, sem pânico e sem julgamento, é cuidado.</p>
+<h3>Como conversar e ajudar alguém.</h3>
+<p>Conversar bem começa por escutar. Escolha um momento possível, sem plateia, e diga o que você percebeu, sem acusar. Você pode dizer que notou a pessoa mais calada, mais cansada, mais isolada, e que está preocupado porque se importa. Pergunte como ela está de verdade. E, se a preocupação for grande, pergunte diretamente, com delicadeza, se ela tem pensado em se machucar ou em desistir da vida.</p>
+<p>Se a resposta for sim, não entre em pânico e não prometa segredo absoluto. Agradeça a confiança, diga que ela não está sozinha e que vocês vão buscar ajuda juntos. Ligue para o CVV pelo 188, procure o CAPS, o posto de saúde, uma UPA ou um pronto-socorro, conforme a urgência, e avise alguém de confiança. Em risco imediato, ligue para o SAMU pelo 192 e não deixe a pessoa sozinha.</p>
+<div class="pagina-marco" data-pagina="10" id="pagina-10"><span>Página 10 de 17.</span></div>
+<p>Ajuda concreta vale mais que discurso bonito. Acompanhe à consulta. Ajude a marcar o retorno. Combine telefonemas. Visite sem invadir. Leve comida, ajude numa tarefa, convide para uma caminhada curta, sem forçar alegria. Diminua o acesso a meios de se machucar, na medida do possível e com orientação de profissionais, sem transformar a casa em prisão. E continue presente depois da crise, porque o cuidado não termina quando o pior momento passa.</p>
+<h3>O que dizer e o que evitar.</h3>
+<p>Algumas palavras abrem caminho. Outras fecham a porta e aumentam a vergonha. Vale guardar esta lista simples.</p>
+<ul>
+<li>Diga que você percebeu o sofrimento e que se importa.</li>
+<li>Diga que a pessoa não está sozinha e que você vai ajudar a buscar apoio.</li>
+<li>Diga que pedir ajuda é cuidado, não fraqueza.</li>
+<li>Diga que a dor pode ser cuidada e que vocês vão dar um passo de cada vez.</li>
+<li>Pergunte, com respeito, se ela tem pensado em se machucar.</li>
+<li>Escute mais do que fala, sem interromper para corrigir o sentimento dela.</li>
+</ul>
+<p>E evite o que machuca, mesmo quando a intenção é boa.</p>
+<ul>
+<li>Evite dizer que é falta de fé, falta de Deus ou falta de força de vontade.</li>
+<li>Evite dizer que outras pessoas sofrem mais, que ela tem tudo ou que deve pensar positivo.</li>
+<li>Evite chamar de drama, frescura, chantagem ou tentativa de chamar atenção.</li>
+<li>Evite prometer segredo absoluto diante de risco.</li>
+<li>Evite ameaçar, gritar, humilhar ou usar a religião como castigo.</li>
+<li>Evite prometer cura rápida, contato com Espírito ou solução milagrosa.</li>
+</ul>
+<h3>Ajuda profissional, prece e casa espírita no lugar certo.</h3>
+<p>Ajuda profissional é parte central do cuidado. O CAPS atende pessoas em sofrimento psíquico grave e persistente, com acompanhamento gratuito pelo SUS. O posto de saúde pode acolher, avaliar e encaminhar. Psicólogo e psiquiatra ajudam a tratar a dor e, quando indicado, a usar remédio com segurança. Em emergência, UPA, pronto-socorro e SAMU pelo 192 são o caminho. O CVV pelo 188 oferece escuta gratuita, sigilosa e a qualquer hora.</p>
+<p>Prece, passe e casa espírita entram como apoio, nunca como substituto. Rezar pode acalmar e fortalecer para buscar tratamento. O passe, para quem deseja, pode ser momento de amparo. Nada disso dispensa médico, psicólogo, remédio ou internação quando indicados. Nunca pare remédio por orientação espiritual. Ajuste de remédio é conversa com o médico que acompanha o caso. E desconfie de quem cobra por libertação, garante cura ou promete mensagem de quem morreu.</p>
+<p>Se você é a pessoa em sofrimento, guarde um plano simples para a hora em que a dor apertar. Não fique sozinho. Ligue para o CVV pelo 188. Chame uma pessoa de </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="11" id="pagina-11"><span>Página 11 de 17.</span></div><p class="continuacao-pagina">confiança combinada antes. Vá para um lugar seguro, com gente por perto. Procure o CAPS, a UPA ou o pronto-socorro. Em emergência, ligue para o SAMU pelo 192. Adie qualquer decisão definitiva. A crise aperta como onda, e onda pede travessia com apoio.</p>
+<h2>Para quem fica.</h2>
+<p>Este capítulo é para você que perdeu uma pessoa querida que morreu por suicídio. Talvez a perda seja recente e tudo ainda pareça irreal. Talvez já tenham passado meses ou anos, e a saudade continue voltando em datas, músicas, lugares e silêncios. A sua dor merece respeito, e você não precisa atravessar esse luto sozinho nem com culpa como companhia permanente.</p>
+<h3>Culpa e perguntas sem resposta.</h3>
+<p>Quase todo enlutado por suicídio conhece a culpa de perto. E se eu tivesse percebido? E se eu tivesse ligado naquela noite? E se eu não tivesse brigado? A cabeça volta às cenas e monta outra história em que tudo termina diferente. Essa volta é humana e nasce do amor que queria ter protegido. Mas não é prova de que você causou a morte de quem ama.</p>
+<p>É preciso dizer com clareza, sem rodeio. Você não tinha o poder de controlar por inteiro a dor, a doença e a decisão de outra pessoa. Você pode ter feito muito, pode ter feito o que sabia, pode até reconhecer coisas que faria diferente hoje. Nada disso transforma você em culpado pela morte. Aprender para cuidar melhor de si e dos outros daqui para frente é uma coisa. Carregar a morte como obra sua é outra, e só paralisa e adoece.</p>
+<p>Também haverá perguntas sem resposta completa nesta vida. Por quê? Por que naquele dia? Será que sofreu? Algumas respostas talvez venham com o tempo, em estudo e em prece. Outras ficarão em aberto. Conviver com pergunta sem resposta não é falta de fé. É parte do luto. Deus conhece o que nós não conhecemos.</p>
+<h3>Atravessar o luto, um dia de cada vez.</h3>
+<p>Luto não é linha reta. Há dias de choro, de raiva, de vazio e até de alívio estranho por conseguir rir, seguidos de culpa por ter rido. Há datas que apertam mais e cansaço do corpo, falta de sono e dificuldade de trabalhar. Não existe prazo certo para ficar bem. Atravessar não é esquecer. É aprender, aos poucos, a viver com a ausência sem que ela ocupe todos os cômodos da vida.</p>
+<p>Se o luto vier acompanhado de depressão, insônia persistente, ansiedade que não passa, uso de álcool para dormir ou pensamentos de desistir da própria vida, procure ajuda profissional sem demora. Ligar para o CVV pelo 188, procurar o CAPS, o posto de saúde, um psicólogo ou um médico é cuidado com você, não traição à memória de quem partiu.</p>
+<h3>O que ajuda na prática.</h3>
+<p>Na prática, pequenas coisas sustentam dias difíceis. Não são fórmula, e nem tudo serve para todo mundo, mas podem ajudar a atravessar.</p>
+<ul>
+<div class="pagina-marco" data-pagina="12" id="pagina-12"><span>Página 12 de 17.</span></div>
+<li>Manter uma rotina possível, com hora para levantar, comer, tomar banho e descansar, sem exigir perfeição.</li>
+<li>Cuidar do sono, da alimentação e do corpo, com caminhada leve, água e pausa quando o cansaço apertar.</li>
+<li>Aceitar ajuda concreta de família e amigos, dizendo o que ajuda e o que não ajuda.</li>
+<li>Conversar com pessoas de confiança, sem precisar contar tudo para todo mundo.</li>
+<li>Procurar terapia, grupo de enlutados ou grupo de apoio, onde a sua dor não precise ser explicada do zero.</li>
+<li>Buscar uma casa espírita séria, se desejar, para estudo, prece e acolhimento sem cobrança e sem promessa de mensagem.</li>
+<li>Guardar fotos e objetos com carinho, no seu tempo, sem obrigação de desfazer tudo de uma vez nem de manter tudo intocado para sempre.</li>
+<li>Escrever uma carta para quem partiu, dizendo o que ficou guardado, se isso fizer bem, e guardar ou descartar a carta como você decidir.</li>
+<li>Marcar as datas difíceis com um gesto simples de amor, como uma prece, uma visita, uma flor ou uma caridade em nome da pessoa.</li>
+<li>Pedir ajuda profissional quando a dor passar do que você consegue sustentar sozinho.</li>
+</ul>
+<h3>O que fazer por quem desencarnou pelo suicídio.</h3>
+<p>E agora, a pergunta que muitos enlutados fazem com o coração na mão. O que é melhor fazer por quem desencarnou pelo suicídio? A resposta espírita é simples, amorosa e sem comércio. Prece com amor, lembrança com amor, perdão quando houver mágoa, caridade em nome dele e confiança no socorro dos bons Espíritos.</p>
+<p>A prece é o primeiro caminho. Em <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVIII, itens 71 e 72, Kardec apresenta a prece por quem morreu por suicídio. O prefácio reconhece a lei da vida e, ao mesmo tempo, que a justiça divina pode abrandar os rigores conforme as circunstâncias. A prece, então, se volta para a misericórdia de Deus.</p>
+<blockquote class="citacao"><p>“Sabemos, ó meu Deus, qual a sorte que espera os que violam a tua lei, abreviando voluntariamente seus dias; mas também sabemos que infinita é a tua misericórdia.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVIII, item 72.</footer></blockquote>
+<p>Infinita é a tua misericórdia. Guarde essa frase para os dias em que o medo apertar. A prece pode ser simples, com as suas palavras, dizendo o nome da pessoa, agradecendo pelo que ela foi na sua vida e pedindo que ela seja amparada, encontre calma, receba ajuda dos bons Espíritos e, no tempo certo, aprenda e recomece. Reze com amor, sem desespero e sem cobrança de sinal.</p>
+<div class="pagina-marco" data-pagina="13" id="pagina-13"><span>Página 13 de 17.</span></div>
+<p>Lembrar com amor também ajuda. Falar o nome dela, contar histórias boas, rir de uma lembrança, chorar quando a saudade vier. Lembrança com amor não prende. O que prende é o desespero repetido, a revolta que não descansa e a exigência de que a pessoa volte para explicar tudo. Você pode amar e, ao mesmo tempo, entregar. Entregar não é esquecer. É confiar que Deus e os bons Espíritos cuidam dela num plano que você não enxerga, enquanto você cuida da sua vida aqui.</p>
+<p>Quando houver mágoa, o perdão entra como cuidado para os dois lados. Às vezes fica raiva de quem partiu, pela dor que deixou e pela sensação de abandono. Sentir raiva não faz de você uma pessoa má. Com o tempo, perdoar pode aliviar o seu coração e enviar paz a quem partiu. Perdão não é dizer que tudo bem. É soltar, aos poucos, o peso que só machuca quem carrega.</p>
+<p>Caridade em nome dele é outro caminho concreto. Ajudar uma pessoa necessitada, apoiar uma instituição séria, doar tempo ou alimento e participar de trabalho voluntário transformam saudade em bem praticado. O Evangelho no Lar, com leitura breve, prece e conversa fraterna, também pode amparar a casa e envolver quem partiu em pensamentos de paz, sem busca de fenômeno. E confie no socorro dos bons Espíritos, sem medir nem cobrar o tempo desse processo.</p>
+<h3>O que evitar, para proteger você e quem partiu.</h3>
+<p>Alguns cuidados protegem o enlutado de exploração e de sofrimento maior. Não tente contato por conta própria, com tábua, copo, aplicativo, ritual caseiro ou qualquer prática improvisada. Isso pode assustar, confundir e abrir espaço para influência perturbadora e para gente mal-intencionada. Não pague por trabalho espiritual, por libertação, por mensagem ou por garantia de contato. Proteção não se vende, e mensagem de Espírito não se encomenda como mercadoria.</p>
+<p>Evite ainda repetir, em conversa e em rede social, detalhes da morte. Detalhe não consola, pode machucar outras pessoas em risco e expõe a memória de quem você ama. Fale da vida dela, do que ela foi, do que deixou de bom. E, quando alguém perguntar com curiosidade mórbida, você pode dizer, com firmeza e educação, que prefere não falar disso e que agradece a compreensão.</p>
+<h2>Consequências espirituais: verdade e misericórdia.</h2>
+<p>Depois de falar de prevenção, de ajuda e de luto, voltamos à pergunta sobre o que acontece, no plano espiritual, com quem morreu por suicídio. A resposta deste livro junta duas palavras que não podem se separar. Verdade e misericórdia.</p>
+<p>Verdade, porque a dor não acaba com a morte do corpo. O Espírito continua, descobre que a existência se prolonga e, muitas vezes, sente o desapontamento de perceber que a saída imaginada não era saída. Pode haver perturbação, tristeza, arrependimento e necessidade de tratamento e de aprendizado, conforme as causas e as circunstâncias de cada caso. Negar isso seria esconder o ensinamento e enfraquecer a prevenção.</p>
+<p>Misericórdia, porque não há condenação eterna, não há pena igual para todos e não há Espírito abandonado para sempre. Há socorro dos bons Espíritos, há prece de quem ficou que chega como amparo, há arrependimento que abre caminho, há </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="14" id="pagina-14"><span>Página 14 de 17.</span></div><p class="continuacao-pagina">aprendizado e há recomeço, inclusive em nova existência, no tempo de Deus. Negar isso seria transformar a Doutrina em ameaça, o que ela não é.</p>
+<p>Os autores complementares, em paráfrase referenciada, ajudam a enxergar esse conjunto com mais humanidade, sem substituir Kardec e sem reproduzir cena nem detalhe que possa machucar quem lê.</p>
+<blockquote class="parafrase"><p>Paráfrase. Quem interrompe a própria vida descobre que a vida continua e sente a decepção de quem esperava o fim da dor, porque o Espírito permanece com a própria consciência e com a necessidade de cuidar do que ficou por resolver.</p><footer>Emmanuel, por Francisco Cândido Xavier, <em>O Consolador</em>, questão 154.</footer></blockquote>
+<blockquote class="parafrase"><p>Paráfrase. No plano espiritual, há trabalho de socorro e acolhimento para Espíritos em sofrimento, com paciência, tratamento e respeito pelo tempo de cada um, e a prevenção, na Terra, também é obra de amor que os bons Espíritos inspiram e acompanham.</p><footer>André Luiz, por Francisco Cândido Xavier, <em>No Mundo Maior</em>, capítulo 13.</footer></blockquote>
+<blockquote class="parafrase"><p>Paráfrase. Bons Espíritos intercedem por quem sofre, aproximando-se com amparo e inspiração para o bem, sem violar a liberdade de cada pessoa e sem substituir o cuidado que cabe a nós, na Terra.</p><footer>André Luiz, por Francisco Cândido Xavier, <em>Missionários da Luz</em>, capítulo 11.</footer></blockquote>
+<blockquote class="parafrase"><p>Paráfrase. O suicídio deve ser compreendido a partir das suas causas e dos seus efeitos, com prevenção, ajuda a quem está em risco e consolo a quem fica, sem julgamento da pessoa e sem transformar sofrimento em espetáculo.</p><footer>Richard Simonetti, <em>Suicídio: tudo o que você precisa saber</em>, partes “Efeitos.”, “Causas.”, “Ajuda.” e “Profilaxia.”.</footer></blockquote>
+<blockquote class="parafrase"><p>Paráfrase. Mesmo diante do sofrimento psíquico grave e da vontade de desistir, a pessoa deve ser acolhida com esperança, sem desistir dela, buscando ajuda e confiando que a vida, com cuidado, pode reencontrar sentido.</p><footer>Joanna de Ângelis, por Divaldo Pereira Franco, <em>Receitas de paz</em>, capítulo 17.</footer></blockquote>
+<blockquote class="parafrase"><p>Paráfrase. Depois de um período de sofrimento, há resgate, tratamento em ambiente de amparo, recuperação gradual e esperança de recomeço para o Espírito que morreu por suicídio, mostrando que a misericórdia de Deus alcança também quem partiu dessa forma.</p><footer>Yvonne do Amaral Pereira, pelo Espírito Camilo Cândido Botelho, <em>Memórias de um suicida</em>, partes do resgate, do tratamento e da esperança.</footer></blockquote>
+<div class="pagina-marco" data-pagina="15" id="pagina-15"><span>Página 15 de 17.</span></div>
+<p>Juntando tudo, o quadro é este. A lei da vida é séria, e interrompê-la traz consequências diversas, ligadas às causas. A dor não se apaga com a morte do corpo. Ao mesmo tempo, a indulgência espera quem estava em desespero, a misericórdia de Deus é infinita, os bons Espíritos socorrem, a prece de quem ficou ampara e o aprendizado continua. Verdade sem misericórdia vira ameaça. Misericórdia sem verdade vira ilusão.</p>
+<h2>Vamos refletir?</h2>
+<p>Estas perguntas não são prova e não têm resposta única. São convite para olhar para dentro com sinceridade, sem medo e sem culpa. Algumas são para quem está sofrendo. Outras, para quem convive com alguém em sofrimento. Outras, ainda, para quem perdeu uma pessoa querida. Responda só às que fizerem sentido para você, no seu tempo.</p>
+<ul>
+<li>Tenho guardado em silêncio uma dor que já passou do que consigo sustentar sozinho?</li>
+<li>Sei a quem procurar na hora em que a dor apertar, com telefone e passo seguinte combinados?</li>
+<li>Conheço o CVV pelo 188, o CAPS e o posto de saúde da minha cidade?</li>
+<li>Tenho tratado também o corpo e a mente, com sono, alimentação, avaliação e acompanhamento quando necessário?</li>
+<li>Já ouvi que a minha dor é falta de fé e passei a acreditar nisso como acusação?</li>
+<li>Consigo separar sofrimento de castigo e doença de culpa?</li>
+<li>Percebo sinais de alerta em alguém perto de mim e tenho adiado a conversa por medo?</li>
+<li>Sei perguntar, com respeito, se uma pessoa tem pensado em se machucar?</li>
+<li>Minhas palavras têm acolhido quem sofre ou aumentado a vergonha dela?</li>
+<li>Tenho acompanhado quem amo sem tentar controlar tudo e sem me destruir junto?</li>
+<li>Alguém já me prometeu cura rápida, cobrou por libertação ou mandou parar remédio?</li>
+<li>Se perdi alguém, tenho carregado uma culpa que não é minha?</li>
+<li>Tenho cuidado do meu luto com rotina, rede de apoio, terapia ou grupo quando necessário?</li>
+<li>Tenho rezado por quem partiu com amor, sem desespero e sem exigir sinal?</li>
+<li>Posso transformar saudade em caridade em nome de quem amo?</li>
+<li>Minha fé tem me levado a buscar ajuda e a praticar o bem, ou a esconder a dor?</li>
+</ul>
+<p>Se alguma pergunta incomodou, não se condene. Incômodo também pode ser começo de estudo e de cuidado. O importante é não transformar reflexão em culpa. Transforme em próximo passo possível.</p>
+<div class="pagina-marco" data-pagina="16" id="pagina-16"><span>Página 16 de 17.</span></div>
+<h2>Conclusão.</h2>
+<p>Voltemos às três pessoas do começo deste livro.</p>
+<p>A mulher que sorria nas fotos e pensava em sumir não precisa resolver a vida inteira numa noite. Ela pode começar pelo passo possível. Contar a verdade para uma pessoa de confiança. Ligar para o CVV pelo 188. Procurar o CAPS ou o posto de saúde. Aceitar avaliação e acompanhamento. Combinar companhia para a hora em que a dor apertar. E, se desejar, procurar uma casa espírita séria, sem cobrança e sem promessa milagrosa.</p>
+<p>O marido também não precisa resolver tudo sozinho. Pode escutar sem bronca, acompanhar à consulta, avisar a rede de apoio e continuar presente sem se anular, como ponte firme enquanto ela faz a parte dela, com ajuda profissional ao redor.</p>
+<p>E a mãe que perdeu o filho pode, aos poucos, trocar a culpa que paralisa pela saudade que ama. Cuidar do próprio luto, aceitar ajuda, rezar pelo filho com amor, lembrar dele com gratidão, perdoar o que houver para perdoar, praticar caridade em nome dele e confiar na misericórdia infinita de Deus. Sem mensagem comprada, sem contato improvisado e sem sentença de ninguém.</p>
+<p>Essa é a esperança que o Espiritismo oferece quando é estudado com calma e inteiro. A vida continua. A dor pode ser cuidada. Ajuda existe, na Terra e no plano espiritual. Ninguém precisa comprar proteção, ninguém precisa carregar sozinho o que pede rede de cuidado e ninguém, nem quem pensa em desistir, nem quem ama quem sofre, nem quem morreu por suicídio, está fora do alcance do amor de Deus.</p>
+<p>Prevenção e consolo se fazem com escuta, tratamento, rede de apoio, prece, perdão, caridade e limites amorosos. Não com pânico, julgamento ou vergonha. Quem sofre pode ser ajudado, um dia de cada vez. Quem acompanha também precisa de cuidado. Quem fica pode atravessar o luto e voltar a viver, sem esquecer quem ama. E Deus não abandona nenhum dos três.</p>
+<p>Se você chegou até aqui sofrendo, espero que saia sabendo que pedir ajuda já é começo e que a sua vida importa. Se chegou preocupado com alguém, espero que saia sabendo conversar e buscar ajuda sem culpa. Se chegou enlutado, espero que saia lembrando que a culpa não é sua e que a prece com amor chega. E se chegou com curiosidade, espero que saia com mais misericórdia e menos julgamento.</p>
+<p>E, se a dor apertar agora, não espere. Ligue para o CVV pelo 188, gratuito, sigiloso e 24 horas. Procure o CAPS, o posto de saúde ou uma pessoa de confiança. Em emergência, ligue para o SAMU pelo 192 ou procure uma UPA ou um pronto-socorro. A sua vida merece ajuda agora.</p>
+<h2>Uma palavra ao leitor.</h2>
+<p>Este pequeno estudo foi elaborado com o propósito de aproximar os ensinamentos da Doutrina Espírita das situações que enfrentamos em nosso cotidiano.</p>
+<p>As citações e referências apresentadas foram utilizadas como fundamentos para o desenvolvimento do tema. As explicações, os exemplos e as reflexões representam uma interpretação proposta nesta publicação.</p>
+<div class="pagina-marco" data-pagina="17" id="pagina-17"><span>Página 17 de 17.</span></div>
+<p>Isso não significa que sejam a única maneira de compreender os ensinamentos apresentados.</p>
+<p>O Espiritismo nos convida ao estudo, ao raciocínio e à fé alicerçada na compreensão.</p>
+<p>Por isso, nosso convite é que você não se limite a estas páginas. Consulte as obras citadas, examine os ensinamentos e procure desenvolver suas próprias reflexões.</p>
+<p>Leia, questione, compare e pense.</p>
+<p>Afinal, mais importante do que simplesmente conhecer uma lição é descobrir como podemos aplicá-la em nossa própria vida.</p>
+<p>Que esta leitura seja um convite ao conhecimento, à reflexão e à transformação interior.</p>
+<p><em>Coleção Temas Espíritas para o Dia a Dia. Idealização, revisão e edição de Roberson, com a colaboração do Muse, inteligência artificial.</em></p>
+<h2>Referências bibliográficas.</h2>
+<ul class="referencias">
+<li>KARDEC, Allan. <em>O Livro dos Espíritos</em>. Quarta parte, capítulo I, “Desgosto da vida. Suicídio.”, questões 944, 944a, 947 e 957.</li>
+<li>KARDEC, Allan. <em>O Evangelho Segundo o Espiritismo</em>. Capítulo V, “Bem-aventurados os aflitos.”, itens 14 a 17. Capítulo XXVIII, “Coletânea de preces espíritas.”, itens 71 e 72.</li>
+<li>KARDEC, Allan. <em>O Céu e o Inferno</em>. Segunda parte, capítulo V, “Suicidas.”, ensinamento geral em paráfrase cuidadosa, sem reprodução dos casos narrados.</li>
+<li>XAVIER, Francisco Cândido. <em>O Consolador</em>. Pelo Espírito Emmanuel. Questão 154, em paráfrase restrita, sem detalhe de método.</li>
+<li>XAVIER, Francisco Cândido. <em>No Mundo Maior</em>. Pelo Espírito André Luiz. Capítulo 13, “Psicose afetiva.”, em paráfrase referenciada.</li>
+<li>XAVIER, Francisco Cândido. <em>Missionários da Luz</em>. Pelo Espírito André Luiz. Capítulo 11, “Intercessão.”, em paráfrase referenciada.</li>
+<li>SIMONETTI, Richard. <em>Suicídio: tudo o que você precisa saber.</em> Partes “Efeitos.”, “Causas.”, “Ajuda.” e “Profilaxia.”, em paráfrase referenciada.</li>
+<li>FRANCO, Divaldo Pereira. <em>Receitas de paz</em>. Pelo Espírito Joanna de Ângelis. Capítulo 17, “Loucura e suicídio.”, em paráfrase referenciada.</li>
+<li>PEREIRA, Yvonne do Amaral. <em>Memórias de um suicida.</em> Pelo Espírito Camilo Cândido Botelho. Partes do resgate, do tratamento e da esperança, em paráfrase limitada e referenciada.</li>
+<li>BRASIL. Ministério da Saúde. Prevenção do suicídio, sinais de alerta, como ajudar e onde buscar apoio, incluindo CAPS, posto de saúde, UPA 24h e SAMU 192.</li>
+<li>CENTRO DE VALORIZAÇÃO DA VIDA, CVV. Atendimento pelo telefone 188, gratuito, sigiloso, 24 horas por dia, todos os dias, em todo o Brasil, também por chat e e-mail.</li>
+<li>SERVIÇO DE ATENDIMENTO MÓVEL DE URGÊNCIA, SAMU. Atendimento de urgência pelo telefone 192, gratuito, 24 horas por dia, em todo o Brasil.</li>
+</ul>
+<p>Se você está em risco agora, procure ajuda agora. Ligue para o CVV pelo telefone 188, gratuito, sigiloso e 24 horas por dia. Procure o CAPS da sua cidade, o posto de saúde ou uma pessoa de confiança. Em emergência, ligue para o SAMU pelo telefone 192 ou procure uma UPA ou um pronto-socorro. Você não precisa atravessar essa dor sozinho.</p>
+</main>
+<div class="fim">
+<p>Você chegou ao fim deste estudo.</p>
+<a href="index.html?v=29">Voltar à biblioteca.</a>
+<a class="baixar" download="" href="pdfs/suicidio-quem-fica-e-quem-vai.pdf">Baixar PDF grátis.</a>
+</div>
+</div>
+</div>
+<script>
+(function(){
+  var escala=1;try{escala=parseFloat(localStorage.getItem("biblioteca-espirita-escala")||"1");}catch(e){}
+  if(!(escala>=0.85&&escala<=1.45)) escala=1;
+  function aplicar(){document.documentElement.style.setProperty("--escala",escala.toFixed(2));try{localStorage.setItem("biblioteca-espirita-escala",escala.toFixed(2));}catch(e){}}
+  aplicar();
+  document.getElementById("maior").addEventListener("click",function(){escala=Math.min(1.45,Math.round((escala+0.1)*100)/100);aplicar();agendarPagina();});
+  document.getElementById("menor").addEventListener("click",function(){escala=Math.max(0.85,Math.round((escala-0.1)*100)/100);aplicar();agendarPagina();});
+  var barra=document.getElementById("progresso");
+  var leitura=document.getElementById("leitura");
+  var botaoVirar=document.getElementById("virar");
+  var barraLeitura=document.querySelector(".barra");
+  var paginaAtual=document.getElementById("pagina-atual");
+  var marcosPagina=Array.prototype.slice.call(document.querySelectorAll(".pagina-marco"));
+  var totalPaginas=marcosPagina.length;
+  function topoDoMarco(marco){
+    var topo=0,elemento=marco;
+    while(elemento&&elemento!==leitura){
+      topo+=elemento.offsetTop||0;
+      elemento=elemento.offsetParent;
+    }
+    return topo;
+  }
+  function atualizarPagina(){
+    if(!paginaAtual||!marcosPagina.length) return;
+    var virado=document.body.classList.contains("virado");
+    var rolagem=virado?leitura.scrollTop:(window.scrollY||document.documentElement.scrollTop);
+    var referencia=rolagem+(barraLeitura?barraLeitura.offsetHeight:0)+16;
+    var pagina=1;
+    for(var i=0;i<marcosPagina.length;i++){
+      if(topoDoMarco(marcosPagina[i])<=referencia){
+        pagina=parseInt(marcosPagina[i].getAttribute("data-pagina"),10)||pagina;
+      }else{
+        break;
+      }
+    }
+    var texto="Página "+pagina+" de "+totalPaginas+".";
+    if(paginaAtual.textContent!==texto) paginaAtual.textContent=texto;
+  }
+  var paginaAgendada=false;
+  function agendarPagina(){
+    if(paginaAgendada) return;
+    paginaAgendada=true;
+    requestAnimationFrame(function(){paginaAgendada=false;atualizarPagina();});
+  }
+  function metricas(){
+    if(document.body.classList.contains("virado")){
+      return {topo:leitura.scrollTop,total:leitura.scrollHeight-leitura.clientHeight};
+    }
+    return {topo:window.scrollY||document.documentElement.scrollTop,total:document.documentElement.scrollHeight-window.innerHeight};
+  }
+  function progresso(){
+    var m=metricas();
+    barra.style.width=(m.total>0?Math.min(100,Math.max(0,m.topo/m.total*100)):0)+"%";
+    agendarPagina();
+  }
+  function definirVirado(virado){
+    var antes=metricas();
+    var proporcao=antes.total>0?antes.topo/antes.total:0;
+    document.body.classList.toggle("virado",virado);
+    botaoVirar.textContent=virado?"Voltar para ler em pé.":"Virar para ler deitado.";
+    botaoVirar.setAttribute("aria-pressed",virado?"true":"false");
+    requestAnimationFrame(function(){
+      var depois=metricas();
+      var destino=proporcao*Math.max(0,depois.total);
+      if(virado){
+        leitura.scrollTop=destino;
+      }else{
+        var comportamento=document.documentElement.style.scrollBehavior;
+        document.documentElement.style.scrollBehavior="auto";
+        window.scrollTo(0,destino);
+        document.documentElement.style.scrollBehavior=comportamento;
+      }
+      progresso();
+    });
+  }
+  botaoVirar.addEventListener("click",function(){
+    definirVirado(!document.body.classList.contains("virado"));
+  });
+  window.addEventListener("scroll",progresso,{passive:true});
+  leitura.addEventListener("scroll",progresso,{passive:true});
+  window.addEventListener("resize",function(){
+    // Se o navegador já girou a tela sozinho, desfaz a rotação manual
+    // para o texto não ficar virado duas vezes.
+    if(document.body.classList.contains("virado")&&window.innerWidth>window.innerHeight){
+      definirVirado(false);
+    }else{
+      progresso();
+    }
+  });
+  window.addEventListener("orientationchange",function(){setTimeout(progresso,60);});
+  progresso();
+  var isIOS=/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  if(!isIOS) return;
+  Array.prototype.forEach.call(document.querySelectorAll("a.baixar"),function(button){
+    var url=button.getAttribute("href"),name=url.split("/").pop(),original=button.textContent;
+    var file=null,waiting=false;
+    function prepare(){
+      if(file) return;
+      fetch(url).then(function(r){if(!r.ok)throw new Error("download");return r.blob();})
+      .then(function(blob){file=new File([blob],name,{type:"application/pdf"});
+        if(waiting){waiting=false;button.textContent="Toque de novo para salvar.";}})
+      .catch(function(){if(waiting){waiting=false;button.textContent=original;}});
+    }
+    prepare();
+    button.addEventListener("click",function(event){
+      if(file&&navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
+        event.preventDefault();button.textContent=original;
+        navigator.share({files:[file]}).catch(function(){});return;
+      }
+      if(!file){event.preventDefault();waiting=true;button.textContent="Preparando o PDF…";prepare();}
+    });
+  });
+})();
+</script>
+</body>
+</html>

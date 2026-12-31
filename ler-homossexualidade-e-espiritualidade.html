@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Homossexualidade e espiritualidade. — Biblioteca Espírita.</title>
+<meta content="Estudo espírita gratuito para ler na tela, com o celular em pé ou deitado, e baixar em PDF se quiser." name="description"/>
+<style>
+:root{--base:19px;--escala:1;--teal:#123c42;--teal2:#17565c;--dourado:#c9a227;--papel:#fbf8ee;--texto:#22343a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Times New Roman",serif;background:#f4f1e6;color:var(--texto)}
+#progresso{position:fixed;top:0;left:0;height:4px;width:0;background:var(--dourado);z-index:30}
+.barra{position:sticky;top:0;z-index:20;background:rgba(18,60,66,.97);display:flex;align-items:center;gap:8px;padding:10px 12px;flex-wrap:wrap}
+.barra a,.barra button{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:16px;line-height:1.2;border-radius:999px;padding:11px 16px;text-decoration:none;cursor:pointer;border:2px solid transparent}
+.barra .voltar{background:#f7f2df;color:var(--teal)}
+.barra .baixar{background:transparent;color:#f7f2df;border-color:#e5c766;margin-left:auto}
+.barra button{background:#1d5a5e;color:#fff;min-width:52px}
+.capa{background:linear-gradient(160deg,#123c42,#1d5a5e);color:#f7f2df;text-align:center;padding:44px 22px 38px;border-bottom:5px solid var(--dourado)}
+.capa .colecao{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;letter-spacing:2.5px;font-size:13px;color:#e5c766;text-transform:uppercase}
+.capa h1{font-size:40px;line-height:1.15;font-weight:600;margin:14px auto 12px;max-width:760px}
+.capa .subtitulo{font-size:20px;font-style:italic;line-height:1.45;max-width:680px;margin:0 auto}
+.capa .dica{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;margin:22px auto 0;max-width:620px;background:rgba(247,242,223,.12);border:1.5px solid rgba(229,199,102,.65);border-radius:14px;padding:12px 16px}
+main{background:var(--papel);max-width:44rem;margin:0 auto;padding:30px 22px 44px;font-size:calc(var(--base) * var(--escala));line-height:1.65}
+main p{text-align:justify;margin-bottom:1em;hyphens:auto}
+main h2{font-size:1.55em;line-height:1.25;color:var(--teal);font-weight:600;margin:1.5em 0 .65em;padding-bottom:.3em;border-bottom:2px solid #d9c37a}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.22em;line-height:1.3;color:var(--teal2);font-weight:600;margin:1.35em 0 .55em}
+main ul{margin:0 0 1.1em 1.25em}
+main li{text-align:justify;margin-bottom:.55em}
+blockquote{margin:1.15em 0;padding:.95em 1.05em;border-radius:0 14px 14px 0;background:#fffdf4}
+blockquote.citacao{border-left:6px solid var(--teal2)}
+blockquote.parafrase{border-left:6px solid var(--dourado);border-top:1.5px dashed #d9c37a;border-right:1.5px dashed #d9c37a;border-bottom:1.5px dashed #d9c37a}
+blockquote p{margin-bottom:.55em}
+blockquote footer{font-size:.86em;line-height:1.45;color:#5c6a6e;text-align:right}
+ul.referencias{list-style:none;margin-left:0;font-size:.92em;line-height:1.55}
+ul.referencias li{margin-bottom:.8em}
+.fim{text-align:center;padding:26px 20px 40px;font-size:16px;color:#5c6a6e}
+.fim a{display:inline-block;margin:8px 4px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:17px;text-decoration:none;border-radius:999px;padding:14px 20px;background:var(--teal2);color:#fff}
+.fim a.baixar{background:#fffdf4;color:var(--teal2);border:2px solid var(--teal2)}
+#palco{min-height:100vh;min-height:100dvh}
+#leitura{min-height:100vh;min-height:100dvh;background:#f4f1e6}
+.barra .virar{background:#e5c766;color:var(--teal);border-color:#e5c766;flex:1 1 190px}
+body.virado{--base:21px;overflow:hidden;height:100vh;height:100dvh;background:#123c42}
+body.virado #palco{position:fixed;inset:0;overflow:hidden;background:#123c42;z-index:10}
+body.virado #leitura{position:absolute;left:50%;top:50%;width:100vh;width:100dvh;height:100vw;height:100dvw;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;transform:translate(-50%,-50%) rotate(90deg);transform-origin:center center;scrollbar-width:thin}
+body.virado #progresso{display:none}
+body.virado .barra{padding:8px 14px}
+body.virado .capa{padding:30px 28px 28px}
+body.virado .capa h1{font-size:38px}
+body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.6}
+@media (orientation:landscape) and (max-height:600px){
+  :root{--base:21px}
+  .barra{padding:8px 14px}
+  .capa{padding:30px 28px 28px}
+  .capa h1{font-size:38px}
+  main{max-width:56rem;width:96vw;padding:26px 34px 40px;line-height:1.6}
+}
+@media (max-width:420px){
+  .capa h1{font-size:33px}
+  .capa .subtitulo{font-size:18px}
+  main{padding:24px 18px 38px}
+  .barra a,.barra button{font-size:15px;padding:10px 13px}
+}
+
+/* Identificação das páginas do PDF na leitura, para anotação pela página. */
+.barra .pagina-atual{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:800;font-size:15px;line-height:1.2;color:var(--teal);background:#e5c766;border:2px solid #e5c766;border-radius:999px;padding:11px 14px;white-space:nowrap}
+.pagina-marco{display:flex;align-items:center;gap:14px;margin:1.7em 0 1.25em;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;font-weight:800;letter-spacing:.4px;color:var(--teal);text-align:center;scroll-margin-top:150px}
+.pagina-marco::before,.pagina-marco::after{content:"";flex:1;border-top:1.5px solid #d9c37a}
+.pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:6px 14px;white-space:nowrap}
+.capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
+.capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
+main p.continuacao-pagina,main li.continuacao-pagina{margin-top:0}
+/* Marcador no meio de frase/partido entre páginas: respiro curto, sem espaço grande separando a continuação. */
+.pagina-marco.pagina-marco-continuacao{margin:.45em 0}
+main p:has(+ .pagina-marco-continuacao),main li:has(+ .pagina-marco-continuacao),blockquote p:has(+ .pagina-marco-continuacao){margin-bottom:0}
+@media (max-width:600px){
+  .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
+  .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
+  .barra .voltar{grid-area:voltar;justify-self:start}
+  .barra .pagina-atual{grid-area:pagina;justify-self:end;align-self:center;font-size:14px;padding:10px 12px}
+  .barra .virar{grid-area:virar;min-width:0}
+  .barra #menor{grid-area:menor}
+  .barra #maior{grid-area:maior}
+  .barra button{min-width:46px}
+  .barra .baixar{grid-area:baixar;margin-left:0}
+  .barra a,.barra button{display:flex;align-items:center;justify-content:center;line-height:1.25}
+}
+body.virado .barra{display:flex;flex-wrap:wrap}
+@media (orientation:landscape) and (max-height:600px){
+  .barra{display:flex;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<div id="palco">
+<div id="leitura">
+<div id="progresso"></div>
+<nav class="barra">
+<a class="voltar" href="index.html?v=29">Voltar à biblioteca.</a>
+<span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 23.</span>
+<button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
+<button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
+<button aria-label="Aumentar a letra." id="maior" type="button">A+</button>
+<a class="baixar" download="" href="pdfs/homossexualidade-e-espiritualidade.pdf">Baixar PDF grátis.</a>
+</nav>
+<header class="capa">
+<div class="pagina-marco" data-pagina="1" id="pagina-1"><span>Página 1 de 23.</span></div>
+<div class="colecao">Biblioteca Espírita. Temas Espíritas para o Dia a Dia.</div>
+<h1>Homossexualidade e espiritualidade.</h1>
+<p class="subtitulo">Uma conversa sobre amor, família, respeito e fé à luz do Espiritismo.</p>
+<p class="dica">Para ler com a tela deitada, toque em <strong>Virar para ler deitado.</strong> e depois deite o celular. Para voltar, toque em <strong>Voltar para ler em pé.</strong></p>
+</header>
+<main>
+<div class="pagina-marco" data-pagina="2" id="pagina-2"><span>Página 2 de 23.</span></div>
+<h2>Como esta coleção foi feita.</h2>
+<p>Estes e-books foram idealizados, revisados e editados por mim, a partir de temas que eu escolhi e de leituras que acompanhei página por página.</p>
+<p>A produção contou com a ajuda importante de uma inteligência artificial, o Muse, que auxiliou na pesquisa das fontes, na organização do texto e na escrita.</p>
+<p>As citações foram conferidas nas obras indicadas, e as paráfrases estão identificadas, para você saber o que é palavra da fonte e o que é explicação nossa.</p>
+<p>É um trabalho de estudo e divulgação, feito com respeito pela Doutrina Espírita e por quem lê.</p>
+<p>Roberson.</p>
+<div class="pagina-marco" data-pagina="3" id="pagina-3"><span>Página 3 de 23.</span></div>
+<h2>Apresentação.</h2>
+<p>Este livro foi escrito para quem já ouviu uma frase que ficou pesando no peito.</p>
+<p>Talvez você seja homossexual e tenha ouvido que Deus não aceita você. Talvez tenha ouvido que está em pecado, que precisa ser curado, que sua orientação é castigo, desvio ou prova de que você vale menos diante de Deus. Talvez tenha aprendido a rezar escondido, a chorar escondido e a esconder de todo mundo uma parte inteira da sua vida, com medo de perder a família, o trabalho, os amigos e a fé ao mesmo tempo.</p>
+<p>Talvez você seja pai, mãe, avó, irmão ou irmã de alguém que contou, ou que ainda está tentando contar, que é homossexual. Talvez a notícia tenha chegado na cozinha, no carro, numa mensagem de celular ou depois de um silêncio comprido demais. E talvez você esteja dividido entre o amor que sente, a fé que aprendeu, o medo do que os outros vão dizer e uma pergunta que não sai da cabeça. E agora, o que eu faço?</p>
+<p>Seja qual for o seu lugar nessa conversa, este livro começa com um cuidado simples. Ninguém aqui é tratado como problema a ser resolvido.</p>
+<p>Antes de explicar qualquer coisa, é preciso acolher. Porque por trás da palavra homossexualidade existe uma pessoa. Existe um filho que ensaiou a conversa no caminho de casa. Existe uma filha que apagou e escreveu a mesma mensagem dez vezes antes de enviar. Existe uma mãe que ama e tem medo. Existe um pai que não sabe o que dizer e, por não saber, às vezes diz a coisa mais dura. Existe gente boa tentando viver com dignidade, trabalhar, amar, cuidar da família, ter fé e não fazer mal a ninguém.</p>
+<p>Também é preciso cuidar da palavra que usamos. Neste livro, dizemos homossexualidade, e não homossexualismo. Não é implicância com quem aprendeu a outra forma e usa sem maldade. É que o sufixo antigo, o ismo, soa como doença, como se fosse nome de enfermidade ou de desvio. Por isso essa forma caiu em desuso. Homossexualidade é a palavra respeitosa para falar da atração afetiva e sexual por pessoas do mesmo sexo. E orientação sexual é a expressão certa, porque não se trata de uma opção simples, como escolher uma roupa de manhã.</p>
+<p>Orientação sexual não é doença. Não é desvio. Não é castigo. Não é prova de inferioridade espiritual. Isso precisa ficar claro logo no começo, sem rodeio.</p>
+<p>O que este livro faz é conversar, em palavras simples, sobre os princípios que a Doutrina Espírita ensina e sobre os assuntos que a Codificação não tratou diretamente, como a homossexualidade nos termos de hoje. Vamos separar o que está na Codificação de Allan Kardec, o que é interpretação de autores espíritas que vieram depois e o que é reflexão desta coleção. Vamos ouvir, em paráfrase fiel e com fonte identificada, o que Raul Teixeira e Richard Simonetti disseram sobre dignidade, família, direitos e não discriminação. Vamos lembrar também o que o próprio Chico Xavier disse sobre o tema no programa Pinga-Fogo, da TV Tupi, e passar por Emmanuel e Divaldo Franco, sem esconder que parte da literatura espírita antiga usou linguagem e hipóteses que hoje machucam e não devem ser repetidas como sentença sobre ninguém.</p>
+<div class="pagina-marco" data-pagina="4" id="pagina-4"><span>Página 4 de 23.</span></div>
+<p>A ideia que atravessa estas páginas é simples. Deus não mede uma pessoa por um rótulo. A Doutrina chama qualquer pessoa, heterossexual ou homossexual, a amar, respeitar, ser fiel à palavra, não fazer mal ao outro, cuidar da família, trabalhar com honestidade e melhorar um pouco a cada dia. É por aí que a conversa começa.</p>
+<h2>A questão central.</h2>
+<p>Imagine um rapaz voltando para casa no fim da tarde.</p>
+<p>Ele tem vinte e poucos anos, trabalha, ajuda nas contas e mora com os pais. No ônibus, ensaia a conversa pela centésima vez. Mãe, pai, preciso contar uma coisa. Eu sou gay. Não é fase. Não é revolta. Não escolhi para machucar vocês. Eu só não consigo mais viver escondido.</p>
+<p>Ele desce do ônibus com o coração batendo forte. Na esquina de casa, quase desiste. Pensa no pai, que é calado e religioso. Pensa na mãe, que sempre diz que filho é para a vida inteira. Pensa no grupo da família, nas piadas que já ouviu, no sermão que já escutou, na frase que um dia ouviu numa reunião e que nunca esqueceu. Deus não aceita isso.</p>
+<p>Ele entra. A mãe está na cozinha. O pai está na sala. O jantar está quase pronto. E a conversa que ele ensaiou a tarde inteira precisa caber entre o cheiro da comida e o medo de perder a própria casa.</p>
+<p>Agora imagine essa mãe, algumas horas depois, deitada sem conseguir dormir.</p>
+<p>Ela ama o filho. Isso ela sabe. Mas também tem medo. Medo de ele sofrer na rua. Medo de a família se afastar. Medo de ter errado na criação. Medo de a fé dela estar dizendo uma coisa e o coração dizendo outra. Ela se pergunta se deve procurar um pastor, um padre, um centro espírita, um psicólogo ou simplesmente abraçar o filho e dizer que a casa continua sendo dele. Ela chora baixinho para não acordar ninguém e pensa numa frase que talvez seja a mais honesta da noite. Eu não quero perder meu filho.</p>
+<p>E imagine, por fim, uma senhora que frequenta uma casa espírita há muitos anos.</p>
+<p>Ela é generosa, trabalha na sopa, ajuda quem chega e reza por todo mundo. Um dia, um jovem homossexual começa a frequentar as palestras e pergunta se pode tomar passe e, com o tempo, ajudar no trabalho voluntário. Ela sente um incômodo que não sabe explicar. Não quer ser preconceituosa. Mas também aprendeu, ao longo da vida, um monte de coisas sobre certo e errado que nunca parou para examinar. Ela se pergunta, com sinceridade. O Espiritismo permite? Essa pessoa pode trabalhar aqui? O que Kardec disse sobre isso?</p>
+<p>É assim que o assunto costuma chegar. Não chega como teoria. Chega na cozinha, no ônibus, na cama sem sono e na porta da casa espírita.</p>
+<p>A pergunta central deste livro pode ser dita assim. Sou homossexual e ouvi que Deus não me aceita. Isso é verdade? A Doutrina Espírita me condena pela minha orientação, ou me chama, como chama qualquer pessoa, a amar, respeitar, ser fiel à palavra, não fazer mal ao outro e cuidar da minha vida espiritual? E, para pai, mãe e família que receberam a notícia, o que fazer para não romper o vínculo, não expulsar, não tentar forçar uma mudança e continuar amando sem abandonar?</p>
+<div class="pagina-marco" data-pagina="5" id="pagina-5"><span>Página 5 de 23.</span></div>
+<p>A resposta curta, para você já saber onde estamos pisando, é esta. Kardec não condenou a homossexualidade. Ele deixou princípios de igualdade, amor, caridade e não julgamento. A orientação de uma pessoa não a torna inferior diante de Deus, não é doença a ser curada e não autoriza ninguém a expulsar, humilhar ou tentar converter quem quer que seja. O que a Doutrina cobra de qualquer pessoa é conduta: respeito, fidelidade, responsabilidade, caridade e não fazer mal ao outro. Isso vale igual para heterossexual e para homossexual.</p>
+<p>Agora vamos devagar. Primeiro, o que o Espiritismo ensina. Depois, como isso desce para a cozinha, para o quarto sem sono e para a vida de todo dia.</p>
+<h2>O que o Espiritismo nos ensina.</h2>
+<h3>Uma honestidade necessária logo no começo.</h3>
+<p>Antes de qualquer citação, precisamos ser honestos com você.</p>
+<p>Allan Kardec não escreveu um capítulo sobre a palavra homossexualidade. Ele viveu no século dezenove, numa época em que o assunto nem era nomeado do jeito que nomeamos hoje. A Codificação não tratou diretamente de relações entre pessoas do mesmo sexo, e os princípios dela, como caridade, igualdade e não julgamento, é que orientam a reflexão sobre o assunto. Quem disser que Kardec escreveu uma frase direta sobre isso, para um lado ou para o outro, está inventando.</p>
+<p>Neste livro, autores complementares como Raul Teixeira, Richard Simonetti, Chico Xavier, Emmanuel e Divaldo Franco entram em paráfrase fiel referenciada, sem aspas, porque suas obras são protegidas e este e-book foi feito para poder ser publicado sem depender de autorização de editora. Citação literal, entre aspas, só aparece em obra de domínio público, conferida e curta. Comentário é reflexão desta coleção, sem ser confundido com palavra de Kardec ou de espírito comunicante.</p>
+<p>Dito isso, vamos aos fundamentos.</p>
+<h3>O Espírito não tem sexo como o corpo.</h3>
+<p>A primeira coisa que Kardec ensina e que muda a conversa é esta. Sexo pertence ao corpo, não à essência do Espírito.</p>
+<p>Em <em>O Livro dos Espíritos</em>, parte segunda, capítulo IV, na seção sobre os sexos nos Espíritos, a questão 200 pergunta se os Espíritos têm sexos. A resposta é curta.</p>
+<blockquote class="citacao"><p>“Não como o entendeis, pois que os sexos dependem da organização.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, parte segunda, capítulo IV, questão 200.</footer></blockquote>
+<p>Organização, aqui, é o corpo, o organismo. Quer dizer que ser homem ou mulher, do ponto de vista do corpo, é uma condição da encarnação, não a identidade última do Espírito. Na mesma resposta, em paráfrase, os Espíritos acrescentam que entre eles há amor e simpatia, mas baseados na concordância dos sentimentos. Repare nisso. No mundo espiritual, o que aproxima não é a forma do corpo. É a semelhança dos sentimentos.</p>
+<div class="pagina-marco" data-pagina="6" id="pagina-6"><span>Página 6 de 23.</span></div>
+<p>A questão 201 pergunta se o Espírito que animou um corpo de homem pode animar um corpo de mulher, e vice-versa. A resposta, em paráfrase, é que sim, certamente, porque são os mesmos os Espíritos que animam os homens e as mulheres. Não existem duas espécies de alma, uma masculina e outra feminina, separadas para sempre. O mesmo Espírito pode viver experiências em corpos diferentes, ao longo das existências, aprendendo com cada uma delas.</p>
+<p>A questão 202 pergunta o que o Espírito prefere ao encarnar. A resposta, em paráfrase, é que isso pouco lhe importa, porque o que o guia na escolha são as provas por que haja de passar. Prova, na linguagem espírita, é a experiência que a vida apresenta para aprendizado e crescimento. Não é castigo automático, nem sentença. É o terreno onde a pessoa vai exercitar paciência, coragem, amor, responsabilidade e outras qualidades que ainda está aprendendo.</p>
+<p>No comentário de Kardec a essa questão está a frase mais direta do tema.</p>
+<blockquote class="citacao"><p>“Os Espíritos encarnam como homens ou como mulheres, porque não têm sexo.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, parte segunda, capítulo IV, comentário à questão 202.</footer></blockquote>
+<p>Mas a frase faz uma coisa importante. Ela tira o chão de qualquer ideia de inferioridade espiritual baseada no corpo. Se o Espírito não tem sexo como o corpo, ninguém é espiritualmente menor por causa da forma como ama ou por causa do corpo em que nasceu. Diante de Deus, o que conta é o Espírito, sua conduta, seu esforço de bem e sua capacidade de amar.</p>
+<h3>Igualdade de direitos e mesma natureza espiritual.</h3>
+<p>A segunda coisa que Kardec ensina é a igualdade.</p>
+<p>Em <em>O Livro dos Espíritos</em>, parte terceira, capítulo IX, que trata da lei de igualdade, as questões 817 a 822 falam dos direitos do homem e da mulher. A questão 817 pergunta se homem e mulher são iguais perante Deus e têm os mesmos direitos. A resposta lembra, em forma de pergunta, que Deus deu a ambos a inteligência do bem e do mal e a faculdade de progredir. A questão 818 atribui a inferioridade moral da mulher em certos lugares ao predomínio injusto e cruel do homem, às instituições sociais e ao abuso da força sobre a fraqueza. A questão 820 afirma, em paráfrase, que a força dada a um sexo é para proteger o outro, não para escravizá-lo. E a questão 822 conclui, em paráfrase, que a lei humana, para ser equitativa, deve consagrar a igualdade dos direitos do homem e da mulher, e que os sexos só existem na organização física, pois os Espíritos podem encarnar num e noutro.</p>
+<p>Esse trecho também traz linguagem do século dezenove sobre funções de homem e mulher, que este livro não transforma em regra para hoje. O núcleo que permanece é igualdade de direitos e mesma natureza espiritual.</p>
+<h3>A união se funda na afeição e na lei de amor.</h3>
+<p>A terceira coisa é sobre casamento e união. E aqui o cuidado precisa ser ainda maior, para não inventar um Kardec que não existiu.</p>
+<div class="pagina-marco" data-pagina="7" id="pagina-7"><span>Página 7 de 23.</span></div>
+<p>Em <em>O Livro dos Espíritos</em>, parte terceira, capítulo IV, as questões 695 a 701 tratam do casamento. A questão 695 define casamento, em paráfrase, como a união permanente de dois seres, e responde assim.</p>
+<blockquote class="citacao"><p>“É um progresso na marcha da Humanidade.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, parte terceira, capítulo IV, questão 695.</footer></blockquote>
+<p>A questão 696 diz, em paráfrase, que abolir o casamento seria regressão à vida dos animais, e o comentário de Kardec liga o casamento à solidariedade fraterna. A questão 697 diz que a indissolubilidade absoluta do casamento é lei humana, contrária à lei da Natureza, e que os homens podem modificar suas leis. E a questão 701, ao tratar da poligamia, traz a frase mais útil para pensar o afeto.</p>
+<blockquote class="citacao"><p>“O casamento, segundo as vistas de Deus, tem que se fundar na afeição dos seres que se unem.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, parte terceira, capítulo IV, questão 701.</footer></blockquote>
+<p>Em <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXII, que comenta a frase de Jesus sobre não separar o que Deus juntou, os itens 2 a 4 fazem uma distinção importante. Em paráfrase, o item 2 separa a lei de Deus, imutável, das leis humanas, que mudam com os tempos, os lugares e o progresso da inteligência. O item 3 afirma que, ao lado da lei material da união dos sexos, há outra lei divina e exclusivamente moral, a lei de amor, e diz que Deus quis a união não só pelos laços da carne, mas também pelos da alma, criticando casamentos feitos por orgulho, vaidade, cupidez e interesses materiais, sem afeição. O item 4 mantém a utilidade da lei civil para regular as relações sociais e os interesses das famílias, embora ela seja variável.</p>
+<p>Agora, a honestidade de novo. Esse capítulo parte de uma passagem do Evangelho que fala em homem e mulher e liga a união dos sexos à reprodução. Portanto, não é verdade dizer que Kardec tratou diretamente do casamento entre pessoas do mesmo sexo. Ele não tratou. O que podemos fazer, e é o que esta coleção faz, é refletir hoje a partir dos princípios que ele deixou: união fundada na afeição, lei de amor acima da forma, solidariedade fraterna e leis humanas que mudam na história. Essa reflexão é nossa, identificada como interpretação autoral, não como citação de Kardec.</p>
+<p>E, refletindo assim, a pergunta muda. Em vez de perguntar apenas qual é a forma do casal, passamos a perguntar o que a Doutrina sempre perguntou. Há afeição verdadeira? Há respeito? Há fidelidade à palavra? Há cuidado mútuo na doença, na velhice e na dificuldade? Há responsabilidade com a casa, com os filhos, se houver, e com a vida em comum? Há amor que constrói ou há apenas interesse, vaidade e uso do outro? Essas perguntas valem para qualquer casal. E é com o mesmo respeito dado a qualquer casal que o amor e o afeto entre duas pessoas devem ser tratados, sem tolerância condescendente e sem transformar ninguém em exemplo ou lição para os outros.</p>
+<h3>Caridade, amor ao próximo e não julgamento.</h3>
+<p>Se há um coração neste livro, ele está aqui.</p>
+<div class="pagina-marco" data-pagina="8" id="pagina-8"><span>Página 8 de 23.</span></div>
+<p>Em <em>O Livro dos Espíritos</em>, parte terceira, capítulo XI, a questão 886 pergunta qual é o verdadeiro sentido da palavra caridade, como Jesus a entendia. A resposta é uma das frases mais bonitas da Codificação.</p>
+<blockquote class="citacao"><p>“Benevolência para com todos, indulgência para as imperfeições dos outros, perdão das ofensas.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, parte terceira, capítulo XI, questão 886.</footer></blockquote>
+<p>Benevolência para com todos. Todos. Sem exceção escondida no rodapé. Indulgência para as imperfeições dos outros, ou seja, olhar o outro com brandura, sem pressa de condenar. Perdão das ofensas, que é não guardar a pedra na mão esperando a primeira oportunidade.</p>
+<p>No comentário a essa questão, Kardec explica, em paráfrase, que amar o próximo é fazer-lhe todo o bem possível que desejaríamos que nos fosse feito, e que a caridade abrange todas as relações com os semelhantes, não só a esmola. Caridade, portanto, não é só dar uma moeda ou uma cesta básica, embora isso também seja bom. Caridade é o jeito de tratar as pessoas. É como falamos do filho que contou que é gay. É como recebemos quem chega à casa espírita. É como comentamos a vida do vizinho. É se a nossa boca abençoa ou fere.</p>
+<p>Em <em>O Evangelho Segundo o Espiritismo</em>, capítulo XI, que trata de amar o próximo como a si mesmo, o item 9, instrução atribuída a Fénelon, amplia o próximo para a Humanidade inteira, sem limite de família, seita ou nação. Isso quer dizer que a pessoa homossexual não é próximo de segunda classe. Não é próximo pela metade. Não é próximo só se esconder quem é. O próximo é a Humanidade inteira, e ela está dentro, não fora.</p>
+<p>No capítulo X do mesmo livro, sobre os bem-aventurados que são misericordiosos, os itens 16 e 17 tratam da indulgência. Em paráfrase, o item 16, instrução atribuída a José, Espírito protetor, define a indulgência como sentimento doce e fraternal, que não divulga os defeitos alheios e só se ocupa dos maus atos de outrem para prestar serviço, atenuando-os. O item 17, instrução atribuída a João, bispo de Bordéus, recomenda ser indulgente com as faltas alheias e severo só com as próprias ações.</p>
+<p>Severo consigo. Indulgente com os outros. Repare como a gente costuma fazer o contrário. Com a gente, arranjamos desculpa para tudo. Com o outro, viramos juiz, promotor e carrasco numa pessoa só. A Doutrina pede o caminho inverso. E pede isso justamente nos assuntos em que a condenação vem fácil, vestida de defesa da moral.</p>
+<p>Isso não quer dizer que não exista discernimento. O próprio capítulo X admite repreender o mal com caridade, cautela e utilidade real. O que ele não admite é criticar para desacreditar a pessoa, expor, zombar, humilhar ou se colocar como dono da consciência alheia. Condenação, exposição, chacota e julgamento moral da pessoa homossexual contrariam a indulgência ensinada no Evangelho segundo o Espiritismo. Quem faz isso em nome da fé precisa parar e perguntar se está defendendo Deus ou apenas defendendo o próprio preconceito com palavras religiosas.</p>
+<div class="pagina-marco" data-pagina="9" id="pagina-9"><span>Página 9 de 23.</span></div>
+<h3>O que a Doutrina cobra é conduta.</h3>
+<p>A última base da Codificação é a que organiza tudo o resto. Responsabilidade moral é sobre conduta.</p>
+<p>Em <em>O Livro dos Espíritos</em>, parte terceira, capítulo X, a questão 843 trata do livre-arbítrio.</p>
+<blockquote class="citacao"><p>“Pois que tem a liberdade de pensar, tem igualmente a de obrar. Sem o livre-arbítrio, o homem seria máquina.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, parte terceira, capítulo X, questão 843.</footer></blockquote>
+<p>Livre-arbítrio, em palavras simples, é a liberdade de pensar e de agir, e a responsabilidade que vem junto. Na parte terceira, capítulo I, as questões 629, 630, 632 e 642 definem, em paráfrase, moral como regra de bem proceder, bem como o que é conforme à Lei de Deus, o critério de fazer aos outros o que quereríamos que nos fizessem e a ideia de que não basta não fazer o mal, é preciso fazer o bem no limite das próprias forças. Em <em>O Evangelho Segundo o Espiritismo</em>, capítulo XVII, itens 3 e 4, o homem de bem é descrito, em paráfrase, como quem pratica justiça, amor e caridade, faz o bem sem esperar recompensa, é indulgente, respeita os direitos de todos e procura corrigir os próprios defeitos.</p>
+<p>Junte tudo e a pergunta espírita fica clara. Não é qual é o rótulo da pessoa. É como ela vive. Ela ama? Respeita? É fiel à palavra? Não prejudica? Faz o bem que pode? Assume responsabilidades? Cuida de quem depende dela? Pede desculpa quando erra? Esse é o critério. E ele vale igual para heterossexual e para homossexual, sem desconto e sem cobrança extra.</p>
+<p>Um cuidado importante. Livre-arbítrio não deve ser usado para dizer que a pessoa escolheu ser homossexual nesta vida, como quem escolhe uma camisa. Na Codificação, livre-arbítrio trata de atos e responsabilidade, não de uma suposta escolha simples da orientação sexual. A pessoa é responsável pelo que faz com a própria vida, pelo respeito que tem ou não tem, pela fidelidade que cumpre ou quebra, pelo bem que realiza ou deixa de realizar. Não é culpada por existir do jeito que é.</p>
+<h3>O que Raul Teixeira disse.</h3>
+<p>Vale ouvir também quem veio depois de Kardec e falou diretamente do assunto. Comecemos por José Raul Teixeira, um dos oradores espíritas brasileiros mais conhecidos, que tratou do tema em entrevista, em programa de televisão e em obras psicografadas atribuídas ao Espírito Camilo. O que segue é paráfrase fiel, com a fonte identificada, nas palavras desta coleção.</p>
+<p>Em entrevista publicada na revista <em>O Consolador</em>, ano 2, número 90, em 18 de janeiro de 2009, Raul Teixeira foi perguntado sobre a oficialização do casamento entre pessoas do mesmo sexo e sobre adoção. Em paráfrase, ele respondeu que a lei apenas formaliza uniões que já existem e que precisam de disciplina jurídica quanto a direitos, bens, pensão e vida comum. Sustentou que tradição ou preconceito não justificam negar essa oficialização, porque nenhuma lei impede, de fato, que duas pessoas do mesmo sexo vivam juntas, cuidem-se e amem-se. Sobre adoção, ele comparou o abandono e a institucionalização da criança com o amparo por um </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="10" id="pagina-10"><span>Página 10 de 23.</span></div><p class="continuacao-pagina">casal homoafetivo e afirmou, atribuindo o ensinamento ao Espírito Camilo, que o amor, em si, não tem sexo, e que impedir a adoção por esse motivo seria hipocrisia ou indiferença diante da criança órfã ou abandonada.</p>
+<p>No programa <em>Vida e Valores</em> número 160, gravado em 2008 sob coordenação da Federação Espírita do Paraná, Raul Teixeira tratou do sofrimento de quem sente atração homossexual, mas teme a punição social e tenta permanecer externamente heterossexual. Em paráfrase, ele afirmou que não é feio ser hetero, homo ou bi, e que o decisivo é dignidade, honestidade, trabalho e ajuda ao próximo, disciplinando a expressão da sexualidade. Também reconheceu que conflitos graves podem precisar de ajuda psicológica, médica ou religiosa.</p>
+<p>Essa fala separa vergonha de dignidade. Vergonha é o que a sociedade coloca nas costas da pessoa. Dignidade é o que ela constrói com a própria conduta.</p>
+<p>Na obra <em>Desafios da Vida Familiar</em>, atribuída ao Espírito Camilo e psicografada por Raul Teixeira, há uma passagem sobre adoção por casais homossexuais que converge com a entrevista. Em paráfrase, o texto afirma que Deus vê as intenções, que o amor dedicado a uma criança independe da orientação dos pais adotivos, que cuidar de uma criança pode amadurecer afetivamente o casal e que a criança não copiará necessariamente a orientação dos pais, até porque muitos filhos homossexuais nascem em famílias heterossexuais. O texto também critica castigos físicos e psicológicos e tentativas forçadas de impor aos filhos práticas tidas como compatíveis com o corpo, observando que essas imposições costumam fracassar diante da força das inclinações, e defende o lar como porto seguro, para que a discriminação não empurre a pessoa ao sofrimento psíquico ou a desistir da vida.</p>
+<p>Lar como porto seguro. Guarde essa imagem, porque ela resume o papel da família neste assunto. Porto seguro não é lugar onde o barco é julgado. É lugar onde ele se abriga da tempestade para não afundar.</p>
+<p>É preciso dizer também, com a mesma honestidade, que nem tudo o que está nas obras ligadas a Raul e Camilo usa a linguagem que usamos hoje. Em <em>Educação e Vivências</em>, capítulo 10, obra de 1993, o texto mistura uma pergunta bonita sobre onde estaria a condenação por um homem amar outro homem ou uma mulher amar outra mulher com termos pejorativos sobre a vivência sexual e com a recomendação de identificar na inclinação um chamado expiatório à disciplina. E resumos da obra <em>Desafios da Vida Familiar</em> atribuem a ela uma lista de possíveis raízes da homossexualidade, incluindo influência educacional, cultura, curiosidade, pressão obsessiva, questões expiatórias e culpa por uso abusivo da sexualidade no passado.</p>
+<p>Este livro não esconde isso, porque esconder seria apresentar Raul de forma seletiva e idealizada. Mas também não repete essas hipóteses como explicação da vida de ninguém. Culpa, obsessão, perturbação e expiação, apresentadas como diagnóstico da orientação de uma pessoa concreta, machucam e não têm base na Codificação como sentença. O que aproveitamos de Raul, com fonte identificada, é onde ele defende dignidade, família, direitos, adoção e não discriminação. O resto fica registrado como linguagem e hipótese de época, para estudo crítico, não como orientação ao leitor.</p>
+<div class="pagina-marco" data-pagina="11" id="pagina-11"><span>Página 11 de 23.</span></div>
+<h3>O que Richard Simonetti disse.</h3>
+<p>Richard Simonetti foi um dos divulgadores espíritas brasileiros mais lidos, conhecido pela clareza ao tratar de temas do cotidiano. Ele também falou diretamente da homossexualidade, em artigo, em livros e em reportagem do jornal do centro espírita que ele ajudou a construir em Bauru. Também aqui, o que segue é paráfrase fiel referenciada.</p>
+<p>No artigo “Homossexualidade”, publicado na Agenda Espírita Brasil em 29 de setembro de 2017 e republicado no <em>Correio Espírita</em> de novembro de 2017, Simonetti parte das questões 200 e 201 de <em>O Livro dos Espíritos</em>, sobre o Espírito não ter sexo como o corpo e poder reencarnar como homem ou mulher. Depois de apresentar hipóteses sobre origens, ele conclui, em paráfrase, que, qualquer que seja a origem atribuída à homossexualidade, a postura espírita deve ser de respeito, sem discriminação. E questiona quem pergunta se homossexuais podem frequentar reuniões mediúnicas, aplicar passes ou associar-se ao centro espírita, dizendo que essas indagações sugerem pensamento preconceituoso e que o que se deve exigir dessas pessoas não é nada além do que se espera de qualquer religioso: disciplina, dedicação, desejo de servir e respeito à liberdade de consciência.</p>
+<p>Essa conclusão é importante porque ela coloca a pergunta no lugar certo. A pergunta não é se a pessoa homossexual pode entrar. A pergunta é por que alguém achou que ela não poderia. Se o critério para trabalhar na casa espírita é disciplina, dedicação, desejo de servir e conduta, esse critério se aplica a todos. Nem barrar por orientação, nem facilitar por pena. Mesmo critério, mesma dignidade.</p>
+<p>Na obra <em>Reencarnação — Tudo o que você precisa saber</em>, publicada pela Editora CEAC, Simonetti volta ao ponto ao responder se o homossexual pode ser colaborador do centro espírita e trabalhar como médium. Em paráfrase, ele condena qualquer discriminação e não vê razão para impedir essa colaboração, salvo envolvimento em relacionamentos promíscuos, restrição que ele estende também ao heterossexual, por considerar a promiscuidade incompatível com atividades espirituais.</p>
+<p>Não é a orientação que impede. É a conduta irresponsável, em qualquer pessoa. Promiscuidade, traição e abuso são questões de comportamento e caráter, não de orientação.</p>
+<p>Na reportagem “Homossexualidade — Entendendo e respeitando essa condição humana”, publicada no jornal Momento Espírita, do Centro Espírita Amor e Caridade de Bauru, ano IV, número 41, maio de 2013, página 5, Simonetti é apresentado falando da família e da união. Em paráfrase, ele diz que famílias entram em crise ao constatar a homossexualidade de um membro e que filhos são expulsos de casa ao assumi-la; que pessoas homossexuais enfrentam dificuldades sociais, familiares e religiosas; que a pessoa homossexual não deve sentir-se culpada nem ser rejeitada por familiares e amigos como imoral; que homossexualidade não deve ser confundida com promiscuidade; que a união entre pessoas do mesmo sexo atende a necessidades afetivas e sempre existiu; que o casamento civil entre pessoas do mesmo sexo é admissível como oficialização e preservação de direitos, como herança; e que, quanto a bênção religiosa, o Espiritismo não tem ritos </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="12" id="pagina-12"><span>Página 12 de 23.</span></div><p class="continuacao-pagina">nem oficiantes, de modo que pedir a bênção de Deus para uma união, homo ou heterossexual, é ato pessoal dos parceiros.</p>
+<p>Também com Simonetti é preciso honestidade histórica. Em obras mais antigas, como <em>Não pise na bola</em>, capítulo 15, escrito para jovens, ele usa a expressão inversão sexual, explica a homossexualidade principalmente como problema expiatório ou, em alguns casos, como escolha de Espíritos evoluídos para canalizar energias em tarefas, e classifica outras situações como viciação, incluindo uma condenação da bissexualidade. No artigo de 2017, ele também admite uma categoria de viciação que poderia ser superada pela vontade, comparando-a a vícios.</p>
+<p>Este livro não usa essa parte como fundamento, e explica por quê. Comparar orientação sexual a vício e sugerir superação pela vontade pode ser lido como promessa de cura ou conversão, e isso não é acolhimento, é pressão. Além disso, a linguagem antiga mistura orientação sexual com identidade de gênero, falando em sentir-se mulher num corpo masculino ou homem num corpo feminino, quando hoje sabemos que são coisas diferentes. Orientação sexual diz respeito à atração afetiva e sexual. Identidade de gênero diz respeito a como a pessoa se reconhece. Um homem gay continua se reconhecendo homem. Uma mulher lésbica continua se reconhecendo mulher. Misturar os dois assuntos só aumenta a confusão e o preconceito.</p>
+<p>O que aproveitamos de Simonetti, com fonte identificada, é onde ele defende respeito, não discriminação, participação no centro espírita, família sem expulsão, união afetiva com direitos e liberdade de consciência. A linguagem datada e as hipóteses de viciação ficam fora, registradas aqui apenas para você saber que elas existiram e por que este livro escolhe outra linguagem.</p>
+<h3>O que Chico Xavier disse no Pinga-Fogo.</h3>
+<p>Há uma fala do próprio Chico Xavier que merece entrar nesta conversa, porque ela foi dita ao vivo, diante do Brasil inteiro, numa época em que o assunto era tratado com medo, piada e condenação.</p>
+<p>Em 1971, Chico Xavier participou do programa Pinga-Fogo, da TV Tupi de São Paulo. Na primeira entrevista, transmitida em 28 de julho daquele ano, uma pergunta enviada por uma telespectadora pediu que ele explicasse a homossexualidade e o comportamento sexual à luz da Doutrina Espírita. A pergunta usava a palavra da época, homossexualismo, e falava também em perturbação do comportamento sexual. Chico respondeu dizendo que tinha tido entendimentos sobre o assunto com Espíritos amigos, notadamente com Emmanuel. O que segue é paráfrase fiel referenciada.</p>
+<p>Em paráfrase, Chico afirmou que a homossexualidade, a bissexualidade e a assexualidade são condições da alma humana e não devem ser interpretadas como fenômenos espantosos nem como motivo para o ridículo da humanidade. Disse que as pessoas com sentimentos de homossexualidade ou bissexualidade são dignas do maior respeito, tanto quanto a maioria que vive uma sexualidade considerada normal. Acrescentou que o comportamento sexual da humanidade sofreria, no futuro, revisões muito grandes, com a ciência distinguindo melhor quem pode cooperar na procriação e quem está numa condição de esterilidade. E lembrou que a criatura humana não é chamada apenas à fecundidade física, mas também à </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="13" id="pagina-13"><span>Página 13 de 23.</span></div><p class="continuacao-pagina">fecundidade espiritual, isto é, a gerar bem, educação, cultura, caridade e valores que continuam nas outras pessoas.</p>
+<p>Na mesma resposta, em paráfrase, Chico separou essa condição da personalidade dos problemas de desequilíbrio e do que chamou de viciação nas relações humanas. Ele falou de conflitos ligados à condição da alma em prova ou em tarefa específica e disse que o assunto mereceria muito estudo, com segurança e respeito recíproco. No fecho, ele comparou as potências humanas, como visão, audição, inteligência, mãos e pés, dadas para a educação e para o rendimento do bem, e perguntou, em sentido de reflexão, se o sexo e suas várias manifestações deveriam ser sentenciados às trevas.</p>
+<p>Meses depois, em dezembro de 1971, Chico voltou ao Pinga-Fogo e o tema apareceu de novo, ligado à homossexualidade e à transexualidade no sentido reencarnatório. Também em paráfrase, ele pediu que não se desconsiderassem os irmãos que estão na Terra em condições que chamou de inversivas do ponto de vista do sexo, realizando tarefas edificantes no caminho da redenção dos próprios valores íntimos. Disse que isso devia ser considerado com muito respeito e manifestou a esperança de que a legislação do futuro, em novas faixas de entendimento humano, soubesse incorporar à família humana todos os filhos da Terra, sem abalar as bases da família e sem que a frustração afetiva continuasse sendo um flagelo para milhões de pessoas. Ele chamou a frustração afetiva de uma espécie de fome capaz de superlotar sanatórios e gerar processos obscuros de obsessão, e esperou leis mais magnânimas, fundadas na família humana, para que o caráter estivesse acima dos sinais do corpo e os problemas afetivos fossem resolvidos com o máximo respeito.</p>
+<p>É preciso ler essa fala com os cuidados que usamos neste livro inteiro. Chico falou em 1971, com palavras da época, como homossexualismo e condições inversivas, que hoje não usamos porque soam como doença, desvio ou inversão da pessoa. Ele também falou em prova, tarefa e redenção dos valores íntimos, que são hipóteses e linguagem da interpretação espírita dele e de Emmanuel, não diagnóstico da vida de ninguém. Este livro não transforma essas expressões em culpa, inferioridade ou obrigação de cura. O que fica, e fica forte, é o centro da resposta dele em rede nacional: não ridicularizar, respeitar, estudar, reconhecer fecundidade espiritual além da física, não sentenciar o sexo às trevas e esperar leis e famílias capazes de acolher todos os filhos da Terra com o caráter acima dos sinais do corpo.</p>
+<p>Para quem ouviu a vida inteira que Deus não aceita, essa fala de Chico tem um peso especial. Não porque Chico seja dono da verdade ou porque uma entrevista substitua a Codificação. Mas porque um homem conhecido pela caridade, diante de jornalistas, plateia e milhões de telespectadores, não respondeu com condenação. Respondeu com respeito.</p>
+<h3>O que Emmanuel e Divaldo Franco acrescentam.</h3>
+<p>Outros dois autores complementares ajudam, cada um com seu cuidado.</p>
+<p>Emmanuel, pela psicografia de Chico Xavier, dedicou o capítulo 21 da obra <em>Vida e Sexo</em> ao tema, com o título “Homossexualidade”. O capítulo abre com a questão 202 de <em>O Livro dos Espíritos</em>, aquela sobre o Espírito pouco se importar de encarnar como homem ou mulher. Em paráfrase, Emmanuel relaciona a homossexualidade à reencarnação e às experiências do Espírito em posições de feminilidade e </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="14" id="pagina-14"><span>Página 14 de 23.</span></div><p class="continuacao-pagina">masculinidade ao longo de muitas existências; afirma que milhões de homens e mulheres nessa experiência pedem atenção e respeito em pé de igualdade com heterossexuais; relativiza conceitos de normalidade e anormalidade baseados só em sinais do corpo, colocando a dignidade na conduta, no bem que a pessoa sustenta ou no mal que causa; apresenta possibilidades diferentes para a experiência, incluindo encargos particulares, obrigações regenerativas e tarefas escolhidas por Espíritos cultos e sensíveis; e, no fecho, pede amparo educativo adequado e afirma que erros e acertos no amor e no sexo são analisados pelo mesmo critério de justiça e misericórdia, porque pertencem à intimidade da consciência.</p>
+<p>Mesmo critério de justiça e misericórdia, sem acepção de rótulo. Essa é a parte que este livro guarda com mais carinho.</p>
+<p>O cuidado com Emmanuel é o mesmo que tivemos com os outros. O capítulo usa linguagem de época, aproxima homossexualidade e transexualidade, que hoje são conceitos distintos, e apresenta hipóteses reencarnatórias, como abuso anterior das faculdades ligadas ao sexo, que podem ferir se forem apresentadas como diagnóstico da vida de alguém. Hipótese não é sentença. Ninguém pode olhar para uma pessoa e declarar por que ela é como é em nome de uma vida passada que ninguém viu.</p>
+<p>Divaldo Franco, no capítulo 7 da obra <em>Sexo e Consciência</em>, também intitulado “Homossexualidade”, trata do assunto a partir de palestras e seminários organizados em livro. Em paráfrase, ele reconhece que a Organização Mundial da Saúde retirou a homossexualidade da categoria de doenças e que não se trata de problema psiquiátrico; recomenda evitar confronto e agressividade e não impor a própria orientação aos outros; e, segundo sínteses da obra, conclui acolhendo quem encontrou equilíbrio no afeto por pessoa do mesmo sexo, orientando relacionamento saudável e condenando discriminação. Ao mesmo tempo, ele apresenta a homossexualidade como tendência com origem na vida espiritual, ligada a polaridades e experiências anteriores, e recomenda sublimação, que é canalizar a energia sexual para outras realizações.</p>
+<p>Há uma tensão aí, e este livro não finge que ela não existe. De um lado, não é doença, não discriminar, relacionamento saudável. De outro, hipótese de polaridade e recomendação de sublimação, que pode soar como se a pessoa homossexual tivesse uma obrigação moral extra que o heterossexual não tem. A posição desta coleção é clara. Sublimação, abstinência ou celibato podem ser escolha pessoal de qualquer pessoa, por motivos próprios, e merecem respeito quando são escolha livre. O que não podem ser é obrigação imposta só a quem é homossexual, como condição para ser aceito por Deus ou pela casa espírita. Isso criaria dois pesos e duas medidas, e a Doutrina que aprendemos com Kardec não trabalha com dois pesos para a mesma conduta.</p>
+<h2>Entendendo a lição.</h2>
+<h3>Orientação, comportamento e caráter são três coisas diferentes.</h3>
+<p>Muita confusão nasce de misturar três palavras que precisam ficar separadas.</p>
+<div class="pagina-marco" data-pagina="15" id="pagina-15"><span>Página 15 de 23.</span></div>
+<p>Orientação sexual é a direção da atração afetiva e sexual da pessoa. Há quem se atraia por pessoas do sexo oposto, quem se atraia por pessoas do mesmo sexo e quem se atraia por ambos. Isso não é doença, não é desvio e não é escolha simples feita para provocar a família ou a religião.</p>
+<p>Comportamento é o que a pessoa faz. É como ela trata quem ama, se é fiel ou trai, se respeita ou abusa, se assume responsabilidades ou foge delas, se usa o outro como objeto ou constrói uma relação de cuidado. Comportamento se escolhe, se educa e se responde por ele.</p>
+<p>Caráter é o conjunto das qualidades morais da pessoa ao longo do tempo. Honestidade, generosidade, paciência, humildade, coragem de pedir desculpa, disposição para fazer o bem. Caráter se constrói, um dia de cada vez, em qualquer orientação.</p>
+<p>A Doutrina cobra comportamento e caráter. Não cobra que a pessoa deixe de ser quem é para merecer amor. Um heterossexual que trai, humilha, abandona os filhos e trata a companheira ou o companheiro como objeto está em falta grave com a lei de amor, por mais que o rótulo dele seja considerado normal pela vizinhança. Um homossexual que ama com fidelidade, cuida da casa, respeita a família, trabalha com honestidade e faz o bem que pode está cumprindo a lei de amor, por mais que alguém na rua torça o nariz. Deus não faz a conta pelo rótulo. Faz pela vida.</p>
+<p>Por isso, promiscuidade, traição e abuso precisam ser nomeados pelo nome certo. São problemas de conduta. Existem em qualquer orientação e devem ser enfrentados em qualquer orientação, com a mesma seriedade e sem usar a orientação de ninguém como desculpa ou como acusação. Dizer que homossexualidade é sinônimo de promiscuidade é preconceito, não doutrina. Simonetti já separava as duas coisas, e a Codificação, ao cobrar conduta de todos, separa também.</p>
+<h3>Hipótese não é doutrina, e nenhuma hipótese autoriza julgar.</h3>
+<p>Você vai encontrar, em livros e palestras espíritas, explicações sobre por que uma pessoa seria homossexual. As mais comuns falam de muitas encarnações num mesmo sexo, de polaridade psicológica que não acompanha o corpo, de provas escolhidas, de tarefas especiais e, nas versões mais duras, de expiação por abusos sexuais em vidas passadas.</p>
+<p>É importante entender o estatuto dessas explicações. Elas são hipóteses e interpretações de autores complementares sobre um assunto que a Codificação não tratou diretamente. Não são texto da Codificação. Kardec afirmou que o Espírito não tem sexo como o corpo e pode encarnar como homem ou mulher. Ele não afirmou a causa da homossexualidade de ninguém. Quem construiu explicações depois estava interpretando, com os recursos e os limites do seu tempo.</p>
+<p>Hipótese pode ser estudada, comparada e até achada interessante por quem gosta de pensar sobre reencarnação. O que hipótese não pode fazer é virar sentença sobre uma pessoa concreta. Ninguém tem o prontuário espiritual do filho, da filha, do vizinho ou do colega de trabalho. Ninguém pode olhar para alguém e declarar: você é assim porque errou antes, porque deve, porque está pagando. Isso não é conhecimento. É presunção vestida de doutrina, e presunção machuca.</p>
+<div class="pagina-marco" data-pagina="16" id="pagina-16"><span>Página 16 de 23.</span></div>
+<p>Também não cabe o contrário romantizado. Não é preciso dizer que a pessoa homossexual é um Espírito especialmente evoluído em missão, nem transformar sua vida em lição para os outros. Ela é uma pessoa, com qualidades e defeitos como qualquer outra, aprendendo como qualquer outra. Nem castigo, nem pedestal. Pessoa.</p>
+<p>E há um limite que precisa ser dito sem rodeio. Não existe, neste livro e na Doutrina bem compreendida, promessa de cura, mudança de orientação ou reversão. Não indicamos terapia de conversão nem tratamento para deixar de ser homossexual. O Conselho Federal de Psicologia, na Resolução número 01/1999, parte da compreensão de que as homossexualidades não constituem doença, distúrbio ou perversão, e veda a psicólogas e psicólogos favorecer patologização, adotar ação coercitiva para tratamentos não solicitados e colaborar com serviços que proponham tratamento e cura das homossexualidades. Desde o início dos anos 1990, a Organização Mundial da Saúde não classifica a homossexualidade como doença. Fé, prece e passe são recursos de equilíbrio, consolo e fortalecimento moral. Não são instrumento para mudar a orientação de ninguém, e usá-los com essa promessa é desrespeitar a pessoa e a própria fé.</p>
+<p>Se alguém oferecer cura, reversão ou libertação da homossexualidade em nome de Deus, desconfie. Deus não precisa que você deixe de ser quem é para amar você. E quem cobra, pressiona ou envergonha em nome Dele está falando por si, não por Ele.</p>
+<h3>Contar ou não contar é decisão de quem vive.</h3>
+<p>Há uma pressão que aparece dos dois lados. De um lado, quem diz que a pessoa precisa se assumir para todo mundo, já, como prova de coragem. Do outro, quem diz que ela deve esconder para sempre, como prova de respeito. Nenhuma das duas pressões acolhe.</p>
+<p>Contar para a família, para os amigos ou no trabalho é decisão de quem vive a situação, levando em conta segurança, dependência financeira, idade, ambiente e risco real. Há jovem que, se contar hoje, perde a casa e a faculdade. Há adulto que, se continuar escondendo, adoece de tristeza. Não cabe a este livro, nem a ninguém de fora, marcar o dia e a hora dessa conversa.</p>
+<p>O que cabe é dizer duas coisas. Sigilo não é vergonha. Guardar a própria vida privada, escolher para quem contar e quando contar, é direito de qualquer pessoa, heterossexual ou homossexual. E ninguém deve ser exposto por outro. Contar a orientação de alguém sem autorização, para a família, para a igreja, para a casa espírita ou para o grupo de mensagens, é uma forma de violência. Quem sabe de algo assim guarda com respeito e deixa a pessoa decidir.</p>
+<p>Para quem está pensando em contar, uma palavra de cuidado prático. Escolha, se puder, um momento calmo, uma pessoa de confiança primeiro e um lugar onde você se sinta seguro. Tenha, se possível, alguém de apoio sabendo da conversa e um plano simples caso a reação seja muito dura, como a casa de um amigo ou de um parente que acolhe. Você não deve uma explicação perfeita a ninguém. Você merece ser ouvido sem grito, sem ameaça e sem expulsão.</p>
+<div class="pagina-marco" data-pagina="17" id="pagina-17"><span>Página 17 de 23.</span></div>
+<p>Para quem recebe a notícia, a palavra é outra. Ouça até o fim antes de responder. A primeira reação fica gravada por anos. Mesmo que você esteja assustado, confuso ou em conflito com a fé que aprendeu, tente não dizer na primeira hora aquilo que vai ferir por uma vida inteira. Você pode dizer, com honestidade, que precisa de tempo para entender, que ama a pessoa e que ela continua tendo casa e família. Tempo para entender é legítimo. Rompimento, expulsão e tentativa de forçar mudança não são.</p>
+<h2>Reflexões para a vida.</h2>
+<h3>Na família que recebeu a notícia.</h3>
+<p>Voltemos à mãe acordada de madrugada.</p>
+<p>Ela não precisa resolver, naquela noite, todas as perguntas teológicas do mundo. Ela não precisa decidir o que acha de casamento, adoção, igreja, vizinhança e futuro num único pensamento. Ela precisa, primeiro, não perder o filho. E não perder o filho começa com gestos simples e firmes. A casa continua sendo dele. A mesa continua tendo lugar para ele. O abraço continua existindo. A conversa continua aberta, mesmo quando é difícil.</p>
+<p>Pai e mãe, ouçam isto com carinho e sem culpa. Vocês não causaram a orientação do filho ou da filha por um erro de criação que agora precisam consertar. Não há conserto a fazer, porque não há defeito. Há uma pessoa para amar, conhecer de novo em uma parte que estava escondida e acompanhar pela vida. O luto que alguns pais sentem pelo futuro que imaginaram é compreensível e merece respeito. Mas esse luto é pelo sonho que mudou, não pelo filho que continua ali, vivo, precisando de vocês.</p>
+<p>Separem discordância de crença de abandono. É possível que a fé que vocês aprenderam diga coisas duras sobre o assunto e que vocês ainda estejam tentando entender como conciliar isso com o amor que sentem. Essa tensão é real e não se resolve com uma frase pronta. Mas há uma linha que não deve ser cruzada enquanto vocês pensam. Não expulsem. Não batam. Não humilhem. Não levem o filho ou a filha a tratamento, culto, sessão ou conversa cujo objetivo seja forçar mudança de orientação. Não cortem estudo, comida, teto ou afeto como instrumento de pressão. Discordar, ter dúvida e precisar de tempo é humano. Abandonar é outra coisa.</p>
+<p>Também não atribuam automaticamente os problemas da família a vínculos cármicos, como se cada briga fosse pagamento de dívida antiga e cada dificuldade fosse sentença. Família é reunião de pessoas imperfeitas aprendendo a conviver, com histórias, temperamentos, cansaços e amores. Às vezes, o problema é só falta de conversa. Às vezes, é medo. Às vezes, é preconceito aprendido. Tratar tudo como carma pode virar desculpa para não fazer a parte que cabe a cada um hoje: ouvir, pedir desculpa, respeitar e cuidar.</p>
+<p>Se a conversa estiver muito difícil, procurem ajuda que acolha, não que condene. Um psicólogo sério pode ajudar a família a conversar sem se machucar. Uma casa espírita idônea pode oferecer estudo, prece e acolhimento sem tentar converter ninguém. Um amigo de confiança pode ser ponte. O que não ajuda é procurar quem </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="18" id="pagina-18"><span>Página 18 de 23.</span></div><p class="continuacao-pagina">prometa mudar o filho ou a filha, porque essa promessa cobra um preço alto demais: a confiança entre vocês.</p>
+<h3>No amor entre duas pessoas.</h3>
+<p>Imagine duas mulheres que moram juntas há quinze anos.</p>
+<p>Uma cuidou da outra numa cirurgia. As duas pagam as contas, visitam a mãe de uma delas no domingo, brigam por causa de louça na pia, fazem as pazes, guardam dinheiro para reformar a cozinha e rezam juntas quando alguém da família adoece. Imagine também dois homens que adotaram uma criança, levam para a escola, ajudam na lição, acordam de madrugada quando ela tem febre e ensinam a pedir desculpa e a agradecer.</p>
+<p>Agora pergunte, com a Doutrina na mão, onde está o mal moral dessas cenas. Não está. O que há aí é afeição, cuidado, responsabilidade e vida em comum. É exatamente o que Kardec colocou no centro da união quando disse que o casamento, segundo as vistas de Deus, tem que se fundar na afeição dos seres que se unem. É o que Raul defendeu ao falar de direitos e adoção. É o que Simonetti reconheceu ao falar de necessidades afetivas, casamento civil admissível e preservação de direitos.</p>
+<p>Isso não quer dizer que todo relacionamento homoafetivo seja bom, assim como nem todo relacionamento heteroafetivo é bom. Relacionamento se avalia pelo mesmo critério. Há respeito ou há controle? Há fidelidade ou há traição? Há cuidado ou há uso? Há liberdade ou há ciúme que aprisiona? Há violência, de palavra ou de mão, que precisa ser enfrentada e interrompida? Essas perguntas valem para qualquer casal, e as respostas é que dizem se aquela união está fazendo bem às pessoas envolvidas.</p>
+<p>Também não é preciso transformar casal homoafetivo em vitrine de perfeição para merecer respeito. Respeito não é prêmio por desempenho impecável. É reconhecimento de dignidade, sem exigir mais, sem oferecer menos e sem tolerância condescendente.</p>
+<p>Sobre filhos e adoção, a lógica que ouvimos de Raul continua de pé. Criança precisa de lar, amor, proteção, comida, escola, limite e carinho. A orientação dos pais, por si só, não diz se eles serão bons pais ou boas mães. O que diz é o cuidado concreto, dia após dia. Impedir uma adoção só por causa da orientação, deixando a criança no abandono ou na instituição, não protege a criança. Protege apenas o preconceito de quem decidiu.</p>
+<h3>Na casa espírita.</h3>
+<p>Voltemos à senhora generosa que trabalha na sopa e sentiu um incômodo quando o jovem homossexual perguntou se podia tomar passe e ajudar como voluntário.</p>
+<p>A resposta doutrinária é simples. Pode assistir à palestra. Pode tomar passe. Pode estudar. Pode, com o tempo e pelos mesmos critérios de qualquer pessoa, trabalhar como voluntário, participar de reunião mediúnica se tiver faculdade e preparo, aplicar passe se for essa a sua tarefa e a casa assim organizar, e ser associado, se a casa tiver associação. Mediunidade, passe e trabalho voluntário seguem os mesmos </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="19" id="pagina-19"><span>Página 19 de 23.</span></div><p class="continuacao-pagina">critérios de conduta para todos: estudo, disciplina, dedicação, desejo de servir, responsabilidade afetiva, humildade e respeito à liberdade de consciência.</p>
+<p>Ninguém deve ser barrado, exposto ou cobrado de forma diferente por causa da orientação. Barrar é impedir a entrada ou o trabalho por esse motivo. Expor é comentar a vida da pessoa, contar para outros, transformar em exemplo em palestra ou tratar como caso a ser corrigido. Cobrar de forma diferente é exigir abstinência, esconderijo ou prova de pureza que não se exige de mais ninguém.</p>
+<p>Isso vale também para o dirigente, o palestrante e o trabalhador antigo. Autoridade na casa espírita não é licença para humilhar. Quem recebe o público na porta representa, naquele momento, o acolhimento que a Doutrina promete. Um olhar de reprovação, uma piada, um comentário atravessado podem fechar uma porta que a pessoa levou anos para ter coragem de atravessar. E fechar porta para quem busca consolo não é defesa da Doutrina. É o contrário dela.</p>
+<p>Se a sua casa espírita ainda não sabe lidar com o assunto, o caminho é estudar a Codificação e preparar quem recebe para acolher sem curiosidade invasiva e sem sermão. Quem chega não deve explicação sobre a vida íntima para merecer uma cadeira, uma prece e um copo de água.</p>
+<p>E, se você é a pessoa homossexual que procura uma casa espírita, saiba que você tem direito de procurar um lugar onde seja tratada com respeito. Se for barrada, exposta ou pressionada a mudar de orientação em nome da espiritualidade, o problema não é a sua fé. É aquela condução específica. Procure outra casa, estude em casa, faça sua prece e não desista de Deus por causa de gente que ainda está aprendendo a amar.</p>
+<h3>No trabalho, na rua e no grupo de mensagens.</h3>
+<p>O preconceito nem sempre aparece com grito. Às vezes aparece como piada no almoço, apelido no corredor, comentário no grupo de mensagens, vídeo encaminhado sem pensar ou silêncio conveniente quando alguém é humilhado na frente de todos.</p>
+<p>A Doutrina não pede que você brigue com o mundo inteiro todos os dias. Pede que você não participe da humilhação. Não ria da piada que fere. Não encaminhe o vídeo que expõe. Não use apelido que diminui. Se tiver segurança e espaço, diga uma frase simples que interrompe a crueldade sem virar guerra. Comigo, esse tipo de brincadeira não precisa. A pessoa merece respeito. Vamos mudar de assunto.</p>
+<p>Bullying, violência e ameaça não são opinião. São agressão. Se você sofre isso, procure ajuda, registre quando for possível e seguro, fale com pessoa de confiança e não carregue sozinho uma culpa que não é sua. Se você presencia, proteja quem está sendo atacado dentro das suas possibilidades e não seja plateia. A caridade também mora nesses minutos pequenos em que alguém decide não deixar o outro sozinho.</p>
+<p>No trabalho, o critério é conduta e competência. Ninguém deve ser avaliado pela orientação, nem precisar esconder a própria vida para ser tratado como profissional.</p>
+<div class="pagina-marco" data-pagina="20" id="pagina-20"><span>Página 20 de 23.</span></div>
+<h3>Quando a dor aperta e a fé parece longe.</h3>
+<p>Há dias em que a rejeição, a vergonha aprendida, o medo de contar, a solidão ou o conflito com a religião de origem apertam tanto que a pessoa começa a adoecer por dentro. Ansiedade, depressão, insônia, vontade de sumir e, nos momentos mais graves, vontade de desistir da vida podem aparecer. Isso não é falta de fé. Não é fraqueza moral. Não é prova de que Deus abandonou você.</p>
+<p>Tratamento psicológico e, quando necessário, psiquiátrico são cuidados de saúde, como tratar pressão alta ou diabetes. Procurar ajuda profissional não diminui a espiritualidade de ninguém. Pelo contrário, cuidar da mente é cuidar do instrumento com que vivemos, trabalhamos, amamos e rezamos. Prece, passe e Evangelho no Lar podem acompanhar esse cuidado, trazendo calma, esperança e fortalecimento. O que eles não fazem é substituir tratamento, e ninguém deve mandar você abandonar remédio ou terapia em nome da fé.</p>
+<p>Se a dor estiver grande, fale com uma pessoa de confiança e não fique sozinho com esse peso. No Brasil, o CVV, Centro de Valorização da Vida, atende pelo telefone 188, de graça e a qualquer hora, todos os dias, com escuta sigilosa para quem precisa conversar. Se houver risco imediato de se machucar, procure um serviço de urgência ou peça ajuda a alguém próximo agora. Pedir ajuda é ato de coragem e de amor pela própria vida.</p>
+<p>Para a família e os amigos, uma orientação simples. Levem a sério sinais de sofrimento profundo. Não digam que é drama, frescura ou falta de Deus. Acompanhem, escutem, ajudem a procurar atendimento e mantenham a porta aberta. Às vezes, a frase que salva não é um discurso. É um estou aqui, você não está sozinho, vamos procurar ajuda juntos.</p>
+<h3>Para quem tem preconceito e quer entender.</h3>
+<p>Se você chegou até aqui com incômodo, obrigado pela honestidade de continuar lendo.</p>
+<p>Talvez você tenha aprendido, desde criança, que homossexualidade é pecado, doença ou vergonha. Talvez nunca tenha convivido de perto com uma pessoa homossexual, ou tenha convivido sem saber, porque ela tinha medo de contar. Talvez a sua fé, do jeito que foi ensinada, coloque você diante de uma escolha que parece impossível: ou Deus, ou o respeito por essas pessoas.</p>
+<p>Este livro propõe outra leitura, fundamentada na Codificação. Deus e respeito não são adversários. A caridade que Jesus ensinou, benevolência para com todos, indulgência e perdão, não tem exceção para orientação sexual. O próximo que devemos amar como a nós mesmos é a Humanidade inteira. E o critério moral que a Doutrina aplica é conduta, não rótulo.</p>
+<p>Pergunte a si mesmo, com calma. Se fosse meu filho, minha filha, meu irmão, eu quereria que o mundo tratasse essa pessoa do jeito que eu trato? Se a resposta for não, há um caminho de aprendizado aberto. E aprendizado, no Espiritismo, é nome bonito para progresso.</p>
+<h2>Vamos refletir?</h2>
+<div class="pagina-marco" data-pagina="21" id="pagina-21"><span>Página 21 de 23.</span></div>
+<p>Estas perguntas não são prova e não têm resposta única. São convite para olhar para dentro com sinceridade, sem medo e sem culpa imposta.</p>
+<ul>
+<li>Se eu sou homossexual, tenho acreditado que Deus não me aceita por causa de frases que ouvi de pessoas, ou já parei para examinar o que a Doutrina realmente ensina sobre caridade, igualdade e não julgamento?</li>
+<li>Tenho confundido orientação, comportamento e caráter, cobrando de mim ou dos outros um rótulo em vez de olhar a conduta?</li>
+<li>Se alguém da minha família me contasse hoje que é homossexual, qual seria minha primeira reação, e essa reação protegeria o vínculo ou abriria uma ferida?</li>
+<li>Tenho separado discordância de crença de abandono, ou tenho usado a fé como justificativa para expulsar, humilhar ou forçar mudança?</li>
+<li>Na casa espírita que frequento, uma pessoa homossexual seria recebida, poderia tomar passe e trabalhar pelos mesmos critérios de conduta de qualquer outra pessoa?</li>
+<li>Já fiz piada, usei apelido, encaminhei vídeo ou fiquei em silêncio diante de humilhação contra alguém por causa da orientação?</li>
+<li>Tenho tratado o amor entre duas pessoas com o mesmo respeito dado a qualquer casal, ou com tolerância condescendente e cobrança extra?</li>
+<li>Acredito em promessas de cura ou conversão da orientação sexual, ou reconheço que fé, prece e passe não são instrumento para mudar a orientação de ninguém?</li>
+<li>Se a dor, a ansiedade ou a vontade de desistir da vida apertarem, sei a quem pedir ajuda, e sei que o CVV atende pelo 188, de graça e a qualquer hora?</li>
+<li>Estou disposto a estudar a Codificação com calma, ouvir pessoas concretas e deixar o preconceito ser examinado pela caridade?</li>
+</ul>
+<p>Se alguma pergunta incomodou, não se condene. Incômodo também pode ser começo de estudo. O importante é não transformar reflexão em culpa. Transforme em próximo passo possível.</p>
+<h2>Conclusão.</h2>
+<p>Voltemos ao rapaz que ensaiou a conversa no ônibus.</p>
+<p>Ele não precisa, para ser amado por Deus, deixar de ser quem é. Precisa, como qualquer pessoa, viver com dignidade, honestidade, respeito e responsabilidade. Precisa cuidar da própria vida espiritual com prece, estudo, trabalho e caridade. Precisa escolher relações que façam bem, fugir de abuso, ser fiel à palavra e pedir ajuda quando a dor apertar. Isso já é tarefa de uma vida inteira, para ele e para todos nós.</p>
+<p>Voltemos à mãe acordada de madrugada.</p>
+<p>Ela não precisa ter todas as respostas para continuar sendo mãe. Precisa manter a casa como porto seguro, a mesa com lugar para o filho, o abraço disponível e a </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="22" id="pagina-22"><span>Página 22 de 23.</span></div><p class="continuacao-pagina">conversa aberta. Precisa separar o medo do abandono, a dúvida da expulsão e a fé aprendida da crueldade. Com o tempo, estudo e amor, muitas perguntas encontram lugar. O vínculo, se for rompido numa noite de grito, pode levar anos para se refazer, quando se refaz.</p>
+<p>Voltemos à senhora da casa espírita.</p>
+<p>Ela não precisa resolver sozinha todos os debates do mundo. Precisa receber quem chega como a Doutrina manda receber: com benevolência, indulgência e respeito. Precisa aplicar o mesmo critério de conduta a todos, sem barrar, expor ou cobrar de forma diferente por causa da orientação. Se fizer isso, a casa dela será, de fato, um lugar de consolo.</p>
+<p>Essa é a liberdade que o Espiritismo oferece quando é estudado com calma e honestidade. Kardec não deixou uma sentença sobre a palavra homossexualidade. Deixou princípios que atravessam o tempo. O Espírito não tem sexo como o corpo. Homem e mulher são iguais perante Deus. A união se funda na afeição. Caridade é benevolência para com todos. O próximo é a Humanidade inteira. Não cabe julgar com severidade o outro. E a responsabilidade moral está na conduta, no bem que fazemos e no mal que evitamos.</p>
+<p>Chico Xavier no Pinga-Fogo, Raul Teixeira, Richard Simonetti, Emmanuel e Divaldo Franco, nas partes verificáveis e acolhedoras de suas obras, apontam na mesma direção: dignidade sem vergonha, família sem expulsão, direitos reconhecidos, participação sem discriminação, respeito em pé de igualdade e mesmo critério de justiça e misericórdia. Onde a literatura antiga usou linguagem dura e hipóteses culpabilizantes, este livro escolheu não repetir, porque hipótese não é sentença e ninguém merece ser machucado em nome de uma interpretação.</p>
+<p>Se você chegou até aqui se sentindo condenado, espero que saia sabendo que Deus não mede você por um rótulo. Se chegou como pai, mãe ou família assustada, espero que saia com uma certeza simples para a próxima conversa: não perca a pessoa que você ama por medo do que os outros vão dizer. Se chegou com preconceito e dúvida sincera, espero que saia com uma pergunta nova para carregar: e se a caridade que eu professo precisar incluir justamente quem eu aprendi a excluir?</p>
+<p>O resto é caminho. Estudo, prece, conversa, tempo e amor. Um dia de cada vez, sem expulsar ninguém da mesa.</p>
+<h2>Uma palavra ao leitor.</h2>
+<p>Este pequeno estudo foi elaborado com o propósito de aproximar os ensinamentos da Doutrina Espírita das situações que enfrentamos em nosso cotidiano.</p>
+<p>As citações e referências apresentadas foram utilizadas como fundamentos para o desenvolvimento do tema. As explicações, os exemplos e as reflexões representam uma interpretação proposta nesta publicação.</p>
+<p>Isso não significa que sejam a única maneira de compreender os ensinamentos apresentados.</p>
+<p>O Espiritismo nos convida ao estudo, ao raciocínio e à fé alicerçada na compreensão.</p>
+<p>Por isso, nosso convite é que você não se limite a estas páginas. </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="23" id="pagina-23"><span>Página 23 de 23.</span></div><p class="continuacao-pagina">Consulte as obras citadas, examine os ensinamentos e procure desenvolver suas próprias reflexões.</p>
+<p>Leia, questione, compare e pense.</p>
+<p>Afinal, mais importante do que simplesmente conhecer uma lição é descobrir como podemos aplicá-la em nossa própria vida.</p>
+<p>Que esta leitura seja um convite ao conhecimento, à reflexão e à transformação interior.</p>
+<p><em>Coleção Temas Espíritas para o Dia a Dia. Idealização, revisão e edição de Roberson, com a colaboração do Muse, inteligência artificial.</em></p>
+<h2>Referências bibliográficas.</h2>
+<ul class="referencias">
+<li>KARDEC, Allan. <em>O Livro dos Espíritos</em>. Tradução de Guillon Ribeiro. 93ª edição, 8ª impressão, Edição Histórica. Brasília: Federação Espírita Brasileira, 2019.</li>
+<li>KARDEC, Allan. <em>O Evangelho Segundo o Espiritismo</em>. Tradução de Guillon Ribeiro. 131ª edição, 1ª impressão, Edição Histórica. Brasília: Federação Espírita Brasileira, 2013.</li>
+<li>TEIXEIRA, José Raul. Entrevista a <em>O Consolador</em>, ano 2, número 90, 18 de janeiro de 2009, sobre oficialização do casamento entre pessoas do mesmo sexo e adoção, em paráfrase referenciada.</li>
+<li>TEIXEIRA, José Raul. Programa <em>Vida e Valores</em> número 160, “Conflitos existenciais”, coordenação da Federação Espírita do Paraná, gravado em julho de 2008, em paráfrase referenciada.</li>
+<li>CAMILO, Espírito. <em>Desafios da Vida Familiar</em>. Psicografia de José Raul Teixeira. Editora Fráter, na parte sobre adoção por casais homossexuais e lar como porto seguro, em paráfrase referenciada, sem capítulo nem página não confirmados.</li>
+<li>SIMONETTI, Richard. “Homossexualidade”, artigo publicado na Agenda Espírita Brasil em 29 de setembro de 2017 e republicado no <em>Correio Espírita</em> de novembro de 2017, em paráfrase referenciada.</li>
+<li>SIMONETTI, Richard. <em>Reencarnação — Tudo o que você precisa saber</em>. Bauru: Editora CEAC, 2001, seção “Sexualidade”, na defesa de participação no centro espírita sem discriminação, em paráfrase referenciada.</li>
+<li>DIEGOLI, Ronaldo. “Homossexualidade — Entendendo e respeitando essa condição humana”, reportagem no jornal <em>Momento Espírita</em>, do Centro Espírita Amor e Caridade de Bauru, ano IV, número 41, maio de 2013, página 5, com posições de Richard Simonetti em paráfrase referenciada.</li>
+<li>XAVIER, Francisco Cândido. Programa <em>Pinga-Fogo</em>, TV Tupi de São Paulo, entrevistas de 28 de julho e dezembro de 1971, sobre homossexualidade, em paráfrase referenciada. Transcrição das duas entrevistas organizada por Saulo Gomes em <em>Pinga-Fogo com Chico Xavier</em>. Catanduva: Editora InterVidas, 2010.</li>
+<li>EMMANUEL, Espírito. <em>Vida e Sexo</em>. Psicografia de Francisco Cândido Xavier. Capítulo 21, “Homossexualidade”, em paráfrase referenciada.</li>
+<li>FRANCO, Divaldo Pereira. <em>Sexo e Consciência</em>. Organização de Luiz Fernando Lopes. Editora Leal. Capítulo 7, “Homossexualidade”, em paráfrase referenciada.</li>
+<li>CONSELHO FEDERAL DE PSICOLOGIA, CFP. Resolução número 01/1999 e material oficial sobre não patologização das homossexualidades.</li>
+<li>CENTRO DE VALORIZAÇÃO DA VIDA, CVV. Material oficial de atendimento pelo telefone 188, gratuito, 24 horas por dia, todos os dias, em todo o Brasil.</li>
+</ul>
+</main>
+<div class="fim">
+<p>Você chegou ao fim deste estudo.</p>
+<a href="index.html?v=29">Voltar à biblioteca.</a>
+<a class="baixar" download="" href="pdfs/homossexualidade-e-espiritualidade.pdf">Baixar PDF grátis.</a>
+</div>
+</div>
+</div>
+<script>
+(function(){
+  var escala=1;try{escala=parseFloat(localStorage.getItem("biblioteca-espirita-escala")||"1");}catch(e){}
+  if(!(escala>=0.85&&escala<=1.45)) escala=1;
+  function aplicar(){document.documentElement.style.setProperty("--escala",escala.toFixed(2));try{localStorage.setItem("biblioteca-espirita-escala",escala.toFixed(2));}catch(e){}}
+  aplicar();
+  document.getElementById("maior").addEventListener("click",function(){escala=Math.min(1.45,Math.round((escala+0.1)*100)/100);aplicar();agendarPagina();});
+  document.getElementById("menor").addEventListener("click",function(){escala=Math.max(0.85,Math.round((escala-0.1)*100)/100);aplicar();agendarPagina();});
+  var barra=document.getElementById("progresso");
+  var leitura=document.getElementById("leitura");
+  var botaoVirar=document.getElementById("virar");
+  var barraLeitura=document.querySelector(".barra");
+  var paginaAtual=document.getElementById("pagina-atual");
+  var marcosPagina=Array.prototype.slice.call(document.querySelectorAll(".pagina-marco"));
+  var totalPaginas=marcosPagina.length;
+  function topoDoMarco(marco){
+    var topo=0,elemento=marco;
+    while(elemento&&elemento!==leitura){
+      topo+=elemento.offsetTop||0;
+      elemento=elemento.offsetParent;
+    }
+    return topo;
+  }
+  function atualizarPagina(){
+    if(!paginaAtual||!marcosPagina.length) return;
+    var virado=document.body.classList.contains("virado");
+    var rolagem=virado?leitura.scrollTop:(window.scrollY||document.documentElement.scrollTop);
+    var referencia=rolagem+(barraLeitura?barraLeitura.offsetHeight:0)+16;
+    var pagina=1;
+    for(var i=0;i<marcosPagina.length;i++){
+      if(topoDoMarco(marcosPagina[i])<=referencia){
+        pagina=parseInt(marcosPagina[i].getAttribute("data-pagina"),10)||pagina;
+      }else{
+        break;
+      }
+    }
+    var texto="Página "+pagina+" de "+totalPaginas+".";
+    if(paginaAtual.textContent!==texto) paginaAtual.textContent=texto;
+  }
+  var paginaAgendada=false;
+  function agendarPagina(){
+    if(paginaAgendada) return;
+    paginaAgendada=true;
+    requestAnimationFrame(function(){paginaAgendada=false;atualizarPagina();});
+  }
+  function metricas(){
+    if(document.body.classList.contains("virado")){
+      return {topo:leitura.scrollTop,total:leitura.scrollHeight-leitura.clientHeight};
+    }
+    return {topo:window.scrollY||document.documentElement.scrollTop,total:document.documentElement.scrollHeight-window.innerHeight};
+  }
+  function progresso(){
+    var m=metricas();
+    barra.style.width=(m.total>0?Math.min(100,Math.max(0,m.topo/m.total*100)):0)+"%";
+    agendarPagina();
+  }
+  function definirVirado(virado){
+    var antes=metricas();
+    var proporcao=antes.total>0?antes.topo/antes.total:0;
+    document.body.classList.toggle("virado",virado);
+    botaoVirar.textContent=virado?"Voltar para ler em pé.":"Virar para ler deitado.";
+    botaoVirar.setAttribute("aria-pressed",virado?"true":"false");
+    requestAnimationFrame(function(){
+      var depois=metricas();
+      var destino=proporcao*Math.max(0,depois.total);
+      if(virado){
+        leitura.scrollTop=destino;
+      }else{
+        var comportamento=document.documentElement.style.scrollBehavior;
+        document.documentElement.style.scrollBehavior="auto";
+        window.scrollTo(0,destino);
+        document.documentElement.style.scrollBehavior=comportamento;
+      }
+      progresso();
+    });
+  }
+  botaoVirar.addEventListener("click",function(){
+    definirVirado(!document.body.classList.contains("virado"));
+  });
+  window.addEventListener("scroll",progresso,{passive:true});
+  leitura.addEventListener("scroll",progresso,{passive:true});
+  window.addEventListener("resize",function(){
+    // Se o navegador já girou a tela sozinho, desfaz a rotação manual
+    // para o texto não ficar virado duas vezes.
+    if(document.body.classList.contains("virado")&&window.innerWidth>window.innerHeight){
+      definirVirado(false);
+    }else{
+      progresso();
+    }
+  });
+  window.addEventListener("orientationchange",function(){setTimeout(progresso,60);});
+  progresso();
+  var isIOS=/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  if(!isIOS) return;
+  Array.prototype.forEach.call(document.querySelectorAll("a.baixar"),function(button){
+    var url=button.getAttribute("href"),name=url.split("/").pop(),original=button.textContent;
+    var file=null,waiting=false;
+    function prepare(){
+      if(file) return;
+      fetch(url).then(function(r){if(!r.ok)throw new Error("download");return r.blob();})
+      .then(function(blob){file=new File([blob],name,{type:"application/pdf"});
+        if(waiting){waiting=false;button.textContent="Toque de novo para salvar.";}})
+      .catch(function(){if(waiting){waiting=false;button.textContent=original;}});
+    }
+    prepare();
+    button.addEventListener("click",function(event){
+      if(file&&navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
+        event.preventDefault();button.textContent=original;
+        navigator.share({files:[file]}).catch(function(){});return;
+      }
+      if(!file){event.preventDefault();waiting=true;button.textContent="Preparando o PDF…";prepare();}
+    });
+  });
+})();
+</script>
+</body>
+</html>

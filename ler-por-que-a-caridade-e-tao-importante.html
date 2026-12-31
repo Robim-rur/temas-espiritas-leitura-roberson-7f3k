@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Por que a caridade é tão importante? — Biblioteca Espírita.</title>
+<meta content="Estudo espírita gratuito para ler na tela, com o celular em pé ou deitado, e baixar em PDF se quiser." name="description"/>
+<style>
+:root{--base:19px;--escala:1;--teal:#123c42;--teal2:#17565c;--dourado:#c9a227;--papel:#fbf8ee;--texto:#22343a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Times New Roman",serif;background:#f4f1e6;color:var(--texto)}
+#progresso{position:fixed;top:0;left:0;height:4px;width:0;background:var(--dourado);z-index:30}
+.barra{position:sticky;top:0;z-index:20;background:rgba(18,60,66,.97);display:flex;align-items:center;gap:8px;padding:10px 12px;flex-wrap:wrap}
+.barra a,.barra button{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:16px;line-height:1.2;border-radius:999px;padding:11px 16px;text-decoration:none;cursor:pointer;border:2px solid transparent}
+.barra .voltar{background:#f7f2df;color:var(--teal)}
+.barra .baixar{background:transparent;color:#f7f2df;border-color:#e5c766;margin-left:auto}
+.barra button{background:#1d5a5e;color:#fff;min-width:52px}
+.capa{background:linear-gradient(160deg,#123c42,#1d5a5e);color:#f7f2df;text-align:center;padding:44px 22px 38px;border-bottom:5px solid var(--dourado)}
+.capa .colecao{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;letter-spacing:2.5px;font-size:13px;color:#e5c766;text-transform:uppercase}
+.capa h1{font-size:40px;line-height:1.15;font-weight:600;margin:14px auto 12px;max-width:760px}
+.capa .subtitulo{font-size:20px;font-style:italic;line-height:1.45;max-width:680px;margin:0 auto}
+.capa .dica{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;margin:22px auto 0;max-width:620px;background:rgba(247,242,223,.12);border:1.5px solid rgba(229,199,102,.65);border-radius:14px;padding:12px 16px}
+main{background:var(--papel);max-width:44rem;margin:0 auto;padding:30px 22px 44px;font-size:calc(var(--base) * var(--escala));line-height:1.65}
+main p{text-align:justify;margin-bottom:1em;hyphens:auto}
+main h2{font-size:1.55em;line-height:1.25;color:var(--teal);font-weight:600;margin:1.5em 0 .65em;padding-bottom:.3em;border-bottom:2px solid #d9c37a}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.22em;line-height:1.3;color:var(--teal2);font-weight:600;margin:1.35em 0 .55em}
+main ul{margin:0 0 1.1em 1.25em}
+main li{text-align:justify;margin-bottom:.55em}
+blockquote{margin:1.15em 0;padding:.95em 1.05em;border-radius:0 14px 14px 0;background:#fffdf4}
+blockquote.citacao{border-left:6px solid var(--teal2)}
+blockquote.parafrase{border-left:6px solid var(--dourado);border-top:1.5px dashed #d9c37a;border-right:1.5px dashed #d9c37a;border-bottom:1.5px dashed #d9c37a}
+blockquote p{margin-bottom:.55em}
+blockquote footer{font-size:.86em;line-height:1.45;color:#5c6a6e;text-align:right}
+ul.referencias{list-style:none;margin-left:0;font-size:.92em;line-height:1.55}
+ul.referencias li{margin-bottom:.8em}
+.fim{text-align:center;padding:26px 20px 40px;font-size:16px;color:#5c6a6e}
+.fim a{display:inline-block;margin:8px 4px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:17px;text-decoration:none;border-radius:999px;padding:14px 20px;background:var(--teal2);color:#fff}
+.fim a.baixar{background:#fffdf4;color:var(--teal2);border:2px solid var(--teal2)}
+#palco{min-height:100vh;min-height:100dvh}
+#leitura{min-height:100vh;min-height:100dvh;background:#f4f1e6}
+.barra .virar{background:#e5c766;color:var(--teal);border-color:#e5c766;flex:1 1 190px}
+body.virado{--base:21px;overflow:hidden;height:100vh;height:100dvh;background:#123c42}
+body.virado #palco{position:fixed;inset:0;overflow:hidden;background:#123c42;z-index:10}
+body.virado #leitura{position:absolute;left:50%;top:50%;width:100vh;width:100dvh;height:100vw;height:100dvw;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;transform:translate(-50%,-50%) rotate(90deg);transform-origin:center center;scrollbar-width:thin}
+body.virado #progresso{display:none}
+body.virado .barra{padding:8px 14px}
+body.virado .capa{padding:30px 28px 28px}
+body.virado .capa h1{font-size:38px}
+body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.6}
+@media (orientation:landscape) and (max-height:600px){
+  :root{--base:21px}
+  .barra{padding:8px 14px}
+  .capa{padding:30px 28px 28px}
+  .capa h1{font-size:38px}
+  main{max-width:56rem;width:96vw;padding:26px 34px 40px;line-height:1.6}
+}
+@media (max-width:420px){
+  .capa h1{font-size:33px}
+  .capa .subtitulo{font-size:18px}
+  main{padding:24px 18px 38px}
+  .barra a,.barra button{font-size:15px;padding:10px 13px}
+}
+
+/* Identificação das páginas do PDF na leitura, para anotação pela página. */
+.barra .pagina-atual{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:800;font-size:15px;line-height:1.2;color:var(--teal);background:#e5c766;border:2px solid #e5c766;border-radius:999px;padding:11px 14px;white-space:nowrap}
+.pagina-marco{display:flex;align-items:center;gap:14px;margin:1.7em 0 1.25em;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;font-weight:800;letter-spacing:.4px;color:var(--teal);text-align:center;scroll-margin-top:150px}
+.pagina-marco::before,.pagina-marco::after{content:"";flex:1;border-top:1.5px solid #d9c37a}
+.pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:6px 14px;white-space:nowrap}
+.capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
+.capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
+main p.continuacao-pagina,main li.continuacao-pagina{margin-top:0}
+/* Marcador no meio de frase/partido entre páginas: respiro curto, sem espaço grande separando a continuação. */
+.pagina-marco.pagina-marco-continuacao{margin:.45em 0}
+main p:has(+ .pagina-marco-continuacao),main li:has(+ .pagina-marco-continuacao),blockquote p:has(+ .pagina-marco-continuacao){margin-bottom:0}
+@media (max-width:600px){
+  .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
+  .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
+  .barra .voltar{grid-area:voltar;justify-self:start}
+  .barra .pagina-atual{grid-area:pagina;justify-self:end;align-self:center;font-size:14px;padding:10px 12px}
+  .barra .virar{grid-area:virar;min-width:0}
+  .barra #menor{grid-area:menor}
+  .barra #maior{grid-area:maior}
+  .barra button{min-width:46px}
+  .barra .baixar{grid-area:baixar;margin-left:0}
+  .barra a,.barra button{display:flex;align-items:center;justify-content:center;line-height:1.25}
+}
+body.virado .barra{display:flex;flex-wrap:wrap}
+@media (orientation:landscape) and (max-height:600px){
+  .barra{display:flex;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<div id="palco">
+<div id="leitura">
+<div id="progresso"></div>
+<nav class="barra">
+<a class="voltar" href="index.html?v=29">Voltar à biblioteca.</a>
+<span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 20.</span>
+<button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
+<button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
+<button aria-label="Aumentar a letra." id="maior" type="button">A+</button>
+<a class="baixar" download="" href="pdfs/por-que-a-caridade-e-tao-importante.pdf">Baixar PDF grátis.</a>
+</nav>
+<header class="capa">
+<div class="pagina-marco" data-pagina="1" id="pagina-1"><span>Página 1 de 20.</span></div>
+<div class="colecao">Biblioteca Espírita. Temas Espíritas para o Dia a Dia.</div>
+<h1>Por que a caridade é tão importante?</h1>
+<p class="subtitulo">Uma conversa sobre caridade, dignidade e justiça à luz do Espiritismo.</p>
+<p class="dica">Para ler com a tela deitada, toque em <strong>Virar para ler deitado.</strong> e depois deite o celular. Para voltar, toque em <strong>Voltar para ler em pé.</strong></p>
+</header>
+<main>
+<div class="pagina-marco" data-pagina="2" id="pagina-2"><span>Página 2 de 20.</span></div>
+<h2>Como esta coleção foi feita.</h2>
+<p>Estes e-books foram idealizados, revisados e editados por mim, a partir de temas que eu escolhi e de leituras que acompanhei página por página.</p>
+<p>A produção contou com a ajuda importante de uma inteligência artificial, o Muse, que auxiliou na pesquisa das fontes, na organização do texto e na escrita.</p>
+<p>As citações foram conferidas nas obras indicadas, e as paráfrases estão identificadas, para você saber o que é palavra da fonte e o que é explicação nossa.</p>
+<p>É um trabalho de estudo e divulgação, feito com respeito pela Doutrina Espírita e por quem lê.</p>
+<p>Roberson.</p>
+<div class="pagina-marco" data-pagina="3" id="pagina-3"><span>Página 3 de 20.</span></div>
+<h2>Apresentação.</h2>
+<p>Este livro foi escrito para quem já parou diante de uma cena simples e ficou com um aperto no peito. Uma pessoa pedindo no sinal. Uma vizinha contando as moedas no mercado. Um colega de trabalho que perdeu o emprego e disfarça a vergonha com um sorriso. Uma família que perdeu tudo numa enchente e aparece na televisão por dois dias, até a notícia mudar. E, do outro lado, mesas fartas, vitrines cheias e gente discutindo o que fazer com o que sobra.</p>
+<p>Talvez você já tenha se perguntado o que fazer com tão pouco diante de tanto. Talvez tenha dado uma moeda e saído com a sensação de que não resolveu nada. Talvez tenha negado, com medo de ser enganado, e depois ficou remoendo a cena no caminho de casa. Talvez tenha pensado que caridade é coisa de gente rica, de igreja grande ou de quem tem tempo sobrando. Ou, ao contrário, talvez você ajude sempre que pode e, mesmo assim, sinta uma dúvida honesta. Estou ajudando de verdade, ou só aliviando a minha consciência?</p>
+<p>Se alguma dessas perguntas já passou pela sua cabeça, este livro é para você. Ele não vai culpar quem tem pouco por ter pouco, nem transformar quem precisa de ajuda em objeto de pena. Não vai dizer que basta dar uma esmola para o mundo ficar justo. Não vai prometer recompensa espiritual garantida em troca de doação, como se o céu fosse uma loja e a caridade, uma moeda de troca. E não vai usar a desigualdade para fazer sermão em cima de ninguém.</p>
+<p>O que ele faz é conversar, em palavras simples, sobre o que o Espiritismo ensina a respeito da caridade num mundo tão desigual. Vamos separar caridade de esmola, esmola de justiça social, justiça de dever e dever de exibição. Vamos olhar para Kardec com calma, ouvir também autores que estudaram o tema depois dele e, ao mesmo tempo, pensar no concreto. Na comida que falta hoje. No remédio que não pode esperar. No trabalho que devolve autonomia. Na palavra que não humilha. Na política pública que é direito, e não favor. Porque caridade sem dignidade machuca, e justiça sem coração também pode ficar fria.</p>
+<p>Antes de começar, uma explicação curta sobre como este livro cita as fontes. As citações literais vêm entre aspas, só da Codificação de Allan Kardec, com obra, capítulo e item ou questão, para você conferir. As paráfrases explicam um ensinamento com as nossas palavras, sem aspas, identificadas pelo rótulo “Paráfrase.” e pela fonte indicada embaixo. Os comentários são reflexões desta coleção. Eles não são palavras de Kardec, de Jesus, de Chico Xavier ou de qualquer Espírito, nem a única maneira de compreender os ensinamentos.</p>
+<p>A ideia que atravessa estas páginas é simples. Ninguém resolve sozinho a desigualdade do mundo, mas ninguém está dispensado de fazer a sua parte. A caridade, no Espiritismo, não é só dar coisas. É um jeito de olhar para o outro como irmão, de repartir o que se tem, de não humilhar quem recebe, de perdoar, de ser indulgente e de trabalhar para que um dia ninguém precise pedir o necessário para viver. É pouco, diante do tamanho do problema. E é muito, diante de uma pessoa concreta, com nome, fome, medo e dignidade.</p>
+<div class="pagina-marco" data-pagina="4" id="pagina-4"><span>Página 4 de 20.</span></div>
+<h2>A questão central.</h2>
+<p>Imagine uma mulher voltando do trabalho no fim da tarde.</p>
+<p>Ela desce do ônibus com a bolsa apertada no braço, pensando nas contas do mês. O salário não é alto. Tem aluguel, mercado, remédio da mãe e a parcela de um eletrodoméstico que ainda não terminou de pagar. Na esquina, um homem sentado na calçada pede ajuda para comprar comida. Ao lado dele, uma criança dorme encostada numa mochila. A mulher para por um instante. Ela tem algumas moedas e uma nota pequena na carteira. Pensa em dar. Pensa também no que ouviu tantas vezes. Que aquilo pode virar bebida. Que há gente que pede por profissão. Que o governo é que deveria cuidar disso. Que, se ela der hoje, amanhã haverá outro, e outro, e outro.</p>
+<p>Ela atravessa a rua sem dar nada. Não é uma pessoa má. Em casa, cuida da mãe, ajuda a irmã quando pode e, no fim do ano, separa roupas para doar. Mas, naquela noite, enquanto esquenta a janta, a cena volta. O homem. A criança dormindo. A moeda que ficou na bolsa. E uma pergunta incômoda, sem resposta pronta. Eu fiz certo? Eu fiz pouco? Eu não fiz nada?</p>
+<p>Agora imagine o contrário. Um rapaz vê a mesma cena, entrega uma cesta básica, tira uma foto, posta na rede social e recebe dezenas de elogios. A família agradece, sem jeito, diante da câmera. Ele volta para casa se sentindo bem. Fez o bem, sem dúvida. A comida chegou a quem precisava. Mas fica outra pergunta, igualmente honesta. A foto era necessária? A família precisava aparecer? O bem foi feito para quem tinha fome, ou também para quem queria ser visto fazendo o bem?</p>
+<p>É assim que o assunto costuma chegar. Não chega como capítulo de livro. Chega no sinal, na porta do mercado, no grupo de mensagens pedindo ajuda para um tratamento, na campanha da escola, no vizinho desempregado, na mãe que não sabe como pagar o aluguel e na dúvida entre dar, não dar, dar mais, dar de outro jeito.</p>
+<p>A pergunta central deste livro pode ser dita assim. O que é caridade segundo o Espiritismo? Ela é o mesmo que esmola? Ela substitui a justiça social e o dever do poder público, ou caminha junto com eles? Quem tem pouco também pode ser caridoso? Como ajudar sem humilhar, sem exibir e sem esperar recompensa? E como não desistir de fazer o bem só porque o problema é maior do que as nossas forças?</p>
+<p>A resposta curta, para você já saber onde estamos pisando, é esta. Caridade, para Kardec, é muito mais do que dar uma moeda. É benevolência para com todos, indulgência com as imperfeições dos outros e perdão das ofensas. Ela inclui o socorro material, porque ninguém vive só de boas intenções, mas não se resume a ele. Ela pede delicadeza com quem recebe, discrição de quem dá, esforço para promover a pessoa e compromisso com uma sociedade em que ninguém precise mendigar o necessário. Quem tem muito tem mais responsabilidade. Quem tem pouco também tem algo a repartir. E ninguém compra salvação com doação.</p>
+<p>Agora vamos devagar. Primeiro, o que a Doutrina ensina. Depois, como isso desce para a calçada, para a cozinha, para o trabalho e para a vida de todo dia.</p>
+<div class="pagina-marco" data-pagina="5" id="pagina-5"><span>Página 5 de 20.</span></div>
+<h2>O que o Espiritismo nos ensina.</h2>
+<h3>Caridade é maior do que a esmola.</h3>
+<p>Antes de qualquer palavra difícil, vamos deixar uma coisa clara. No uso comum, muita gente chama de caridade qualquer ajuda material. Uma cesta, uma roupa, um dinheiro entregue a quem pede. Isso pode ser parte da caridade, mas, no Espiritismo, a palavra é bem maior.</p>
+<p>Em <em>O Livro dos Espíritos</em>, terceira parte, capítulo XI, questão 886, Kardec pergunta qual é o verdadeiro sentido da palavra caridade, como Jesus a entendia. A resposta é curta e muda tudo.</p>
+<blockquote class="citacao"><p>“Benevolência para com todos, indulgência para as imperfeições dos outros, perdão das ofensas.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, terceira parte, capítulo XI, questão 886.</footer></blockquote>
+<p>Repare que a resposta não fala, primeiro, de dinheiro. Fala de benevolência, que é querer bem e fazer o bem. Fala de indulgência, que é não ser duro com os defeitos e as quedas dos outros, lembrando que também temos os nossos. E fala de perdão, que é não guardar a ofensa como dívida eterna. Ou seja, caridade começa no olhar. Quem olha para o pobre com desprezo, para o vizinho difícil com ódio e para quem errou com vontade de vingança ainda não entendeu a palavra, mesmo que doe bastante.</p>
+<p>No comentário à mesma questão, Kardec amplia a ideia.</p>
+<blockquote class="citacao"><p>“A caridade, segundo Jesus, não se restringe à esmola, abrange todas as relações em que nos achamos com os nossos semelhantes, sejam eles nossos inferiores, nossos iguais, ou nossos superiores.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, terceira parte, capítulo XI, questão 886.</footer></blockquote>
+<p>As palavras inferior e superior, aqui, falam de posição social e de circunstâncias da vida, não de valor humano. Para a Doutrina, ninguém vale menos por ser pobre, nem vale mais por ser rico. A caridade alcança todas as relações. Alcança o chefe e o funcionário, a mãe e o filho, o amigo e o desafeto, o desconhecido da calçada e a pessoa difícil dentro da própria casa. Às vezes, a caridade mais urgente não está na rua. Está na mesa da cozinha, numa palavra que a gente segura para não ferir.</p>
+<p>Isso não diminui a ajuda material. Pelo contrário. Quem tem fome precisa de comida, não de discurso. Quem está sem teto precisa de abrigo, não de frase bonita. O ponto é outro. Dar coisas sem benevolência pode virar exibição. Falar de amor sem repartir nada pode virar desculpa. A caridade espírita junta as duas pontas. Coração aberto e mão estendida.</p>
+<h3>A mão esquerda não precisa saber.</h3>
+<p>O capítulo XIII de <em>O Evangelho Segundo o Espiritismo</em> é a base deste livro. O título já diz quase tudo. “Não saiba a vossa mão esquerda o que dê a vossa mão direita.” Ali, Kardec comenta as palavras de Jesus sobre fazer o bem sem ostentação, os </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="6" id="pagina-6"><span>Página 6 de 20.</span></div><p class="continuacao-pagina">infortúnios ocultos, o óbolo da viúva e o dar sem esperar retribuição. Depois, traz instruções dos Espíritos sobre a caridade material e a caridade moral, a beneficência, a piedade, os órfãos, os benefícios pagos com ingratidão e a beneficência exclusiva.</p>
+<p>Logo no item 3, Kardec explica por que a maneira de dar importa tanto quanto aquilo que se dá.</p>
+<blockquote class="citacao"><p>“A beneficência praticada sem ostentação tem duplo mérito. Além de ser caridade material, é caridade moral, visto que resguarda a suscetibilidade do beneficiado, faz-lhe aceitar o benefício, sem que seu amor-próprio se ressinta e salvaguardando-lhe a dignidade de homem, porquanto aceitar um serviço é coisa bem diversa de receber uma esmola.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 3.</footer></blockquote>
+<p>Dignidade. Guarde essa palavra. Quem recebe ajuda continua sendo uma pessoa inteira, com história, vergonha, orgulho bom e direito a não ser exposto. Há gente que aceita um serviço, uma oportunidade, uma mão estendida com respeito, mas se sente diminuída quando a ajuda vem com plateia, com foto, com sermão ou com ar de superioridade. A necessidade obriga a aceitar. O coração, porém, registra a humilhação.</p>
+<p>Por isso, Kardec continua, no mesmo item, com uma frase que deveria estar colada na parede de toda campanha beneficente.</p>
+<blockquote class="citacao"><p>“A verdadeira caridade, ao contrário, é delicada e engenhosa no dissimular o benefício, no evitar até as simples aparências capazes de melindrar, dado que todo atrito moral aumenta o sofrimento que se origina da necessidade.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 3.</footer></blockquote>
+<p>Delicada e engenhosa. A verdadeira caridade pensa em como a outra pessoa vai se sentir. Ela evita constranger. Não obriga a agradecer em público. Não conta para todo mundo o que fez. Não transforma a dor alheia em propaganda da própria bondade. Se for preciso divulgar uma campanha para arrecadar mais, que se divulgue a necessidade e o trabalho, com cuidado, sem expor rosto, nome e miséria de quem recebe como se fosse vitrine.</p>
+<h3>Os infortúnios que ninguém vê.</h3>
+<p>Nem toda necessidade pede na rua. Há sofrimento escondido atrás de porta fechada, de roupa limpa e de sorriso treinado. É a viúva que não conta que falta remédio. É o pai de família que perdeu o emprego e sai de manhã como se fosse trabalhar, para os filhos não perceberem. É a estudante que falta à aula porque não tem passagem. É o idoso que divide o comprimido ao meio para durar mais.</p>
+<p>Kardec fala disso no item 4 do capítulo XIII, ao comentar os infortúnios ocultos.</p>
+<blockquote class="citacao"><p>“Nas grandes calamidades, a caridade se emociona e observam-se impulsos generosos, no sentido de reparar os desastres. </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="7" id="pagina-7"><span>Página 7 de 20.</span></div><p class="continuacao-pagina">Mas, a par desses desastres gerais, há milhares de desastres particulares, que passam despercebidos: os dos que jazem sobre um grabato sem se queixarem. Esses infortúnios discretos e ocultos são os que a verdadeira generosidade sabe descobrir, sem esperar que peçam assistência.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 4.</footer></blockquote>
+<p>A verdadeira generosidade aprende a perceber. Ela repara no colega que parou de almoçar com o grupo. Na vizinha que não aparece mais. No aluno que dorme na carteira. No parente que sempre diz que está tudo bem, rápido demais. Nem sempre será possível resolver. Mas perceber já muda o tom. Às vezes, a ajuda começa com uma pergunta feita sem pressa e sem fofoca. Está tudo bem mesmo? Posso ajudar em alguma coisa?</p>
+<h3>O óbolo da viúva e o pouco de cada um.</h3>
+<p>Muita gente adia o bem esperando sobrar. Quando eu ganhar mais, eu ajudo. Quando eu me aposentar, eu faço trabalho voluntário. Quando a vida folgar, eu reparto. O problema é que a vida raramente folga sozinha, e o coração vai se acostumando a esperar.</p>
+<p>No capítulo XIII, item 6, comentando o óbolo da viúva, aquela mulher pobre que deu pouco em dinheiro, mas deu do que lhe fazia falta, Kardec lembra que nem só de dinheiro se faz o bem.</p>
+<blockquote class="citacao"><p>“Não dispõem todos, à falta de dinheiro, do seu trabalho, do seu tempo, do seu repouso, para de tudo isso dar uma parte ao próximo? Também aí está a dádiva do pobre, o óbolo da viúva.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 6.</footer></blockquote>
+<p>Trabalho, tempo e repouso. Quem não tem dinheiro pode ter uma hora. Pode acompanhar um idoso ao posto de saúde. Pode ensinar uma criança a ler. Pode consertar uma torneira, fazer uma comida, ouvir sem interromper, cuidar do filho da vizinha para ela ir a uma entrevista de emprego. Pode rezar por quem sofre, com sinceridade, e também pode agir, porque prece sem atitude, quando a atitude é possível, fica pela metade.</p>
+<p>Isso consola quem tem pouco e, ao mesmo tempo, não deixa ninguém confortável demais. Quem tem muito dinheiro, mas não tem tempo para ninguém, talvez precise rever a agenda. Quem tem tempo, mas guarda tudo para si, talvez precise rever o coração. Cada um reparte do que tem. E o valor da dádiva não se mede só pelo tamanho, mas pelo esforço, pela intenção e pelo bem que ela realmente faz.</p>
+<h3>Dar sem esperar retribuição.</h3>
+<p>No item 8 do capítulo XIII, Kardec comenta o convite de Jesus para chamar à mesa os pobres e os que não podem retribuir. A explicação é direta.</p>
+<blockquote class="citacao"><p>“Quer dizer que não se deve fazer o bem tendo em vista uma retribuição, mas tão-só pelo prazer de o praticar.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 8.</footer></blockquote>
+<div class="pagina-marco" data-pagina="8" id="pagina-8"><span>Página 8 de 20.</span></div>
+<p>Retribuição pode ser dinheiro de volta, favor futuro, elogio, gratidão exagerada ou, pior, obediência. Há ajuda que vem com coleira. Eu te ajudei, agora você me deve. Eu paguei sua conta, agora você vota em quem eu mandar, frequenta onde eu mandar, pensa como eu mando. Isso não é caridade. É compra de consciência com preço de necessidade.</p>
+<p>Também há a retribuição espiritual imaginada como negócio. Dou tanto, recebo tanto no céu. Faço uma doação, garanto uma bênção. Ajudo uma pessoa, apago um erro. O Espiritismo não ensina essa contabilidade fria. O bem feito com sinceridade transforma quem faz, amadurece o Espírito e cria laços de gratidão e de amor, mas não é moeda para comprar Deus. Deus não está à venda, e ninguém deve prometer, em nome da Doutrina, recompensa garantida por doação.</p>
+<p>Isso não significa que gratidão seja proibida. Agradecer é bonito e humano. Quem recebe pode e deve, quando puder, reconhecer o bem. O problema é exigir gratidão como pagamento, ou parar de fazer o bem porque um dia alguém não agradeceu. No item 19 do capítulo XIII, sobre os benefícios pagos com ingratidão, a instrução é clara.</p>
+<blockquote class="citacao"><p>“Deveis sempre ajudar os fracos, embora sabendo de antemão que os a quem fizerdes o bem não vo-lo agradecerão.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 19.</footer></blockquote>
+<p>Ajudar os fracos, aqui, é ajudar quem está em situação de fragilidade, sem transformar a pessoa em devedora eterna. Se a ingratidão vier, ela dói, mas não precisa fechar o coração. Talvez aquela pessoa estivesse envergonhada, doente, revoltada ou sem condições de reconhecer. Talvez o bem feito hoje só dê fruto muito depois, longe dos nossos olhos. A caridade madura planta sem ficar cavando a terra todo dia para ver se a semente já nasceu.</p>
+<h3>Caridade material e caridade moral.</h3>
+<p>Nas instruções dos Espíritos do capítulo XIII, o item 9, assinado por Irmã Rosália, distingue duas formas de caridade que se completam. A material socorre o corpo e a necessidade visível. A moral trata do jeito como convivemos.</p>
+<blockquote class="citacao"><p>“Desejo compreendais bem o que seja a <em>caridade moral,</em> que todos podem praticar, que <em>nada custa,</em> materialmente falando, porém, que é a mais difícil de exercer-se.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 9, instrução de Irmã Rosália.</footer></blockquote>
+<p>Nada custa, materialmente falando. Mas custa orgulho, custa paciência, custa segurar a língua, custa perdoar, custa suportar o outro sem desprezo. Por isso ela é a mais difícil. É mais fácil entregar uma cesta do que não humilhar quem recebe. É mais fácil doar roupa do que ouvir, sem julgar, a história de quem perdeu o emprego. É mais fácil falar de amor ao próximo do que ser indulgente com o próximo concreto, que ronca, que atrasa, que discorda e que, às vezes, nos irrita.</p>
+<p>A mesma instrução resume a caridade moral numa frase simples.</p>
+<div class="pagina-marco" data-pagina="9" id="pagina-9"><span>Página 9 de 20.</span></div>
+<blockquote class="citacao"><p>“A caridade moral consiste em se suportarem umas às outras as criaturas e é o que menos fazeis nesse mundo inferior, onde vos achais, por agora, encarnados.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 9, instrução de Irmã Rosália.</footer></blockquote>
+<p>Suportar, aqui, não é aguentar violência, abuso ou desrespeito sem limite. Caridade não é submissão ao mal. Suportar é conviver sem desprezo, sem zombaria, sem dureza desnecessária. É não responder à provocação com a mesma moeda. É dar ao outro o benefício da dúvida. É corrigir sem esmagar. É proteger-se, quando preciso, sem desejar o mal de quem nos feriu.</p>
+<p>No item 10, um Espírito protetor amplia ainda mais o campo da ação.</p>
+<blockquote class="citacao"><p>“Amigos, de mil maneiras se faz a caridade. Podeis fazê-la por pensamentos, por palavras e por ações.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 10, instrução de um Espírito protetor.</footer></blockquote>
+<h3>Esmola, beneficência e humilhação.</h3>
+<p>Chegamos a um ponto delicado. Dar esmola é certo ou errado? A Doutrina ensina discernimento, e não um sim ou não seco para todos os casos.</p>
+<p>Em <em>O Livro dos Espíritos</em>, terceira parte, capítulo XI, questão 888, Kardec pergunta o que se deve pensar da esmola. A resposta olha, primeiro, para a sociedade.</p>
+<blockquote class="citacao"><p>“Uma sociedade que se baseia na lei de Deus e na justiça deve prover à vida do fraco, sem que haja para ele humilhação. Deve assegurar a existência dos que não podem trabalhar, sem lhes deixar a vida à mercê do acaso e da boa vontade de alguns.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, terceira parte, capítulo XI, questão 888.</footer></blockquote>
+<p>Repare na força dessa frase. Numa sociedade justa, ninguém deveria depender da sorte de encontrar uma pessoa generosa na calçada para comer, se tratar ou dormir sob um teto. Quem não pode trabalhar tem direito a viver com dignidade. Isso não é favor. É justiça. A caridade pessoal socorre a urgência, mas não pode ser desculpa para a sociedade lavar as mãos.</p>
+<p>Na continuação da mesma questão, vem o equilíbrio.</p>
+<blockquote class="citacao"><p>“Não; o que merece reprovação não é a esmola, mas a maneira por que habitualmente é dada. O homem de bem, que compreende a caridade de acordo com Jesus, vai ao encontro do desgraçado, sem esperar que este lhe estenda a mão.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, terceira parte, capítulo XI, questão 888.</footer></blockquote>
+<p>A palavra desgraçado, no português antigo da tradução, quer dizer pessoa em desgraça, em sofrimento, e não um xingamento. A ideia é que o bem não espera a </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="10" id="pagina-10"><span>Página 10 de 20.</span></div><p class="continuacao-pagina">pessoa se humilhar pedindo. Ele percebe, aproxima-se e oferece com respeito. Nem sempre isso será possível na rua, com desconhecidos e pressa. Mas o princípio fica. Quanto menos humilhação, melhor. Quanto mais dignidade, mais caridade.</p>
+<p>E há outra distinção importante, ainda na questão 888.</p>
+<blockquote class="citacao"><p>“Deve-se distinguir a esmola, propriamente dita, da beneficência. Nem sempre o mais necessitado é o que pede. O temor de uma humilhação detém o verdadeiro pobre, que muita vez sofre sem se queixar. A esse é que o homem verdadeiramente humano sabe ir procurar, sem ostentação.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, terceira parte, capítulo XI, questão 888.</footer></blockquote>
+<p>Esmola é o socorro imediato, muitas vezes pequeno e passageiro. Beneficência é o bem organizado, pensado, que procura a necessidade real e tenta resolver mais do que o momento. As duas podem ter lugar. Uma moeda pode matar a fome de hoje. Um trabalho, um curso, um tratamento, uma rede de apoio podem mudar o amanhã. O erro é achar que uma dispensa a outra, ou usar a beneficência futura como desculpa para ignorar a fome presente.</p>
+<p>No capítulo XIII, item 14, a instrução assinada por Cárita diz a mesma coisa com outras palavras.</p>
+<blockquote class="citacao"><p>“Várias maneiras há de fazer-se a caridade, que muitos dentre vós confundem com a esmola. Diferença grande vai, no entanto, de uma para outra. A esmola, meus amigos, é algumas vezes útil, porque dá alívio aos pobres; mas é quase sempre humilhante, tanto para o que a dá, como para o que a recebe. A caridade, ao contrário, liga o benfeitor ao beneficiado e se disfarça de tantos modos!”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 14, instrução de Cárita.</footer></blockquote>
+<p>Liga o benfeitor ao beneficiado. Essa é a diferença. A esmola fria mantém distância. Um dá de cima, o outro recebe de baixo, e cada um segue seu caminho. A caridade aproxima. Ela cria vínculo, respeito e, quando possível, caminho de autonomia. Não trata a pessoa como problema a ser despachado, mas como irmão a ser compreendido.</p>
+<h3>Desigualdade não é vontade de Deus.</h3>
+<p>Muita gente, diante da pobreza, diz que é assim mesmo, que Deus quis assim, que cada um tem o que merece. O Espiritismo pede cuidado com essa frase. Ela pode virar desculpa para a indiferença e culpa para quem sofre.</p>
+<p>Em <em>O Livro dos Espíritos</em>, terceira parte, capítulo IX, questão 806, Kardec pergunta se a desigualdade das condições sociais é lei da natureza. A resposta é curta.</p>
+<blockquote class="citacao"><p>“Não; é obra do homem e não de Deus.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, terceira parte, capítulo IX, questão 806.</footer></blockquote>
+<div class="pagina-marco" data-pagina="11" id="pagina-11"><span>Página 11 de 20.</span></div>
+<p>Obra do homem. Ou seja, desigualdade social não é desenho divino para ser aceito de cabeça baixa. Ela nasce de egoísmo, orgulho, injustiça, falta de educação, concentração de oportunidades e escolhas humanas que podem e devem ser corrigidas. A Doutrina reconhece diferenças de aptidão, de esforço e de merecimento, mas não santifica a miséria.</p>
+<p>Na mesma questão, vem a esperança, sem ilusão.</p>
+<blockquote class="citacao"><p>“Desaparecerá quando o egoísmo e o orgulho deixarem de predominar. Restará apenas a desigualdade do merecimento.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, terceira parte, capítulo IX, questão 806.</footer></blockquote>
+<p>Egoísmo e orgulho. São os dois grandes adversários da caridade. O egoísmo diz que o meu conforto vem primeiro e o resto que se vire. O orgulho diz que eu sou melhor, mereço mais e não devo nada a ninguém. Enquanto esses dois mandarem, haverá gente com sobra ao lado de gente sem o necessário. Quando eles perderem força, a sociedade muda. Não por mágica, mas por educação moral, justiça e repartição mais honesta das oportunidades.</p>
+<p>Isso também ajuda a não culpar o pobre pela pobreza. Há quem esteja na miséria por doença, desemprego, violência, abandono, falta de estudo, cuidado com filhos ou pais, ou por uma sequência de golpes da vida. Há também quem faça escolhas erradas, como todos nós fazemos, em áreas diferentes. A caridade não começa com um tribunal. Ela começa com socorro, escuta e, depois, com caminhos reais de mudança, sem transformar a pessoa em réu para merecer comida.</p>
+<p>Ao mesmo tempo, a Doutrina não condena a riqueza em si, nem manda todo mundo se desfazer de tudo. No capítulo XVI de <em>O Evangelho Segundo o Espiritismo</em>, Kardec trata da riqueza como prova e como instrumento. Em resumo, o problema não é ter, mas apegar-se, abusar e esquecer que os bens são depósito temporário. Quem tem recursos tem mais meios de fazer o bem e, por isso, mais responsabilidade. Quem tem pouco não está dispensado, mas também não deve ser esmagado por uma cobrança que não cabe na sua realidade.</p>
+<h3>Fora da caridade não há salvação.</h3>
+<p>A frase mais conhecida do Espiritismo aparece no capítulo XV de <em>O Evangelho Segundo o Espiritismo</em>. Ela precisa ser entendida sem medo e sem comércio.</p>
+<blockquote class="citacao"><p>“Toda a moral de Jesus se resume na caridade e na humildade, isto é, nas duas virtudes contrárias ao egoísmo e ao orgulho.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XV, item 3.</footer></blockquote>
+<p>Caridade e humildade contra egoísmo e orgulho. É um resumo da vida moral. Não basta acreditar, frequentar, falar bonito ou defender uma doutrina. É preciso amar o próximo de um jeito que apareça em atitude. E é preciso humildade para reconhecer que ninguém está pronto, ninguém é dono da verdade e ninguém ajuda de um pedestal.</p>
+<p>No item 5 do mesmo capítulo, Kardec conclui.</p>
+<div class="pagina-marco" data-pagina="12" id="pagina-12"><span>Página 12 de 20.</span></div>
+<blockquote class="citacao"><p>“Não podendo amar a Deus sem praticar a caridade para com o próximo, todos os deveres do homem se resumem nesta máxima: FORA DA CARIDADE NÃO HÁ SALVAÇÃO.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XV, item 5.</footer></blockquote>
+<p>Salvação, aqui, não é um prêmio comprado, nem um lugar garantido por uma doação, nem uma ameaça para assustar. No Espiritismo, salvar-se é progredir, libertar-se do egoísmo e do orgulho, aprender a amar e reparar o mal feito. É caminho, não bilhete. A frase não diz que só espíritas se salvam. Diz o contrário. Quem pratica a caridade, seja qual for a sua crença, está no caminho do bem. E quem se diz religioso, mas não ama o próximo, precisa rever a própria fé.</p>
+<p>No capítulo XVII, item 3, ao descrever o homem de bem, Kardec junta caridade e justiça numa imagem que serve de espelho, sem virar cobrança impossível.</p>
+<blockquote class="citacao"><p>“Possuído do sentimento de caridade e de amor ao próximo, faz o bem pelo bem, sem esperar paga alguma; retribui o mal com o bem, toma a defesa do fraco contra o forte, e sacrifica sempre seus interesses à justiça.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XVII, item 3.</footer></blockquote>
+<p>Faz o bem pelo bem. Sem esperar paga. Defende o fraco contra o forte. Sacrifica interesses à justiça. Repare que caridade e justiça andam juntas. Não é caridoso quem ajuda um pobre de manhã e, à tarde, explora um funcionário, sonega o que deve, humilha um subordinado ou apoia uma injustiça porque ela lhe convém. A caridade que não passa pela justiça vira enfeite. A justiça que não passa pela caridade vira dureza. O homem de bem procura as duas.</p>
+<h2>Entendendo a lição.</h2>
+<h3>Quatro palavras que não são a mesma coisa.</h3>
+<p>Para não confundir tudo, vale separar quatro palavras que aparecem juntas neste tema. Caridade, esmola, justiça social e dever.</p>
+<p>Caridade é a virtude maior. É benevolência, indulgência e perdão, com socorro material quando ele é necessário. Ela nasce dentro, mas aparece fora. Não humilha, não exibe e não cobra. Ela pode ser uma cesta, uma visita, uma palavra, um perdão, uma defesa de quem está sendo injustiçado ou um trabalho paciente para que a pessoa volte a andar com as próprias pernas.</p>
+<p>Esmola é o socorro imediato a quem pede ou a quem está em necessidade urgente. Ela pode aliviar, e aliviar já é importante quando a fome aperta. Mas, sozinha, ela não muda a causa do problema e, se for dada com desprezo, pode humilhar. A esmola pergunta o que a pessoa precisa agora. A caridade pergunta também por que ela chegou ali e como pode sair dali com dignidade.</p>
+<p>Justiça social é o compromisso da sociedade inteira para que ninguém fique sem o necessário por falta de oportunidade, de saúde, de educação, de moradia ou de trabalho. Ela envolve leis, políticas públicas, impostos bem usados, escola, posto de </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="13" id="pagina-13"><span>Página 13 de 20.</span></div><p class="continuacao-pagina">saúde, transporte, proteção à criança, ao idoso e a quem não pode trabalhar. Justiça social não é favor de político, nem presente de rico. É direito. Quando o poder público cumpre seu dever, ele não está fazendo caridade. Está fazendo o que deve.</p>
+<p>Dever é a obrigação moral de cada um, conforme a sua posição. Pai e mãe têm dever com os filhos. Filhos adultos têm dever com os pais idosos, dentro das possibilidades. Patrão tem dever de pagar justo e tratar com respeito. Funcionário tem dever de trabalhar com honestidade. Cidadão tem dever de não prejudicar o bem comum. Quem tem mais recursos, mais estudo ou mais poder tem dever maior, porque pode fazer mais diferença, para o bem ou para o mal.</p>
+<p>Em <em>O Livro dos Espíritos</em>, terceira parte, capítulo III, questão 685, falando do idoso que precisa trabalhar para viver e já não pode, a resposta resume o dever da família e da sociedade.</p>
+<blockquote class="citacao"><p>“O forte deve trabalhar para o fraco. Não tendo este família, a sociedade deve fazer as vezes desta. É a lei de caridade.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, terceira parte, capítulo III, questão 685.</footer></blockquote>
+<h3>Outros autores que estudaram o tema.</h3>
+<p>Kardec é a base. Depois dele, outros autores espíritas voltaram ao tema da caridade, cada um com seu jeito de olhar. Eles não substituem a Codificação, mas ajudam a enxergar ângulos que, na correria, a gente esquece.</p>
+<p>Emmanuel, pela psicografia de Francisco Cândido Xavier, lembra que não é preciso esperar sobrar muito para começar a repartir. A caridade não nasce do cofre cheio. Nasce do coração disposto.</p>
+<blockquote class="parafrase"><p>Paráfrase. Não faz sentido esperar um banquete para oferecer algumas migalhas a quem passa com fome, nem esperar um tesouro guardado para ser útil a quem precisa, porque a caridade não depende da bolsa cheia, e sim de uma fonte que nasce no coração, de modo que o pouco repartido com boa vontade já começa a virar prosperidade comum.</p><footer>Paráfrase de Emmanuel, psicografia de Francisco Cândido Xavier, <em>Fonte Viva</em>, capítulo 9, “Estejamos contentes”.</footer></blockquote>
+<p>André Luiz, também pela psicografia de Francisco Cândido Xavier, olha para outro lado da fome. Nem toda fome é de pão. Há fome de presença, de compreensão, de confiança e de afeto. Quem só entrega coisas, sem olhar nos olhos, pode matar a fome do corpo e deixar a alma vazia.</p>
+<blockquote class="parafrase"><p>Paráfrase. O maior sustentáculo das criaturas é o amor, e a alma se nutre dele, de modo que a conversação amiga, o gesto afetuoso, a bondade recíproca, a confiança mútua e o interesse fraternal são alimentos sólidos para a vida, porque nem só de pão vive o homem.</p><footer>Paráfrase de André Luiz, psicografia de Francisco Cândido Xavier, <em>Nosso Lar</em>, capítulo 18, “Amor, alimento das almas”.</footer></blockquote>
+<div class="pagina-marco" data-pagina="14" id="pagina-14"><span>Página 14 de 20.</span></div>
+<p>Joanna de Ângelis, pela psicografia de Divaldo Pereira Franco, fala de quem trabalha no bem e se cansa, se irrita e começa a cobrar dos outros o mesmo ritmo. É um aviso importante para voluntários, dirigentes e gente bem-intencionada que, sem perceber, transforma o ideal em peso para todo mundo.</p>
+<blockquote class="parafrase"><p>Paráfrase. Quem se candidata a um ideal de bem não deve exigir que os outros o sigam no mesmo ritmo, nem comparar a cooperação alheia com a própria doação, porque cada um é a soma das suas possibilidades, e a caridade, como luz que beneficia sem perturbar, pede bom humor, cordialidade e cuidado para não se fatigar além do necessário.</p><footer>Paráfrase de Joanna de Ângelis, psicografia de Divaldo Pereira Franco, <em>Momentos de Harmonia</em>, capítulo 5, “Idealismo e caridade”.</footer></blockquote>
+<p>Richard Simonetti, com sua linguagem direta, desmonta a vaidade escondida no bem que fazemos. Ele mostra que, no começo, muita gente ajuda esperando reconhecimento, gratidão ou recompensa, e que isso, embora imperfeito, pode ser um primeiro passo, desde que a pessoa amadureça a intenção.</p>
+<blockquote class="parafrase"><p>Paráfrase. No estágio em que estamos, até o bem praticado costuma nascer misturado com egoísmo, desejo de reconhecimento e esperança de recompensa, a ponto de vendermos ajuda pelo preço da gratidão e de buscarmos propaganda para a própria generosidade, mas o servidor não se improvisa, e a vocação de servir pode começar imperfeita e amadurecer até virar ato sincero do coração.</p><footer>Paráfrase de Richard Simonetti, <em>A Voz do Monte</em>, capítulo “O bem sem propaganda”.</footer></blockquote>
+<p>Raul Teixeira, respondendo sobre assistência social, insiste que entregar coisas materiais não basta. É preciso promover a pessoa, para que ela cresça e se emancipe, em vez de ficar presa à dependência ou ao clientelismo de quem ajuda.</p>
+<blockquote class="parafrase"><p>Paráfrase. A assistência só tem feição verdadeiramente espírita quando é feita com preocupação promocional, auxiliando as pessoas a se emanciparem e a avançarem com os próprios recursos, porque realizar um trabalho chamado assistencial apenas oferecendo coisas materiais, sem esforço pela promoção de quem é assistido, é só uma face do labor, e não tudo.</p><footer>Paráfrase de Raul Teixeira, resposta sobre assistência social reunida em <em>Perguntando e Aprendendo</em>, obra organizada por Waldenir Aparecido Cuin, reproduzida em <em>Assistência Social e Caridade: a cidadania em perguntas e respostas</em>, capítulo 1.</footer></blockquote>
+<p>Léon Denis, um dos grandes divulgadores do Espiritismo depois de Kardec, separa a caridade material, que socorre alguns, da caridade moral, que deve alcançar todos com quem convivemos. E lembra que julgamos os outros com dureza, esquecendo que também precisamos de indulgência.</p>
+<div class="pagina-marco" data-pagina="15" id="pagina-15"><span>Página 15 de 20.</span></div>
+<blockquote class="parafrase"><p>Paráfrase. A caridade material ou beneficência pode socorrer um certo número de semelhantes com apoio e animação, mas a caridade moral deve abranger todos os que participam da nossa existência, não como esmola, e sim como benevolência paciente e indulgente, que não se ofende nem desdenha ninguém e, mesmo ao dissuadir, o faz com doçura.</p><footer>Paráfrase de Léon Denis, <em>Depois da Morte</em>, capítulo 47, “A caridade”.</footer></blockquote>
+<p>Juntando esses autores, o quadro fica completo. Emmanuel manda começar com o pouco. André Luiz lembra a fome de amor. Joanna cuida de quem serve. Simonetti desmascara a vaidade. Raul Teixeira pede promoção e autonomia. Léon Denis amplia a caridade para todas as relações. E Kardec, na base de todos, mantém o critério. Benevolência, indulgência e perdão, sem ostentação e sem humilhação.</p>
+<h3>Nem pena, nem exibição, nem negócio.</h3>
+<p>Três desvios merecem atenção, porque aparecem disfarçados de bem.</p>
+<p>O primeiro é a pena que diminui. Pena, no sentido de compaixão que se move para ajudar, pode ser começo de caridade. O problema é a pena que olha de cima, que chama a pessoa de coitadinha, que decide por ela e que gosta de se sentir superior por ajudar. Quem precisa de ajuda não é um objeto para a nossa emoção. É uma pessoa com vontade, história, defeitos, qualidades e direito a dizer não, a escolher e a ser ouvida. A caridade pergunta. A pena que diminui só afirma.</p>
+<p>No capítulo XIII, item 18, falando dos órfãos, a instrução pede delicadeza justamente para não transformar o benefício em ferida.</p>
+<blockquote class="citacao"><p>“Dai delicadamente, juntai ao benefício que fizerdes o mais precioso de todos os benefícios: o de uma boa palavra, de uma carícia, de um sorriso amistoso.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 18, instrução de um Espírito familiar.</footer></blockquote>
+<p>O segundo desvio é a exibição. Ela aparece na foto desnecessária, no nome gravado em letras grandes, na história contada para todo mundo e na campanha em que quem doa aparece mais do que quem precisa. Nem toda divulgação é exibição. Prestar contas é dever de quem arrecada. Inspirar outras pessoas pode ser útil. O limite está na dignidade de quem recebe e na intenção de quem mostra. Se a pessoa ajudada vira propaganda, a caridade perdeu o rumo.</p>
+<p>O terceiro desvio é o negócio espiritual. É prometer bênção, cura, prosperidade ou salvação em troca de doação. É transformar a dor alheia em oportunidade de arrecadação sem transparência. É usar o nome de Jesus, de Kardec ou de um Espírito para pressionar quem está fragilizado. A Doutrina Espírita não autoriza esse comércio. Quem pede ajuda para uma obra séria deve mostrar o que faz, prestar contas e deixar a pessoa livre para dar ou não dar, sem ameaça e sem promessa garantida.</p>
+<div class="pagina-marco" data-pagina="16" id="pagina-16"><span>Página 16 de 20.</span></div>
+<p>Também é preciso cuidado com a beneficência exclusiva, aquela que só ajuda quem pensa igual, crê igual ou pertence ao mesmo grupo. No capítulo XIII, item 20, a resposta é firme.</p>
+<blockquote class="citacao"><p>“O verdadeiro cristão vê somente irmãos em seus semelhantes e não procura saber, antes de socorrer o necessitado, qual a sua crença, ou a sua opinião, seja sobre o que for.”</p><footer>Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XIII, item 20, instrução de São Luís.</footer></blockquote>
+<h2>Reflexões para a vida.</h2>
+<h3>Na calçada, diante de quem pede.</h3>
+<p>Voltamos à mulher do ônibus, diante do homem e da criança na calçada. O que ela poderia fazer, sem culpa exagerada e sem ilusão de resolver tudo?</p>
+<p>Ela poderia, primeiro, olhar. Não atravessar fingindo que não viu. Um cumprimento simples já reconhece a pessoa. Depois, conforme a possibilidade e a segurança do momento, poderia oferecer algo concreto. Uma comida comprada ali perto, uma água, uma moeda, uma informação sobre um serviço de assistência da cidade, se ela conhecer. Não há fórmula única. Há situações em que dar dinheiro ajuda. Há situações em que comprar alimento é melhor. Há situações em que a pessoa está sob efeito de álcool ou outra substância e precisa de outro tipo de cuidado, sem julgamento e sem exposição.</p>
+<p>O que não ajuda é o discurso moral na hora da fome. Ninguém aprende uma lição de vida com o estômago vazio e um estranho apontando o dedo. Também não ajuda fotografar, prometer o que não vai cumprir ou dar com nojo no rosto. Se não for possível ajudar naquele momento, que seja com respeito. Um olhar humano e uma palavra breve valem mais do que a indiferença apressada.</p>
+<h3>Em casa, com quem está perto.</h3>
+<p>Às vezes, a gente quer salvar o mundo e não percebe a necessidade dentro da própria casa. Um pai idoso que precisa de companhia para ir ao médico. Uma mãe cansada que nunca pede ajuda. Um irmão desempregado que sente vergonha de contar. Um filho que precisa de atenção, não só de presente. Uma empregada doméstica tratada com distância, como se não fosse gente da casa no sentido humano da palavra.</p>
+<p>Caridade em casa é repartir tarefas, ouvir sem interromper, perdoar a palavra atravessada, cuidar de quem cuida e não transformar o dinheiro em instrumento de poder. É também não usar a ajuda como chantagem afetiva. Quem ajuda um parente e depois cobra obediência eterna trocou caridade por controle.</p>
+<h3>No trabalho e no dinheiro.</h3>
+<p>O trabalho é um dos lugares onde a caridade mais aparece, ou mais falta. Pagar o justo e em dia. Não humilhar funcionário. Não exigir o impossível. Não lucrar com a </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="17" id="pagina-17"><span>Página 17 de 20.</span></div><p class="continuacao-pagina">necessidade alheia de um jeito desonesto. Dar oportunidade a quem está começando. Ensinar o que sabe, sem medo de perder o lugar. Defender um colega injustiçado, mesmo quando seria mais confortável ficar calado.</p>
+<p>Quem é funcionário também pratica caridade no trabalho. Fazendo bem feito, sem prejudicar o colega, sem espalhar fofoca, sem tirar proveito do erro dos outros e sem tratar mal quem atende, quem limpa, quem entrega e quem espera. A benevolência da questão 886 não tira férias no horário comercial.</p>
+<p>Com o dinheiro, a pergunta é simples e difícil. O que é necessário, o que é supérfluo e o que já virou apego? Ninguém precisa viver com culpa por ter conforto, fruto de trabalho honesto. Mas conforto que nunca reparte nada vai endurecendo o coração. Separar uma parte, ainda que pequena, para o bem dos outros é um exercício de liberdade. A gente descobre que pode viver bem com um pouco menos e que o pouco repartido faz uma diferença que a gente nem imagina.</p>
+<h3>Na campanha, na instituição e na rede social.</h3>
+<p>Quem organiza campanha ou trabalha numa instituição tem uma responsabilidade a mais. Prestar contas com clareza. Não expor quem recebe. Não prometer o que não pode cumprir. Não usar a dor alheia para crescer em seguidores. Tratar voluntário com respeito e não transformar a obra em palco de vaidades.</p>
+<h3>Diante da injustiça que não é só individual.</h3>
+<p>Há momentos em que a caridade pessoal não basta, porque o problema é estrutural. Falta de escola, de saneamento, de atendimento de saúde, de transporte, de moradia e de trabalho não se resolve só com cesta básica, embora a cesta possa ser urgente hoje. É preciso também cidadania. Votar com consciência, acompanhar o uso do dinheiro público, apoiar boas políticas, respeitar direitos e não aceitar que o necessário para viver seja tratado como favor.</p>
+<p>Isso não é transformar o livro espírita em palanque. É reconhecer que a Doutrina, ao dizer que a desigualdade social é obra do homem e que a sociedade deve prover à vida de quem não pode trabalhar, sem humilhação, aponta para uma responsabilidade coletiva. O espírita não precisa ter uma opinião única sobre cada política pública, e deve respeitar quem pensa diferente. Mas não pode ser indiferente à injustiça, nem chamar de caridade o que deveria ser direito garantido.</p>
+<p>Ao mesmo tempo, ninguém deve esperar a sociedade perfeita para começar a fazer o bem. A estrutura muda devagar, e a fome de hoje não espera. As duas frentes caminham juntas. Socorrer a urgência e trabalhar, como cidadão, para que a urgência diminua. Uma sem a outra fica incompleta.</p>
+<h3>Quando a ajuda não é aceita ou não dá certo.</h3>
+<p>Nem sempre ajudar é simples. Há quem recuse, por vergonha. Há quem use mal o que recebeu. Há quem volte a pedir no dia seguinte, porque o problema é maior. Há quem minta. E há quem a gente ajude com todo o cuidado e, mesmo assim, veja a situação piorar.</p>
+<div class="pagina-marco" data-pagina="18" id="pagina-18"><span>Página 18 de 20.</span></div>
+<p>Nesses momentos, a tentação é fechar o coração e concluir que não vale a pena. A caridade madura não é ingênua, mas também não desiste na primeira decepção. Ela aprende a ajudar melhor. Muda a forma, procura uma instituição, estabelece limites, protege-se de abusos e continua. Limite não é falta de amor. Às vezes, dizer não a um pedido específico é o jeito de dizer sim a um bem maior, sem alimentar um vício, uma exploração ou uma dependência que prejudica a própria pessoa.</p>
+<h2>Vamos refletir?</h2>
+<p>Estas perguntas não são prova e não têm resposta única. São convite para olhar para dentro com sinceridade, sem medo e sem culpa.</p>
+<ul>
+<li>Quando vejo alguém pedindo ajuda, o que sinto primeiro, compaixão, medo, irritação, vergonha ou indiferença?</li>
+<li>Tenho adiado o bem esperando sobrar dinheiro, tempo ou disposição?</li>
+<li>O pouco que eu tenho, em tempo, trabalho, palavra e recurso, está sendo repartido de algum jeito?</li>
+<li>Ajudo de um modo que preserva a dignidade de quem recebe, ou já expus alguém sem perceber?</li>
+<li>Gosto de ser visto e elogiado pelo bem que faço?</li>
+<li>Cobro gratidão, obediência ou concordância de quem ajudei?</li>
+<li>Já parei de ajudar porque alguém não agradeceu ou não usou bem o que recebeu?</li>
+<li>Trato com benevolência as pessoas difíceis da minha casa e do meu trabalho, ou só sou caridoso com desconhecidos?</li>
+<li>Sou indulgente com as imperfeições dos outros, lembrando das minhas?</li>
+<li>Há alguém que eu ainda não perdoei e que continua ocupando espaço no meu coração?</li>
+<li>Confundo caridade com esmola, justiça social com favor e dever com generosidade?</li>
+<li>Pago o justo, trato com respeito e defendo quem está em situação de fragilidade no meu trabalho?</li>
+<li>Conheço alguma instituição séria ou serviço público da minha cidade para onde possa encaminhar quem precisa?</li>
+<li>Minha ajuda promove a autonomia da pessoa, ou cria dependência de mim?</li>
+<li>Cuido de quem serve comigo, inclusive de mim, para o bem não virar cansaço e cobrança?</li>
+<li>Diante da desigualdade, fico só na culpa ou na revolta, ou transformo o incômodo em atitude constante?</li>
+<li>Se ninguém visse, eu continuaria fazendo o bem que faço?</li>
+</ul>
+<div class="pagina-marco" data-pagina="19" id="pagina-19"><span>Página 19 de 20.</span></div>
+<p>Se alguma pergunta incomodou, não se condene. Incômodo também pode ser começo de mudança. O importante é não transformar reflexão em culpa paralisante. Transforme em próximo passo possível, pequeno e concreto.</p>
+<h2>Conclusão.</h2>
+<p>Voltemos à mulher que desceu do ônibus e atravessou a rua sem dar nada ao homem e à criança na calçada.</p>
+<p>Ela não precisa, naquela noite, resolver a desigualdade do país. Não precisa se culpar como se fosse a única responsável por aquela cena, nem se absolver dizendo que o problema não é dela. Ela pode começar pelo que está ao alcance. Na próxima vez, olhar nos olhos e cumprimentar. Oferecer uma comida ou uma ajuda possível, com respeito e sem foto. Informar-se sobre um serviço de assistência da cidade. Separar, todo mês, uma pequena parte para uma obra séria. Repartir tempo com alguém perto que está sobrecarregado. Perdoar uma ofensa antiga. Ser mais indulgente em casa. E, como cidadã, não tratar direito como favor.</p>
+<p>Se ela fizer isso, a criança da calçada talvez continue precisando de muito mais do que uma refeição. O problema continuará grande. Mas alguma coisa terá mudado. Uma pessoa terá sido enxergada. Uma fome terá sido aliviada. Um coração terá aprendido a repartir. E uma mulher comum, com contas para pagar e cansaço no corpo, terá descoberto que caridade não é coisa só de quem sobra. É coisa de quem se importa.</p>
+<p>Essa é a importância da caridade num mundo tão desigual. Ela não substitui a justiça, mas impede que a justiça vire frieza. Ela não acaba, sozinha, com a pobreza, mas impede que a pobreza apague a dignidade de quem a sofre e a humanidade de quem a vê. Ela não compra o céu, mas abre o coração. Ela não exige riqueza, mas exige disposição. Ela começa pequena, escondida e delicada, e vai ensinando a gente a viver menos para si e mais com os outros.</p>
+<p>Fora da caridade não há salvação, ensina Kardec. Não como ameaça, mas como caminho. Quem ama o próximo, reparte o que tem, perdoa, é indulgente e defende a justiça está, passo a passo, se libertando do egoísmo e do orgulho. E um mundo em que mais gente faz esse caminho, ainda que devagar, é um mundo em que a desigualdade perde força e a fraternidade ganha rosto.</p>
+<p>Que a sua mão direita aprenda a dar sem precisar de plateia. Que a sua mão esquerda nem precise saber. E que, diante de tanta desigualdade, você não pergunte só por que o mundo é assim. Pergunte também, com calma e coragem, o que eu posso fazer, hoje, com o que eu tenho.</p>
+<h2>Uma palavra ao leitor.</h2>
+<p>Este pequeno estudo foi elaborado com o propósito de aproximar os ensinamentos da Doutrina Espírita das situações que enfrentamos em nosso cotidiano.</p>
+<p>As citações e referências apresentadas foram utilizadas como fundamentos para o desenvolvimento do tema. As explicações, os exemplos e as reflexões representam uma interpretação proposta nesta publicação.</p>
+<div class="pagina-marco" data-pagina="20" id="pagina-20"><span>Página 20 de 20.</span></div>
+<p>Isso não significa que sejam a única maneira de compreender os ensinamentos apresentados.</p>
+<p>O Espiritismo nos convida ao estudo, ao raciocínio e à fé alicerçada na compreensão.</p>
+<p>Por isso, nosso convite é que você não se limite a estas páginas. Consulte as obras citadas, examine os ensinamentos e procure desenvolver suas próprias reflexões.</p>
+<p>Leia, questione, compare e pense.</p>
+<p>Afinal, mais importante do que simplesmente conhecer uma lição é descobrir como podemos aplicá-la em nossa própria vida.</p>
+<p>Que esta leitura seja um convite ao conhecimento, à reflexão e à transformação interior.</p>
+<p><em>Coleção Temas Espíritas para o Dia a Dia. Idealização, revisão e edição de Roberson, com a colaboração do Muse, inteligência artificial.</em></p>
+<h2>Referências bibliográficas.</h2>
+<ul class="referencias">
+<li>KARDEC, Allan. <em>O Evangelho Segundo o Espiritismo</em>. Capítulo XIII, “Não saiba a vossa mão esquerda o que dê a vossa mão direita”, itens 3, 4, 6, 8, 9, 10, 14, 18, 19 e 20. Tradução de Guillon Ribeiro. Edição histórica da Federação Espírita Brasileira.</li>
+<li>KARDEC, Allan. <em>O Evangelho Segundo o Espiritismo</em>. Capítulo XV, “Fora da caridade não há salvação”, itens 3 e 5, e capítulo XVII, “Sede perfeitos”, item 3, “O homem de bem”. Tradução de Guillon Ribeiro. Edição histórica da Federação Espírita Brasileira.</li>
+<li>KARDEC, Allan. <em>O Evangelho Segundo o Espiritismo</em>. Capítulo XVI, “Não se pode servir a Deus e a Mamon”, sobre a utilidade providencial da riqueza e as provas da riqueza e da miséria, consultado em resumo referenciado, sem citação literal. Tradução de Guillon Ribeiro. Edição histórica da Federação Espírita Brasileira.</li>
+<li>KARDEC, Allan. <em>O Livro dos Espíritos</em>. Terceira parte, capítulo III, “Lei do trabalho”, questão 685; capítulo IX, “Lei de igualdade”, questão 806; e capítulo XI, “Lei de justiça, de amor e de caridade”, questões 886 e 888. Tradução de Guillon Ribeiro. Edição histórica da Federação Espírita Brasileira.</li>
+<li>XAVIER, Francisco Cândido. <em>Fonte Viva</em>. Pelo Espírito Emmanuel. Capítulo 9, “Estejamos contentes”. Obra complementar, consultada em paráfrase referenciada.</li>
+<li>XAVIER, Francisco Cândido. <em>Nosso Lar</em>. Pelo Espírito André Luiz. Capítulo 18, “Amor, alimento das almas”. Obra complementar, consultada em paráfrase referenciada.</li>
+<li>FRANCO, Divaldo Pereira. <em>Momentos de Harmonia</em>. Pelo Espírito Joanna de Ângelis. Capítulo 5, “Idealismo e caridade”. Obra complementar, consultada em paráfrase referenciada.</li>
+<li>SIMONETTI, Richard. <em>A Voz do Monte</em>. Capítulo “O bem sem propaganda”. Obra complementar, consultada em paráfrase referenciada.</li>
+<li>TEIXEIRA, Raul. Resposta sobre assistência social reunida em <em>Perguntando e Aprendendo</em>, obra organizada por Waldenir Aparecido Cuin, reproduzida em <em>Assistência Social e Caridade: a cidadania em perguntas e respostas</em>, capítulo 1, “A caridade no século XXI”. Material complementar, consultado em paráfrase referenciada.</li>
+<li>DENIS, Léon. <em>Depois da Morte</em>. Capítulo 47, “A caridade”. Obra complementar, consultada em paráfrase referenciada.</li>
+</ul>
+</main>
+<div class="fim">
+<p>Você chegou ao fim deste estudo.</p>
+<a href="index.html?v=29">Voltar à biblioteca.</a>
+<a class="baixar" download="" href="pdfs/por-que-a-caridade-e-tao-importante.pdf">Baixar PDF grátis.</a>
+</div>
+</div>
+</div>
+<script>
+(function(){
+  var escala=1;try{escala=parseFloat(localStorage.getItem("biblioteca-espirita-escala")||"1");}catch(e){}
+  if(!(escala>=0.85&&escala<=1.45)) escala=1;
+  function aplicar(){document.documentElement.style.setProperty("--escala",escala.toFixed(2));try{localStorage.setItem("biblioteca-espirita-escala",escala.toFixed(2));}catch(e){}}
+  aplicar();
+  document.getElementById("maior").addEventListener("click",function(){escala=Math.min(1.45,Math.round((escala+0.1)*100)/100);aplicar();agendarPagina();});
+  document.getElementById("menor").addEventListener("click",function(){escala=Math.max(0.85,Math.round((escala-0.1)*100)/100);aplicar();agendarPagina();});
+  var barra=document.getElementById("progresso");
+  var leitura=document.getElementById("leitura");
+  var botaoVirar=document.getElementById("virar");
+  var barraLeitura=document.querySelector(".barra");
+  var paginaAtual=document.getElementById("pagina-atual");
+  var marcosPagina=Array.prototype.slice.call(document.querySelectorAll(".pagina-marco"));
+  var totalPaginas=marcosPagina.length;
+  function topoDoMarco(marco){
+    var topo=0,elemento=marco;
+    while(elemento&&elemento!==leitura){
+      topo+=elemento.offsetTop||0;
+      elemento=elemento.offsetParent;
+    }
+    return topo;
+  }
+  function atualizarPagina(){
+    if(!paginaAtual||!marcosPagina.length) return;
+    var virado=document.body.classList.contains("virado");
+    var rolagem=virado?leitura.scrollTop:(window.scrollY||document.documentElement.scrollTop);
+    var referencia=rolagem+(barraLeitura?barraLeitura.offsetHeight:0)+16;
+    var pagina=1;
+    for(var i=0;i<marcosPagina.length;i++){
+      if(topoDoMarco(marcosPagina[i])<=referencia){
+        pagina=parseInt(marcosPagina[i].getAttribute("data-pagina"),10)||pagina;
+      }else{
+        break;
+      }
+    }
+    var texto="Página "+pagina+" de "+totalPaginas+".";
+    if(paginaAtual.textContent!==texto) paginaAtual.textContent=texto;
+  }
+  var paginaAgendada=false;
+  function agendarPagina(){
+    if(paginaAgendada) return;
+    paginaAgendada=true;
+    requestAnimationFrame(function(){paginaAgendada=false;atualizarPagina();});
+  }
+  function metricas(){
+    if(document.body.classList.contains("virado")){
+      return {topo:leitura.scrollTop,total:leitura.scrollHeight-leitura.clientHeight};
+    }
+    return {topo:window.scrollY||document.documentElement.scrollTop,total:document.documentElement.scrollHeight-window.innerHeight};
+  }
+  function progresso(){
+    var m=metricas();
+    barra.style.width=(m.total>0?Math.min(100,Math.max(0,m.topo/m.total*100)):0)+"%";
+    agendarPagina();
+  }
+  function definirVirado(virado){
+    var antes=metricas();
+    var proporcao=antes.total>0?antes.topo/antes.total:0;
+    document.body.classList.toggle("virado",virado);
+    botaoVirar.textContent=virado?"Voltar para ler em pé.":"Virar para ler deitado.";
+    botaoVirar.setAttribute("aria-pressed",virado?"true":"false");
+    requestAnimationFrame(function(){
+      var depois=metricas();
+      var destino=proporcao*Math.max(0,depois.total);
+      if(virado){
+        leitura.scrollTop=destino;
+      }else{
+        var comportamento=document.documentElement.style.scrollBehavior;
+        document.documentElement.style.scrollBehavior="auto";
+        window.scrollTo(0,destino);
+        document.documentElement.style.scrollBehavior=comportamento;
+      }
+      progresso();
+    });
+  }
+  botaoVirar.addEventListener("click",function(){
+    definirVirado(!document.body.classList.contains("virado"));
+  });
+  window.addEventListener("scroll",progresso,{passive:true});
+  leitura.addEventListener("scroll",progresso,{passive:true});
+  window.addEventListener("resize",function(){
+    // Se o navegador já girou a tela sozinho, desfaz a rotação manual
+    // para o texto não ficar virado duas vezes.
+    if(document.body.classList.contains("virado")&&window.innerWidth>window.innerHeight){
+      definirVirado(false);
+    }else{
+      progresso();
+    }
+  });
+  window.addEventListener("orientationchange",function(){setTimeout(progresso,60);});
+  progresso();
+  var isIOS=/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  if(!isIOS) return;
+  Array.prototype.forEach.call(document.querySelectorAll("a.baixar"),function(button){
+    var url=button.getAttribute("href"),name=url.split("/").pop(),original=button.textContent;
+    var file=null,waiting=false;
+    function prepare(){
+      if(file) return;
+      fetch(url).then(function(r){if(!r.ok)throw new Error("download");return r.blob();})
+      .then(function(blob){file=new File([blob],name,{type:"application/pdf"});
+        if(waiting){waiting=false;button.textContent="Toque de novo para salvar.";}})
+      .catch(function(){if(waiting){waiting=false;button.textContent=original;}});
+    }
+    prepare();
+    button.addEventListener("click",function(event){
+      if(file&&navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
+        event.preventDefault();button.textContent=original;
+        navigator.share({files:[file]}).catch(function(){});return;
+      }
+      if(!file){event.preventDefault();waiting=true;button.textContent="Preparando o PDF…";prepare();}
+    });
+  });
+})();
+</script>
+</body>
+</html>
