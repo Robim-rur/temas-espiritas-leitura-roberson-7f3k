@@ -72,6 +72,9 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
 main p.continuacao-pagina,main li.continuacao-pagina{margin-top:0}
+/* Marcador no meio de frase/partido entre páginas: respiro curto, sem espaço grande separando a continuação. */
+.pagina-marco.pagina-marco-continuacao{margin:.45em 0}
+main p:has(+ .pagina-marco-continuacao),main li:has(+ .pagina-marco-continuacao),blockquote p:has(+ .pagina-marco-continuacao){margin-bottom:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -95,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=27">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=28">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 21.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -292,7 +295,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Perdoar é soltar o rancor. Confiar é entregar de novo uma parte da vida nas mãos do outro. São decisões diferentes, e a segunda exige muito mais do que a primeira.</p>
 <h3>A mágoa que fica morando na gente.</h3>
 <p>Quem guarda mágoa por muito tempo costuma perceber os efeitos no próprio corpo e na própria cabeça.</p>
-<p>O sono fica leve. A pessoa acorda de madrugada pensando na cena. O estômago aperta quando o nome do outro é mencionado. A conversa imaginária se repete no </p><div class="pagina-marco" data-pagina="13" id="pagina-13"><span>Página 13 de 21.</span></div><p class="continuacao-pagina">banho, no trânsito, na fila do mercado, sempre com a resposta perfeita que nunca foi dita.</p>
+<p>O sono fica leve. A pessoa acorda de madrugada pensando na cena. O estômago aperta quando o nome do outro é mencionado. A conversa imaginária se repete no </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="13" id="pagina-13"><span>Página 13 de 21.</span></div><p class="continuacao-pagina">banho, no trânsito, na fila do mercado, sempre com a resposta perfeita que nunca foi dita.</p>
 <p>Isso não é falta de caráter. É o que acontece quando uma ferida emocional não cicatriza.</p>
 <p>Em <em>Plenitude</em>, Joanna de Ângelis, pela psicografia de Divaldo Pereira Franco, trata do sofrimento numa linguagem próxima da psicologia. A obra é complementar, sem a autoridade da Codificação.</p>
 <blockquote class="parafrase"><p>Paráfrase. sentimentos guardados por muito tempo, como mágoa, ódio, rancor e culpa, pesam sobre o equilíbrio da pessoa e podem adoecer o corpo e a mente, enquanto libertar-se desse peso interior faz parte do caminho de cura.
@@ -309,7 +312,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>A resposta honesta é que o perdão, nesse caso, não depende do outro. E é justamente aí que ele mostra a sua força.</p>
 <p>Se o perdão dependesse do arrependimento alheio, a nossa paz ficaria refém da consciência de quem nos feriu. A pessoa que mais nos machucou continuaria mandando nas nossas noites, anos depois, só porque não quis mudar.</p>
 <p>Perdoar, aqui, não é declarar o outro inocente. Não é dizer que estava tudo bem. É decidir que aquela pessoa não vai continuar ocupando o centro da nossa vida interior.</p>
-<p>Isso não apaga a responsabilidade de quem ofendeu. Na visão espírita, cada um responde pelos próprios atos, diante da própria consciência e da justiça divina, que </p><div class="pagina-marco" data-pagina="14" id="pagina-14"><span>Página 14 de 21.</span></div><p class="continuacao-pagina">não é vingança, mas educação do Espírito ao longo do tempo. Quem fez o mal terá o seu caminho de reparação, queira ou não, nesta existência ou em outras.</p>
+<p>Isso não apaga a responsabilidade de quem ofendeu. Na visão espírita, cada um responde pelos próprios atos, diante da própria consciência e da justiça divina, que </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="14" id="pagina-14"><span>Página 14 de 21.</span></div><p class="continuacao-pagina">não é vingança, mas educação do Espírito ao longo do tempo. Quem fez o mal terá o seu caminho de reparação, queira ou não, nesta existência ou em outras.</p>
 <p>Você não precisa ser o cobrador dessa dívida. Soltar a cobrança não é perdoar a dívida no sentido de dizer que ela não existiu. É deixar a cobrança com quem de direito, a vida, a consciência do outro e Deus, e recuperar a sua própria liberdade.</p>
 <p>Às vezes, esse processo começa com uma decisão pequena e muito concreta. Parar de acompanhar a vida do outro nas redes sociais. Parar de ensaiar a conversa de acerto de contas toda semana. Parar de contar a história para todo mundo, revivendo a cena a cada vez.</p>
 <p>Não é repressão. É cuidado com a própria ferida, enquanto o coração aprende, devagar, a soltar.</p>
@@ -343,7 +346,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <h2>Reflexões para a vida.</h2>
 <h3>Na mesa da família.</h3>
 <p>É na família que o perdão costuma ser mais difícil, porque é onde as ofensas se repetem e onde a convivência continua, queiramos ou não.</p>
-<p>Irmãos que não se falam há dez anos por causa de uma herança. Filhos adultos que guardam mágoa de um pai que já envelheceu. Uma nora e uma sogra que se toleram </p><div class="pagina-marco" data-pagina="16" id="pagina-16"><span>Página 16 de 21.</span></div><p class="continuacao-pagina">em silêncio, cada uma com a sua lista de queixas. Um casal que discute sempre pelo mesmo motivo, porque a ferida antiga nunca foi tratada de verdade.</p>
+<p>Irmãos que não se falam há dez anos por causa de uma herança. Filhos adultos que guardam mágoa de um pai que já envelheceu. Uma nora e uma sogra que se toleram </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="16" id="pagina-16"><span>Página 16 de 21.</span></div><p class="continuacao-pagina">em silêncio, cada uma com a sua lista de queixas. Um casal que discute sempre pelo mesmo motivo, porque a ferida antiga nunca foi tratada de verdade.</p>
 <p>Diante disso, duas tentações aparecem com força.</p>
 <p>A primeira é fingir que está tudo bem, em nome da paz da família, engolindo a mágoa em cada almoço de domingo. Isso não é perdão. É acúmulo, e acúmulo um dia transborda.</p>
 <p>A segunda é transformar cada encontro numa cobrança, reabrindo a ferida diante de todo mundo, até que ninguém mais queira se reunir. Isso também não resolve. Só espalha a dor.</p>
@@ -439,7 +442,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=27">Voltar à biblioteca.</a>
+<a href="index.html?v=28">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/e-se-eu-nao-conseguir-perdoar.pdf">Baixar PDF grátis.</a>
 </div>
 </div>

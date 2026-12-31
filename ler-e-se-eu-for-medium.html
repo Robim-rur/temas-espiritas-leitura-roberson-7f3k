@@ -72,6 +72,9 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
 main p.continuacao-pagina,main li.continuacao-pagina{margin-top:0}
+/* Marcador no meio de frase/partido entre páginas: respiro curto, sem espaço grande separando a continuação. */
+.pagina-marco.pagina-marco-continuacao{margin:.45em 0}
+main p:has(+ .pagina-marco-continuacao),main li:has(+ .pagina-marco-continuacao),blockquote p:has(+ .pagina-marco-continuacao){margin-bottom:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -95,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=27">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=28">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 22.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -184,7 +187,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 
 <blockquote class="citacao"><p>“deve, porém, moderar a sua impaciência”.
 &gt;&gt; Allan Kardec, <em>O Livro dos Médiuns</em>, segunda parte, capítulo XVII, item 203.</p></blockquote>
-<p>Moderar a impaciência. Quem perdeu alguém entende esse desejo. A vontade de ouvir de novo a voz, receber um recado, saber se a pessoa está bem. É um desejo </p><div class="pagina-marco" data-pagina="8" id="pagina-8"><span>Página 8 de 22.</span></div><p class="continuacao-pagina">humano e merece acolhimento. Mas ele também pode deixar a pessoa vulnerável a promessa, cobrança e engano. Quanto maior a saudade, maior deve ser o cuidado com quem promete matar a saudade por encomenda.</p>
+<p>Moderar a impaciência. Quem perdeu alguém entende esse desejo. A vontade de ouvir de novo a voz, receber um recado, saber se a pessoa está bem. É um desejo </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="8" id="pagina-8"><span>Página 8 de 22.</span></div><p class="continuacao-pagina">humano e merece acolhimento. Mas ele também pode deixar a pessoa vulnerável a promessa, cobrança e engano. Quanto maior a saudade, maior deve ser o cuidado com quem promete matar a saudade por encomenda.</p>
 <p>No mesmo capítulo, item 209, em paráfrase, Kardec observa que fé sincera ajuda, mas não é condição rigorosa para a faculdade aparecer, e conclui que ela se prende também a uma disposição do organismo.</p>
 <blockquote class="citacao"><p>“esta faculdade se prende a uma disposição orgânica”.
 &gt;&gt; Allan Kardec, <em>O Livro dos Médiuns</em>, segunda parte, capítulo XVII, item 209.</p></blockquote>
@@ -251,7 +254,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="citacao"><p>“A mediunidade séria não pode ser e não o será nunca uma profissão”.
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVI, item 9.</p></blockquote>
 <p>E explica por quê.</p>
-<blockquote class="citacao"><p>“A mediunidade, porém, não é uma arte, nem um </p><div class="pagina-marco" data-pagina="12" id="pagina-12"><span>Página 12 de 22.</span></div><p class="continuacao-pagina">talento, pelo que não pode tornar-se uma profissão.”
+<blockquote class="citacao"><p>“A mediunidade, porém, não é uma arte, nem um </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="12" id="pagina-12"><span>Página 12 de 22.</span></div><p class="continuacao-pagina">talento, pelo que não pode tornar-se uma profissão.”
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVI, item 9.</p></blockquote>
 <p>Não é arte nem talento adquirido pelo estudo, que a pessoa possa vender como serviço garantido. Depende também do concurso dos Espíritos, da ocasião, da disposição e de fatores que ninguém controla como quem aperta um botão. Prometer resultado, portanto, é enganar quem paga e explorar a dor de quem procura.</p>
 <p>Isso não significa que uma casa espírita não tenha contas, nem que um livro, um curso de estudo doutrinário ou uma palestra não possam ter custo material quando forem trabalho humano comum. O que não se vende é a mediunidade, a mensagem, o passe, a consulta espiritual e a promessa de contato. Estudo pode ser organizado. Dom não vira balcão.</p>
@@ -292,7 +295,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Obsessão, tratada sem pânico, deixa de ser monstro debaixo da cama e volta a ser assunto sério de estudo e cuidado. E cuidado de verdade nunca começa chamando o sofredor de culpado.</p>
 <h3>Quando a saúde pede cuidado primeiro.</h3>
 <p>Há momentos em que a pergunta mais importante não é “sou médium?”. É “eu estou bem?”.</p>
-<p>Se a pessoa não dorme há muitos dias, ouve vozes que mandam fazer mal, sente medo constante, perde a capacidade de trabalhar ou estudar, fica isolada, não consegue cuidar de si ou tem ideia de se machucar, a saúde pede cuidado primeiro. </p><div class="pagina-marco" data-pagina="15" id="pagina-15"><span>Página 15 de 22.</span></div><p class="continuacao-pagina">Isso vale mesmo que ela acredite em mediunidade. Vale mesmo que frequente casa espírita. Vale mesmo que alguém diga que é só desenvolvimento.</p>
+<p>Se a pessoa não dorme há muitos dias, ouve vozes que mandam fazer mal, sente medo constante, perde a capacidade de trabalhar ou estudar, fica isolada, não consegue cuidar de si ou tem ideia de se machucar, a saúde pede cuidado primeiro. </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="15" id="pagina-15"><span>Página 15 de 22.</span></div><p class="continuacao-pagina">Isso vale mesmo que ela acredite em mediunidade. Vale mesmo que frequente casa espírita. Vale mesmo que alguém diga que é só desenvolvimento.</p>
 <p>Mediunidade não substitui tratamento médico, psicológico ou psiquiátrico. Passe não substitui remédio. Prece não substitui consulta. Estudo não substitui acompanhamento profissional quando há sofrimento mental. E procurar tratamento não é falta de fé. É cuidado com a vida que Deus nos confiou.</p>
 <p>Também é preciso olhar o corpo sem espiritualizar tudo. Cansaço extremo pode produzir irritação, choro fácil, esquecimento e sensação estranha. Ansiedade pode acelerar pensamento e apertar o peito. Luto pode trazer sonho vívido, distração e vontade de se isolar. Doença, dor, remédio e falta de sono podem mudar percepção e humor. Nada disso envergonha ninguém. Tudo isso merece atenção.</p>
 <p>Uma casa espírita séria não compete com médico, psicólogo ou psiquiatra. Ela acolhe, orienta espiritualmente dentro do seu limite e incentiva a pessoa a cuidar da saúde. Se algum lugar mandar abandonar tratamento, suspender remédio ou esconder sintomas da família em nome de desenvolvimento, afaste-se. Isso não é prudência espírita. É risco.</p>
@@ -331,7 +334,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <h3>No grupo de mensagens.</h3>
 <p>O grupo de mensagens virou uma espécie de praça pública no bolso. É lá que chega vídeo de despertar rápido, áudio de profecia, foto de luz estranha, promessa de curso, relato de sonho e opinião de quem nunca estudou o assunto, mas fala com certeza absoluta.</p>
 <p>Antes de encaminhar, respire. Antes de pagar, respire duas vezes.</p>
-<p>Pergunte quem está falando, o que está prometendo, quanto está cobrando, que medo está usando e que pressa está criando. Se a mensagem diz que você precisa agir hoje, senão perde o dom, adoece ou fecha uma porta espiritual, desconfie. Se </p><div class="pagina-marco" data-pagina="18" id="pagina-18"><span>Página 18 de 22.</span></div><p class="continuacao-pagina">promete contato garantido com falecido, desconfie. Se vende diploma, iniciação, ativação ou nome de guia, desconfie. Se manda abandonar tratamento ou esconder da família, afaste-se.</p>
+<p>Pergunte quem está falando, o que está prometendo, quanto está cobrando, que medo está usando e que pressa está criando. Se a mensagem diz que você precisa agir hoje, senão perde o dom, adoece ou fecha uma porta espiritual, desconfie. Se </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="18" id="pagina-18"><span>Página 18 de 22.</span></div><p class="continuacao-pagina">promete contato garantido com falecido, desconfie. Se vende diploma, iniciação, ativação ou nome de guia, desconfie. Se manda abandonar tratamento ou esconder da família, afaste-se.</p>
 <p>Também cuide do que você compartilha. Não exponha criança sensível em vídeo. Não publique sonho íntimo como prova pública. Não transforme luto alheio em conteúdo. Não repasse mensagem atribuída a Espírito famoso sem exame. A internet recompensa espanto. O Espiritismo pede estudo.</p>
 <p>Uma boa regra é simples. Se a mensagem aumenta medo, vaidade, pressa ou gasto, ela não está ajudando. Se aumenta calma, estudo, caridade, responsabilidade e cuidado com a saúde, talvez mereça atenção.</p>
 <p>O celular pode ser biblioteca ou pode ser feira de promessas. Quem escolhe é a gente, um toque de cada vez.</p>
@@ -379,7 +382,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Se alguma pergunta incomodou, não se condene. Incômodo também pode ser começo de estudo. O importante é não transformar reflexão em culpa. Transforme em próximo passo possível.</p>
 <h2>Conclusão.</h2>
 <p>Voltemos à mulher que acordou chorando depois de sonhar com a mãe.</p>
-<p>Ela não precisa decidir, naquela manhã, se é médium. Não precisa comprar curso, fazer exercício escondida, dar recado para o irmão ou provar nada para a vizinha. </p><div class="pagina-marco" data-pagina="21" id="pagina-21"><span>Página 21 de 22.</span></div><p class="continuacao-pagina">Ela pode fazer o café, chorar um pouco, rezar pela mãe, agradecer a lembrança e cuidar da saudade com carinho. Pode observar se aquilo se repete. Pode estudar. Pode procurar uma casa espírita idônea para conversar, sem pressa e sem promessa. Pode também perceber que está cansada, dormindo mal ou precisando de ajuda para atravessar o luto, e procurar esse cuidado sem vergonha.</p>
+<p>Ela não precisa decidir, naquela manhã, se é médium. Não precisa comprar curso, fazer exercício escondida, dar recado para o irmão ou provar nada para a vizinha. </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="21" id="pagina-21"><span>Página 21 de 22.</span></div><p class="continuacao-pagina">Ela pode fazer o café, chorar um pouco, rezar pela mãe, agradecer a lembrança e cuidar da saudade com carinho. Pode observar se aquilo se repete. Pode estudar. Pode procurar uma casa espírita idônea para conversar, sem pressa e sem promessa. Pode também perceber que está cansada, dormindo mal ou precisando de ajuda para atravessar o luto, e procurar esse cuidado sem vergonha.</p>
 <p>Se houver faculdade, ela será cuidada com estudo, disciplina, saúde, humildade e caridade. Se não houver, a vida espiritual dela continua inteira, porque Deus não mede ninguém por arrepio, sonho ou mensagem.</p>
 <p>Essa é a liberdade que o Espiritismo oferece quando é estudado com calma. Ninguém precisa ter medo de sentir. Ninguém precisa ter vaidade por sentir. Ninguém precisa comprar dom, vender recado ou virar oráculo da família. E ninguém precisa enfrentar sozinho aquilo que assusta.</p>
 <p>Mediunidade, quando existe, é instrumento de bem. Não é pedestal, não é castigo, não é mercadoria e não é fuga da vida. Desenvolvimento de verdade é menos espetáculo e mais equilíbrio. É estudo antes da experiência, bom senso diante da mensagem, gratuidade diante da dor alheia, saúde cuidada, criança protegida, trabalho honesto, descanso respeitado e coração tentando melhorar um pouco a cada dia.</p>
@@ -403,7 +406,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=27">Voltar à biblioteca.</a>
+<a href="index.html?v=28">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/e-se-eu-for-medium.pdf">Baixar PDF grátis.</a>
 </div>
 </div>

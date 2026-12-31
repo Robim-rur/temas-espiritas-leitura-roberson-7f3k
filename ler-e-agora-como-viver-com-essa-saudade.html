@@ -72,6 +72,9 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
 main p.continuacao-pagina,main li.continuacao-pagina{margin-top:0}
+/* Marcador no meio de frase/partido entre páginas: respiro curto, sem espaço grande separando a continuação. */
+.pagina-marco.pagina-marco-continuacao{margin:.45em 0}
+main p:has(+ .pagina-marco-continuacao),main li:has(+ .pagina-marco-continuacao),blockquote p:has(+ .pagina-marco-continuacao){margin-bottom:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -95,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=27">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=28">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 17.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -220,7 +223,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="citacao"><p>“A questão da identidade dos Espíritos é uma das mais controvertidas, mesmo entre os adeptos do Espiritismo.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Médiuns</em>, segunda parte, capítulo XXIV, item 255.</p></blockquote>
 <p>Em paráfrase dos itens 255 a 257, Kardec explica que Espíritos podem tomar nomes que nunca lhes pertenceram, que assinatura e caligrafia não são garantia bastante e que a linguagem e as circunstâncias pesam mais do que o nome assinado. Ou seja, a Doutrina, desde o começo, pede exame, bom senso e cuidado, justamente para proteger quem está fragilizado.</p>
-<p>Este livro não orienta você a procurar mediunidade para falar com o ente querido. Se um dia, num ambiente sério, gratuito e respeitoso, uma comunicação acontecer, ela deve ser examinada com calma, sem pressa de acreditar e sem medo de duvidar. </p><div class="pagina-marco" data-pagina="10" id="pagina-10"><span>Página 10 de 17.</span></div><p class="continuacao-pagina">E se nunca acontecer, isso não significa que a pessoa esqueceu você, que está longe ou que o amor acabou. Silêncio não é abandono. Às vezes, é só o tempo de cada um, lá e cá.</p>
+<p>Este livro não orienta você a procurar mediunidade para falar com o ente querido. Se um dia, num ambiente sério, gratuito e respeitoso, uma comunicação acontecer, ela deve ser examinada com calma, sem pressa de acreditar e sem medo de duvidar. </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="10" id="pagina-10"><span>Página 10 de 17.</span></div><p class="continuacao-pagina">E se nunca acontecer, isso não significa que a pessoa esqueceu você, que está longe ou que o amor acabou. Silêncio não é abandono. Às vezes, é só o tempo de cada um, lá e cá.</p>
 <p>Guarde também isto. Ninguém precisa pagar para que quem partiu descanse. A prece sincera, a lembrança carinhosa e o bem feito em nome da pessoa amada já são, para a Doutrina, ajuda real e gratuita. Quem cobra pela sua dor está vendendo o que não lhe pertence.</p>
 <h2>Entendendo a lição.</h2>
 <h3>Saudade não é falta de fé.</h3>
@@ -233,7 +236,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <h3>Cada luto tem seu tempo.</h3>
 <p>Não existe prazo certo para o luto, por mais que o mundo tenha pressa.</p>
 <p>O trabalho dá alguns dias. Os amigos perguntam por algumas semanas. Depois, a vida dos outros volta ao normal e a pessoa enlutada fica com a sensação de que está atrasada, porque por dentro nada voltou ao normal ainda.</p>
-<p>Cada luto tem seu tempo porque cada história é uma. Depende de quem partiu, de como partiu, do que ficou pendente, da idade de quem ficou, da saúde, do dinheiro, da rede de apoio e até das perdas anteriores que a nova perda acorda. Há quem chore muito no começo e depois se reorganize. Há quem fique aparentemente bem </p><div class="pagina-marco" data-pagina="11" id="pagina-11"><span>Página 11 de 17.</span></div><p class="continuacao-pagina">por meses, resolvendo papelada e cuidando de todo mundo, e desabe um ano depois, numa data qualquer. Nenhum dos dois está errado.</p>
+<p>Cada luto tem seu tempo porque cada história é uma. Depende de quem partiu, de como partiu, do que ficou pendente, da idade de quem ficou, da saúde, do dinheiro, da rede de apoio e até das perdas anteriores que a nova perda acorda. Há quem chore muito no começo e depois se reorganize. Há quem fique aparentemente bem </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="11" id="pagina-11"><span>Página 11 de 17.</span></div><p class="continuacao-pagina">por meses, resolvendo papelada e cuidando de todo mundo, e desabe um ano depois, numa data qualquer. Nenhum dos dois está errado.</p>
 <p>Também não existe jeito certo de sofrer. Tem gente que precisa falar da pessoa todos os dias. Tem gente que não consegue falar e prefere silêncio. Tem gente que guarda tudo, foto, roupa e bilhete. Tem gente que precisa doar logo para conseguir respirar dentro de casa. Comparar o seu luto com o luto do irmão, da cunhada ou da vizinha só aumenta a solidão.</p>
 <p>O que ajuda é observar os sinais do corpo e da vida. Dormir um pouco, comer alguma coisa, tomar o remédio, aceitar uma visita, sair para caminhar, voltar aos poucos às tarefas. Não como obrigação de estar bem, mas como cuidado com quem ficou, que também é uma vida que Deus confiou às suas mãos. A sua.</p>
 <p>E quando alguém disser que já passou tempo demais, você pode responder com educação e firmeza. Para quem ama, o tempo se mede de outro jeito. A saudade não obedece ao calendário dos outros.</p>
@@ -245,7 +248,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Para mães e pais que perderam filhos, uma palavra especial. Nenhuma frase consola por completo, e você não precisa fingir que consola. A instrução de Sanson, que citamos antes, fala de filhos bem-amados perto das mães. Receba isso como consolo oferecido, não como cobrança de sentir presença. Há dias em que a mãe sente o filho perto e o coração acalma. Há dias em que não sente nada e o vazio grita. Os dois dias fazem parte do mesmo amor.</p>
 <p>E se a morte foi por violência ou acidente, além da saudade pode vir a revolta com o responsável, com a justiça lenta, com o mundo. Buscar justiça, proteção e reparação é direito seu e não diminui a sua fé. Perdoar, se um dia acontecer, é caminho longo e pessoal, que ninguém pode exigir de você no meio do luto. Primeiro, cuide da sua dor. O resto tem seu tempo, e alguns tempos são bem longos.</p>
 <h3>Quando a morte foi por suicídio.</h3>
-<p>Este trecho é para quem perdeu alguém assim, e também para quem, no meio do luto, tem pensado em desistir da própria vida. </p><div class="pagina-marco" data-pagina="12" id="pagina-12"><span>Página 12 de 17.</span></div><p class="continuacao-pagina">Vamos falar com delicadeza e sem rodeio.</p>
+<p>Este trecho é para quem perdeu alguém assim, e também para quem, no meio do luto, tem pensado em desistir da própria vida. </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="12" id="pagina-12"><span>Página 12 de 17.</span></div><p class="continuacao-pagina">Vamos falar com delicadeza e sem rodeio.</p>
 <p>Se você perdeu uma pessoa por suicídio, talvez carregue perguntas que não têm resposta neste mundo. Por que eu não percebi? Por que ela não me procurou? Será que, se eu tivesse feito diferente, ela estaria aqui? Essas perguntas são comuns e nascem do amor, mas elas costumam ser injustas com quem ficou. Quem parte assim, em geral, estava atravessando uma dor ou uma doença que estreitou o mundo por dentro. A decisão não resume a pessoa, não apaga o bem que ela fez e não transfere para a família uma culpa que não é dela.</p>
 <p>Também não cabe aqui condenação eterna. Em paráfrase das questões 948 e 957 de <em>O Livro dos Espíritos</em>, a Doutrina ensina que Deus pode abrandar os rigores da sua justiça conforme a causa e que as consequências do suicídio são muito diversas, sem penas determinadas, correspondendo às circunstâncias de cada caso. Ou seja, não há uma sentença única, fria e igual para todos. Há um Deus justo e misericordioso, que conhece a dor que ninguém viu. A sua prece por quem partiu continua valendo, e vale muito, porque quem sofre precisa de amor, e não de abandono.</p>
 <p>Ao mesmo tempo, este livro não apresenta o suicídio como solução, nem como caminho de reencontro. A vida que continua não é atalho para fugir da dor daqui. Quem está sofrendo precisa de ajuda aqui, agora, com gente de verdade ao lado.</p>
@@ -267,7 +270,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <h3>Roupas, objetos, contas e inventário.</h3>
 <p>Depois do velório, vem uma parte do luto que ninguém romantiza. A papelada.</p>
 <p>Certidão, conta no banco, benefício, inventário, dívida, documento vencendo, assinatura que só a pessoa sabia onde estava. Tudo isso chega justamente quando a cabeça está mais embaralhada. Se for o seu caso, vá por partes, peça ajuda a alguém de confiança, anote tudo num caderno e não assine nada com pressa nem sob pressão. Problemas de família nessa hora são comuns e não devem ser atribuídos automaticamente a vínculos cármicos. Muitas vezes, é só cansaço, dinheiro curto e dor mal conversada. Conversa clara, documento na mesa e, quando necessário, ajuda de um profissional de confiança valem mais do que qualquer explicação espiritual apressada.</p>
-<p>As roupas e os objetos pedem o mesmo respeito pelo tempo. Não há prazo certo para esvaziar o guarda-roupa. Há quem precise doar logo, porque ver tudo ali dói demais. Há quem guarde uma camisa por anos e durma abraçado nela nas noites piores. Há quem separe, com calma, o que fica de lembrança, o que vai para um </p><div class="pagina-marco" data-pagina="14" id="pagina-14"><span>Página 14 de 17.</span></div><p class="continuacao-pagina">parente e o que pode aquecer outra pessoa. Doar não é apagar. Guardar não é prisão. O critério é o seu coração e a sua necessidade, e não a opinião da visita.</p>
+<p>As roupas e os objetos pedem o mesmo respeito pelo tempo. Não há prazo certo para esvaziar o guarda-roupa. Há quem precise doar logo, porque ver tudo ali dói demais. Há quem guarde uma camisa por anos e durma abraçado nela nas noites piores. Há quem separe, com calma, o que fica de lembrança, o que vai para um </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="14" id="pagina-14"><span>Página 14 de 17.</span></div><p class="continuacao-pagina">parente e o que pode aquecer outra pessoa. Doar não é apagar. Guardar não é prisão. O critério é o seu coração e a sua necessidade, e não a opinião da visita.</p>
 <p>Se um dia você decidir doar, pode transformar o gesto em homenagem. Entregar as roupas a quem precisa, em nome de quem partiu, é um jeito bonito de o amor continuar trabalhando no mundo. E se decidir guardar, guarde sem culpa. Objeto de lembrança não segura ninguém do outro lado. Quem segura a gente, às vezes, é só a saudade pedindo um pouco mais de tempo.</p>
 <h3>Voltar ao trabalho e voltar a rir.</h3>
 <p>Uma das culpas mais silenciosas do luto aparece num dia comum. A pessoa está no trabalho, alguém conta uma história engraçada e ela ri. Ri de verdade, por alguns segundos, e logo depois vem o pensamento. Como eu posso rir, se ela se foi? Que tipo de pessoa eu sou?</p>
@@ -280,7 +283,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Luto é dor do coração, mas ele também pode virar doença do corpo e da mente.</p>
 <p>Se a tristeza impede você de dormir, comer, trabalhar e cuidar de si por muito tempo, se a ansiedade não dá trégua, se o choro vem com uma frequência que esgota, se você perdeu o interesse por tudo e a vontade de viver está sumindo, procure cuidado médico, psicológico ou psiquiátrico. Isso não é falta de fé. É tratamento, do mesmo jeito que se trata pressão alta ou diabetes.</p>
 <p>A fé e a prece são companhias boas nesse caminho. Elas consolam, fortalecem e lembram que a vida é maior do que o momento difícil. O que elas não fazem é ocupar o lugar do profissional de saúde, do remédio receitado ou da terapia. Quem troca um pelo outro não está confiando mais. Está se expondo a um risco desnecessário.</p>
-<p>Peça ajuda também nas coisas pequenas. Uma sopa feita por um vizinho, uma carona, alguém para ficar com as crianças por uma tarde, uma companhia para caminhar. Aceitar ajuda não diminui ninguém. No luto, a gente aprende, às vezes </p><div class="pagina-marco" data-pagina="15" id="pagina-15"><span>Página 15 de 17.</span></div><p class="continuacao-pagina">pela dor, que ninguém atravessa sozinho, e que deixar o outro ajudar também é uma forma de caridade.</p>
+<p>Peça ajuda também nas coisas pequenas. Uma sopa feita por um vizinho, uma carona, alguém para ficar com as crianças por uma tarde, uma companhia para caminhar. Aceitar ajuda não diminui ninguém. No luto, a gente aprende, às vezes </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="15" id="pagina-15"><span>Página 15 de 17.</span></div><p class="continuacao-pagina">pela dor, que ninguém atravessa sozinho, e que deixar o outro ajudar também é uma forma de caridade.</p>
 <p>E se a vontade de desistir da vida aparecer, volte ao aviso que fizemos antes e trate como urgência. Fale com alguém de confiança imediatamente e ligue para o CVV pelo 188, de graça e a qualquer hora. A sua vida continua tendo valor, mesmo nos dias em que a saudade parece maior do que tudo.</p>
 <h2>Vamos refletir?</h2>
 <p>Sem pressa e sem obrigação de responder tudo de uma vez, pense um pouco sobre estas perguntas. Se quiser, anote as respostas num caderno, só para você.</p>
@@ -325,7 +328,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=27">Voltar à biblioteca.</a>
+<a href="index.html?v=28">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/e-agora-como-viver-com-essa-saudade.pdf">Baixar PDF grátis.</a>
 </div>
 </div>
