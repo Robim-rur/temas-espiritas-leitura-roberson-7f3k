@@ -66,15 +66,15 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 
 /* Identificação das páginas do PDF na leitura, para anotação pela página. */
 .barra .pagina-atual{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:800;font-size:15px;line-height:1.2;color:var(--teal);background:#e5c766;border:2px solid #e5c766;border-radius:999px;padding:11px 14px;white-space:nowrap}
-.pagina-marco{display:flex;align-items:center;gap:14px;margin:1.7em 0 1.25em;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;font-weight:800;letter-spacing:.4px;color:var(--teal);text-align:center;scroll-margin-top:150px}
+.pagina-marco{display:flex;align-items:center;gap:14px;margin:.9em 0 .7em;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;font-weight:800;letter-spacing:.4px;color:var(--teal);text-align:center;scroll-margin-top:150px}
 .pagina-marco::before,.pagina-marco::after{content:"";flex:1;border-top:1.5px solid #d9c37a}
-.pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:6px 14px;white-space:nowrap}
+.pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-main p.continuacao-pagina,main li.continuacao-pagina{margin-top:0}
-/* Marcador no meio de frase/partido entre páginas: respiro curto, sem espaço grande separando a continuação. */
-.pagina-marco.pagina-marco-continuacao{margin:.45em 0}
-main p:has(+ .pagina-marco-continuacao),main li:has(+ .pagina-marco-continuacao),blockquote p:has(+ .pagina-marco-continuacao){margin-bottom:0}
+/* Marcador no meio de frase: dentro do parágrafo, sem faixa em branco separando a continuação. */
+.pagina-marco.pagina-marco-inline{display:inline-block;margin:0 .35em;font-size:.72em;vertical-align:baseline;scroll-margin-top:150px}
+.pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
+.pagina-marco.pagina-marco-inline span{padding:1px 8px}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -98,27 +98,26 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=34">Voltar à biblioteca.</a>
-<span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 19.</span>
+<a class="voltar" href="index.html?v=35">Voltar à biblioteca.</a>
+<span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 20.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
 <button aria-label="Aumentar a letra." id="maior" type="button">A+</button>
 <a class="baixar" download="" href="pdfs/e-se-eu-nao-souber-rezar.pdf">Baixar PDF grátis.</a>
 </nav>
-<header class="capa"><div class="pagina-marco" data-pagina="1" id="pagina-1"><span>Página 1 de 19.</span></div>
-
+<header class="capa"><div class="pagina-marco" data-pagina="1" id="pagina-1"><span>Página 1 de 20.</span></div>
 <div class="colecao">Biblioteca Espírita. Temas Espíritas para o Dia a Dia.</div>
 <h1>E se eu não souber rezar?</h1>
 <p class="subtitulo">Uma conversa sobre prece, Evangelho no Lar e paz dentro de casa à luz do Espiritismo.</p>
 <p class="dica">Para ler com a tela deitada, toque em <strong>Virar para ler deitado.</strong> e depois deite o celular. Para voltar, toque em <strong>Voltar para ler em pé.</strong></p>
 </header>
 <main>
-<div class="pagina-marco" data-pagina="2" id="pagina-2"><span>Página 2 de 19.</span></div><h2>Como esta coleção foi feita.</h2>
+<div class="pagina-marco" data-pagina="2" id="pagina-2"><span>Página 2 de 20.</span></div><h2>Como esta coleção foi feita.</h2>
 <p>Estes e-books foram idealizados, revisados e editados por mim, a partir de temas que eu escolhi e de leituras que acompanhei página por página.</p>
 <p>A produção contou com a ajuda importante de uma inteligência artificial, o Muse, que auxiliou na pesquisa das fontes, na organização do texto e na escrita.</p>
 <p>As citações foram conferidas nas obras indicadas, e as paráfrases estão identificadas, para você saber o que é palavra da fonte e o que é explicação nossa. É um trabalho de estudo e divulgação, feito com respeito pela Doutrina Espírita e por quem lê.</p>
 <p>Roberson.</p>
-<div class="pagina-marco" data-pagina="3" id="pagina-3"><span>Página 3 de 19.</span></div><h2>Apresentação.</h2>
+<div class="pagina-marco" data-pagina="3" id="pagina-3"><span>Página 3 de 20.</span></div><h2>Apresentação.</h2>
 <p>Este livro foi escrito para quem já tentou rezar e travou no meio da frase.</p>
 <p>Para quem começa dizendo “Meu Deus” e depois não sabe continuar. Para quem só consegue chorar. Para quem reza no ônibus, na fila do banco, na beira da cama de um hospital ou lavando louça, sem saber se aquilo conta como prece. Para quem já pediu muito por uma pessoa doente e ficou com a sensação amarga de que ninguém ouviu. E para quem ouviu falar do Evangelho no Lar, achou bonito, mas pensou que aquilo era coisa para família muito religiosa, com casa arrumada, todo mundo de acordo e alguém que soubesse conduzir.</p>
 <p>Talvez a sua casa não seja assim. Talvez nela more gente de crenças diferentes. Talvez uma pessoa queira rezar e a outra ache perda de tempo. Talvez haja criança pequena, visita chegando, cachorro latindo, vizinho com som alto e uma semana inteira de cansaço acumulado. Talvez você more sozinho e se pergunte se faz sentido preparar um momento só para você. Talvez a sua fé esteja firme. Talvez ela esteja por um fio.</p>
@@ -131,8 +130,8 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Imagine uma mulher no ponto de ônibus, bem cedo, com a marmita na bolsa e o celular apertado na mão.</p>
 <p>O filho dela vai fazer um exame importante. Ela já rezou em casa, rezou no banho, rezou enquanto passava o café. Agora, vendo o ônibus dobrar a esquina, ela pensa de novo no menino e diz baixinho: “Meu Deus, cuida dele.” Só isso. Não teve começo, meio e fim. Não teve palavra difícil. Não teve joelho no chão. Teve uma mãe, um medo e uma frase curta.</p>
 <p>Aquilo foi prece?</p>
-<p>Imagine agora um homem sentado na sala de espera de um hospital. A esposa está em cirurgia. Ele não é de frequentar igreja nem centro espírita. Não sabe o Pai  Nosso inteiro sem tropeçar. Fica olhando para a porta fechada e repete por dentro:  “Por favor, que ela volte bem.” Ele nem sabe direito para quem está falando. Só sabe que precisava falar.</p>
-<div class="pagina-marco" data-pagina="4" id="pagina-4"><span>Página 4 de 19.</span></div><p>Aquilo foi prece?</p>
+<p>Imagine agora um homem sentado na sala de espera de um hospital. A esposa está em cirurgia. Ele não é de frequentar igreja nem centro espírita. Não sabe o Pai  <span class="pagina-marco pagina-marco-inline" data-pagina="4" id="pagina-4"><span>Página 4 de 20.</span></span>Nosso inteiro sem tropeçar. Fica olhando para a porta fechada e repete por dentro:  “Por favor, que ela volte bem.” Ele nem sabe direito para quem está falando. Só sabe que precisava falar.</p>
+<p>Aquilo foi prece?</p>
 <p>E imagine uma família que resolveu fazer o Evangelho no Lar na terça-feira, às oito da noite. Na primeira semana, a filha adolescente ficou no celular. Na segunda, o pai chegou atrasado do trabalho. Na terceira, ninguém lembrou. Na quarta, a mãe pensou em desistir, com a sensação de que tinha falhado numa tarefa espiritual e de que, por culpa dela, a casa estava sem proteção.</p>
 <p>É assim que o assunto costuma chegar. Não chega como teoria. Chega como dúvida no meio da vida.</p>
 <p>A pergunta central deste livro pode ser dita assim. Deus escuta a minha prece mesmo quando eu não sei encontrar as palavras? Preciso de fórmula, lugar especial, dia certo ou alguém mais preparado para rezar por mim? Por que, às vezes, eu peço com toda a sinceridade e a resposta não vem do jeito que eu esperava? E como fazer o Evangelho no Lar de um jeito simples, respeitando quem mora na casa e sem transformar um momento de paz em obrigação, medo ou promessa de resultado?</p>
@@ -145,7 +144,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="citacao"><p>“A três coisas podemos propor-nos por meio da prece: louvar, pedir, agradecer.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte terceira, capítulo II, questão 659.</p></blockquote>
 <p>Louvar é reconhecer a grandeza e a bondade de Deus, sem bajulação. Pedir é apresentar uma necessidade, uma dor, um medo ou um desejo. Agradecer é perceber o bem recebido, inclusive aquele bem pequeno que a pressa costuma  atropelar, como o ônibus que chegou, a vizinha que ajudou, o remédio que fez efeito ou o dia que terminou sem notícia ruim.</p>
-<p>Repare que pedir está na lista. Pedir não é falta de espiritualidade. Quem está com um filho doente pode pedir pela saúde dele. Quem está sem trabalho pode pedir uma porta aberta. Quem está com medo pode pedir coragem. O problema não está em pedir. O problema começa quando a gente transforma o pedido em contrato, </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="5" id="pagina-5"><span>Página 5 de 19.</span></div><p class="continuacao-pagina">como se Deus ficasse obrigado a entregar exatamente o que foi encomendado, no prazo que a gente marcou. </p>
+<div class="pagina-marco" data-pagina="5" id="pagina-5"><span>Página 5 de 20.</span></div><p>Repare que pedir está na lista. Pedir não é falta de espiritualidade. Quem está com um filho doente pode pedir pela saúde dele. Quem está sem trabalho pode pedir uma porta aberta. Quem está com medo pode pedir coragem. O problema não está em pedir. O problema começa quando a gente transforma o pedido em contrato, como se Deus ficasse obrigado a entregar exatamente o que foi encomendado, no prazo que a gente marcou. </p>
 <p>Prece é conversa, não é encomenda.</p>
 <p>Numa conversa de verdade, a gente fala, escuta, muda de ideia, percebe coisas e sai diferente de como entrou. Na prece também pode acontecer isso. Às vezes, a gente entra pedindo que uma pessoa mude e sai percebendo que precisa mudar o próprio jeito de falar com ela. Às vezes, entra pedindo que um problema suma e sai com força para enfrentar o problema sem se destruir por dentro. Às vezes, entra sem saber o que dizer e sai apenas mais calmo, o que já não é pouco.</p>
 <h3>A intenção é tudo.</h3>
@@ -159,8 +158,8 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="citacao"><p>“não é pela multiplicidade das palavras que sereis escutados, mas pela sinceridade delas”.
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVII, item 4.</p></blockquote>
 <p>Multiplicidade das palavras. Tem gente que acha que, repetindo muitas vezes, aumenta a chance de ser atendida, como quem aperta o botão do elevador sem  parar achando que ele desce mais rápido. A Doutrina aponta para outro lado. Não é a quantidade que abre a porta. É a sinceridade.</p>
-<p>Isso também liberta quem tem pouco tempo. Uma prece curta, feita com presença, vale mais do que uma prece longa feita só para cumprir tabela. A mãe do ponto de ônibus, com a frase “Meu Deus, cuida dele”, pode ter rezado melhor do que alguém que recitou páginas inteiras sem pensar em nenhuma delas.</p>
-<div class="pagina-marco" data-pagina="6" id="pagina-6"><span>Página 6 de 19.</span></div><h3>Não é orar muito, é orar bem.</h3>
+<div class="pagina-marco" data-pagina="6" id="pagina-6"><span>Página 6 de 20.</span></div><p>Isso também liberta quem tem pouco tempo. Uma prece curta, feita com presença, vale mais do que uma prece longa feita só para cumprir tabela. A mãe do ponto de ônibus, com a frase “Meu Deus, cuida dele”, pode ter rezado melhor do que alguém que recitou páginas inteiras sem pensar em nenhuma delas.</p>
+<h3>Não é orar muito, é orar bem.</h3>
 <p>A questão 660 de <em>O Livro dos Espíritos</em> pergunta se a prece torna o homem melhor. A resposta é afirmativa, com uma explicação importante. Quem ora com fervor e confiança fica mais forte contra as tentações do mal e recebe auxílio dos bons Espíritos. Bons Espíritos, aqui, são os Espíritos mais evoluídos, que nos inspiram e amparam sem tirar a nossa liberdade.</p>
 <p>Mas a mesma questão traz uma subpergunta que parece feita para a vida real. Como é que certas pessoas rezam muito e continuam ciumentas, invejosas, rabugentas e sem benevolência? A resposta é direta.</p>
 <blockquote class="citacao"><p>“O essencial não é orar muito, mas orar bem.”
@@ -174,7 +173,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Por isso, quando alguém diz “eu rezo, rezo e não melhoro”, talvez a pergunta não seja quantas vezes rezou. Talvez a pergunta seja o que a prece está pedindo para mudar e onde a gente ainda está fingindo que não ouviu.</p>
 <h3>Pedi e obtereis, sem barganha.</h3>
 <p>O capítulo XXVII de <em>O Evangelho Segundo o Espiritismo</em> se chama “Pedi e obtereis”. É um título bonito e perigoso, porque pode ser lido como promessa de balcão. Peça, receba. Se não recebeu, pediu errado, rezou pouco ou teve pouca fé.</p>
-<p>Kardec sabia desse risco e tratou dele logo no item 7. Em paráfrase, ele explica que Deus conhece melhor do que nós o que é para o nosso bem, como um pai criterioso </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="7" id="pagina-7"><span>Página 7 de 19.</span></div><p class="continuacao-pagina">que recusa ao filho aquilo que prejudicaria o próprio filho. E ele escreve uma frase que precisa ser lida com calma. </p>
+<div class="pagina-marco" data-pagina="7" id="pagina-7"><span>Página 7 de 20.</span></div><p>Kardec sabia desse risco e tratou dele logo no item 7. Em paráfrase, ele explica que Deus conhece melhor do que nós o que é para o nosso bem, como um pai criterioso que recusa ao filho aquilo que prejudicaria o próprio filho. E ele escreve uma frase que precisa ser lida com calma. </p>
 <blockquote class="citacao"><p>“fora ilógico deduzir que basta pedir para obter”.
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVII, item 7.</p></blockquote>
 <p>Basta pedir para obter? Não. Não é assim que a vida funciona, nem na matéria, nem no espírito. Há leis naturais, há liberdade das outras pessoas, há consequências de escolhas, há tempo de maturação e há coisas que a gente pede sem saber o peso que elas teriam se viessem.</p>
@@ -187,7 +186,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Repare na delicadeza desse exemplo. A ajuda veio. Mas veio como ideia, como impulso para levantar, como força para caminhar. Quem esperava milagre sem movimento poderia dizer que a prece não foi atendida. Quem percebeu a ideia e andou entendeu que foi atendida do jeito que preserva a nossa dignidade e a nossa parte no caminho.</p>
 <p>Muita resposta de prece chega assim. Chega como uma ideia no banho. Como um telefonema que a gente finalmente resolve fazer. Como a coragem de marcar a consulta. Como a lembrança de um documento guardado. Como uma pessoa que aparece oferecendo ajuda concreta. Como uma calma estranha no meio da notícia ruim.</p>
 <p>Nem toda coincidência precisa ser chamada de milagre. E nem toda resposta precisa fazer barulho para ser resposta.</p>
-<div class="pagina-marco" data-pagina="8" id="pagina-8"><span>Página 8 de 19.</span></div><h3>A prece também nos põe de pé.</h3>
+<div class="pagina-marco" data-pagina="8" id="pagina-8"><span>Página 8 de 20.</span></div><h3>A prece também nos põe de pé.</h3>
 <p>O item 9 do capítulo XXVII define a prece de um jeito simples e profundo.</p>
 <blockquote class="citacao"><p>“A prece é uma invocação, mediante a qual o homem entra, pelo pensamento, em comunicação com o ser a quem se dirige.”
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVII, item 9.</p></blockquote>
@@ -203,7 +202,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="citacao"><p>“O Espírito de quem ora atua pela sua vontade de praticar o bem. Atrai a si, mediante a prece, os bons Espíritos e estes se associam ao bem que deseje fazer.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte terceira, capítulo II, questão 662.</p></blockquote>
 <p>A vontade de praticar o bem. Não é o cargo, não é a fama de santidade, não é a roupa. É a vontade sincera de bem, que atrai companhia espiritual boa para a tarefa.</p>
-<div class="pagina-marco" data-pagina="9" id="pagina-9"><span>Página 9 de 19.</span></div><h3>Rezar pelos outros sem invadir.</h3>
+<div class="pagina-marco" data-pagina="9" id="pagina-9"><span>Página 9 de 20.</span></div><h3>Rezar pelos outros sem invadir.</h3>
 <p>Rezar por alguém é um ato de amor. Mas amor também precisa de limite.</p>
 <p>Rezar por um filho não autoriza decidir a vida dele. Rezar por um marido ou uma esposa não obriga essa pessoa a mudar do jeito que a gente quer. Rezar por quem nos magoou não exige reconciliação, convivência ou confiança restaurada. Rezar por uma pessoa doente não dispensa visita, remédio, carona, comida, dinheiro para o exame ou companhia na sala de espera, quando isso está ao nosso alcance.</p>
 <p>A prece pelos outros fica mais bonita quando vem acompanhada de respeito. A gente pede luz, força, consolo e boas inspirações para aquela pessoa, sem tentar amarrar o destino dela ao nosso desejo. Deus conhece o caminho dela melhor do que nós. E a liberdade dela continua sendo dela.</p>
@@ -218,8 +217,8 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="citacao"><p>“A forma nada vale, o pensamento é tudo. Ore, pois, cada um segundo suas convicções e da maneira que mais o toque.”
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVIII, item 1.</p></blockquote>
 <p>A forma nada vale, o pensamento é tudo. Ore cada um segundo suas convicções e da maneira que mais o toque.</p>
-<p>Isso é uma libertação. Libertação para quem só sabe rezar com as próprias palavras. Para quem prefere uma prece escrita. Para quem reza em silêncio. Para quem canta  baixinho. Para quem chora. Para quem, numa casa com crenças diferentes, precisa respeitar o jeito do outro sem transformar a diferença em guerra.</p>
-<div class="pagina-marco" data-pagina="10" id="pagina-10"><span>Página 10 de 19.</span></div><p>No mesmo item 1, em paráfrase, Kardec explica que os Espíritos jamais prescreveram fórmula absoluta de prece. Quando apresentam alguma, é para fixar ideias e ajudar quem tem dificuldade de expressar o que pensa. A coletânea do capítulo XXVIII não deve ser tratada como formulário único e obrigatório. E o Espiritismo reconhece como boas as preces de todos os cultos, quando ditas de coração e não só de lábios.</p>
+<div class="pagina-marco" data-pagina="10" id="pagina-10"><span>Página 10 de 20.</span></div><p>Isso é uma libertação. Libertação para quem só sabe rezar com as próprias palavras. Para quem prefere uma prece escrita. Para quem reza em silêncio. Para quem canta  baixinho. Para quem chora. Para quem, numa casa com crenças diferentes, precisa respeitar o jeito do outro sem transformar a diferença em guerra.</p>
+<p>No mesmo item 1, em paráfrase, Kardec explica que os Espíritos jamais prescreveram fórmula absoluta de prece. Quando apresentam alguma, é para fixar ideias e ajudar quem tem dificuldade de expressar o que pensa. A coletânea do capítulo XXVIII não deve ser tratada como formulário único e obrigatório. E o Espiritismo reconhece como boas as preces de todos os cultos, quando ditas de coração e não só de lábios.</p>
 <p>E Kardec ainda indica a qualidade principal da prece.</p>
 <blockquote class="citacao"><p>“A qualidade principal da prece é ser clara, simples e concisa, sem fraseologia inútil, nem luxo de epítetos, que são meros adornos de lentejoulas.”
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVIII, item 1.</p></blockquote>
@@ -236,8 +235,8 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVII, item 15.</p></blockquote>
 <p>Em toda parte e a qualquer hora. A sós ou em comum.</p>
 <p>Então por que marcar dia e hora para o Evangelho no Lar? Não é porque Deus só atende naquele horário. É porque a gente, distraído como é, precisa de um compromisso para não deixar o momento de paz sempre para depois. O dia e a hora servem para criar hábito, não para criar culpa.</p>
-<p>Se uma semana falhar, a casa não fica desprotegida por castigo. Retoma-se na semana seguinte, com simplicidade. Quem transforma o Evangelho no Lar em obrigação pesada acaba fugindo dele. Quem o trata como um encontro marcado com a paz tende a voltar.</p>
-<div class="pagina-marco" data-pagina="11" id="pagina-11"><span>Página 11 de 19.</span></div><h2>Entendendo a lição.</h2>
+<div class="pagina-marco" data-pagina="11" id="pagina-11"><span>Página 11 de 20.</span></div><p>Se uma semana falhar, a casa não fica desprotegida por castigo. Retoma-se na semana seguinte, com simplicidade. Quem transforma o Evangelho no Lar em obrigação pesada acaba fugindo dele. Quem o trata como um encontro marcado com a paz tende a voltar.</p>
+<h2>Entendendo a lição.</h2>
 <h3>Quando parece que Deus não ouviu.</h3>
 <p>Chegamos à parte mais delicada deste livro.</p>
 <p>Há pedidos que a gente faz com a alma na mão. Pede pela cura de uma mãe e ela morre. Pede pelo filho sair das drogas e ele volta. Pede por um emprego e a porta não abre. Pede para o casamento se ajeitar e a separação vem. Pede só para conseguir dormir sem medo e a noite continua longa.</p>
@@ -248,10 +247,10 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Às vezes, a resposta é a cura. Às vezes, é o tratamento que aparece. Às vezes, é a força para cuidar até o fim. Às vezes, é uma despedida mais serena. Às vezes, é a  coragem de recomeçar depois da perda. Às vezes, a gente só entende muito depois. E há vezes em que a gente não entende nesta vida, e precisa aprender a viver com a pergunta aberta, sem transformar a pergunta em acusação contra si mesmo.</p>
 <p>Se você rezou e a resposta não veio do jeito que esperava, este livro não vai dizer que você rezou errado. Vai dizer apenas que a sua prece não foi jogada fora. O pensamento sincero elevado a Deus não se perde. Ele consola, fortalece, inspira e alcança, mesmo quando o desfecho continua doendo.</p>
 <p>E se a raiva de Deus aparecer, não se assuste com ela a ponto de se condenar. Muita gente honesta já brigou com o céu no meio da dor. O caminho não é fingir uma fé que não está sentindo. O caminho é continuar conversando, nem que seja para dizer: “Meu Deus, eu não estou entendendo nada, mas me ajuda a não endurecer.” Isso também é prece. E das sinceras.</p>
-<h3>Prece não substitui providência.</h3>
+<div class="pagina-marco" data-pagina="12" id="pagina-12"><span>Página 12 de 20.</span></div><h3>Prece não substitui providência.</h3>
 <p>Há um outro cuidado, tão importante quanto o anterior. Prece não substitui providência.</p>
 <p>Rezar pela saúde e não procurar médico não é fé. É descuido. Rezar por um emprego e não mandar currículo, não estudar e não aceitar ajuda para se preparar não é confiança. É espera vazia. Rezar pela paz na família e continuar gritando, bebendo, humilhando ou se recusando a conversar não é Evangelho no Lar. É encenação.</p>
-<div class="pagina-marco" data-pagina="12" id="pagina-12"><span>Página 12 de 19.</span></div><p>A Doutrina é clara nesse ponto, mesmo quando não usa essas palavras. Deus nos deu razão, inteligência, vontade e atividade para serem usadas, como vimos no capítulo XXVII, em paráfrase. O homem do deserto precisou levantar e caminhar. A ideia veio do alto, mas as pernas eram dele.</p>
+<p>A Doutrina é clara nesse ponto, mesmo quando não usa essas palavras. Deus nos deu razão, inteligência, vontade e atividade para serem usadas, como vimos no capítulo XXVII, em paráfrase. O homem do deserto precisou levantar e caminhar. A ideia veio do alto, mas as pernas eram dele.</p>
 <p>Por isso, neste livro, rezar e agir caminham juntos.</p>
 <p>Reze e tome o remédio receitado. Reze e faça o exame. Reze e procure o psicólogo, o psiquiatra, o grupo de apoio, o assistente social. Reze e estude para a prova. Reze e organize as contas. Reze e peça desculpa. Reze e procure a delegacia, a defensoria ou a rede de proteção, se houver violência. Reze e coloque limite. Reze e descanse, porque corpo exausto também adoece a alma.</p>
 <p>Nada disso diminui a prece. Pelo contrário. A providência prática, feita com honestidade, também pode ser uma forma de oração com as mãos.</p>
@@ -263,11 +262,11 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <h3>E quem não consegue ter fé?</h3>
 <p>Há dias em que a pessoa quer rezar e não sente nada. A boca diz as palavras, mas por dentro parece oco. Há fases em que a fé, que sustentou a vida inteira, parece ter ido embora sem deixar endereço.</p>
 <p>Se isso está acontecendo com você, respire. Fé não é um interruptor que a gente liga na força. E ausência de sentimento não é prova de abandono.</p>
-<p>Às vezes, o corpo está exausto. Às vezes, a depressão achata tudo, inclusive a vontade de rezar. Às vezes, o luto está recente demais. Às vezes, a pessoa foi  machucada por gente religiosa e precisa de tempo para separar Deus da mágoa que fizeram em nome dele.</p>
+<div class="pagina-marco" data-pagina="13" id="pagina-13"><span>Página 13 de 20.</span></div><p>Às vezes, o corpo está exausto. Às vezes, a depressão achata tudo, inclusive a vontade de rezar. Às vezes, o luto está recente demais. Às vezes, a pessoa foi  machucada por gente religiosa e precisa de tempo para separar Deus da mágoa que fizeram em nome dele.</p>
 <p>Nesses dias, a prece pode ser bem pequena. Pode ser só sentar em silêncio por um minuto. Pode ser ler um trecho curto do Evangelho sem obrigação de sentir alguma coisa. Pode ser dizer: “Meu Deus, hoje eu não consigo. Fica comigo mesmo assim.” Pode ser pedir que alguém de confiança reze junto, ou simplesmente ficar perto de uma pessoa boa, porque companhia também consola.</p>
 <p>E se o sofrimento estiver intenso, com tristeza que não passa, ansiedade que não dá trégua, perda de interesse por tudo ou vontade de desistir da vida, procure ajuda imediatamente. Fale com alguém de confiança, procure um profissional de saúde ou um serviço de urgência se houver risco imediato. No Brasil, o CVV, Centro de Valorização da Vida, atende pelo telefone 188, de graça, a qualquer hora, todos os dias. Ligar não é falta de fé. É cuidado com a vida que Deus lhe confiou.</p>
 <p>A prece pode acompanhar o tratamento. Ela não ocupa o lugar dele.</p>
-<div class="pagina-marco" data-pagina="13" id="pagina-13"><span>Página 13 de 19.</span></div><h3>O que é o Evangelho no Lar?</h3>
+<h3>O que é o Evangelho no Lar?</h3>
 <p>Agora podemos falar do Evangelho no Lar com os pés no chão.</p>
 <p>Evangelho no Lar é um momento reservado, dentro de casa, para leitura de um trecho do Evangelho à luz do Espiritismo, comentário simples sobre o que foi lido, prece de agradecimento e pedidos, vibrações por quem sofre e encerramento. Costuma ser feito uma vez por semana, em dia e hora combinados, por cerca de quinze a trinta minutos, conforme a casa.</p>
 <p>É importante dizer com clareza de onde isso vem. A Codificação fundamenta a prece, a adoração particular e em comum, a sinceridade, o pensamento e a reunião em nome do bem. A questão 656 de <em>O Livro dos Espíritos</em> fala da força da reunião quando há comunhão de pensamentos e sentimentos.</p>
@@ -277,40 +276,40 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="citacao"><p>“Não creiais, todavia, que menos valiosa seja a adoração particular, pois que cada um pode adorar a Deus pensando nele.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte terceira, capítulo II, questão 656.</p></blockquote>
 <p>O roteiro semanal, com leitura, comentário, prece e vibrações, é uma sugestão prática consolidada na tradição espírita brasileira. Não é um mandamento literal escrito por Kardec com dia, hora e ordem obrigatória. Saber disso liberta. A gente pode adaptar com respeito, sem medo de estar quebrando uma regra sagrada por ter encurtado a leitura numa semana de cansaço ou por ter mudado o dia por causa do plantão no trabalho.</p>
-<p>O objetivo do Evangelho no Lar não é transformar a sala num templo cheio de regras. É criar, dentro da casa real, com suas contas, suas brigas, suas crianças e seus silêncios, um pequeno intervalo de elevação. Um tempo em que a família, ou a pessoa sozinha, para de correr, escuta um ensinamento de Jesus, conversa sobre ele com palavras próprias e eleva o pensamento em favor de si e dos outros.</p>
+<p>O objetivo do Evangelho no Lar não é transformar a sala num templo cheio de regras. É criar, dentro da casa real, com suas contas, suas brigas, suas crianças e <span class="pagina-marco pagina-marco-inline" data-pagina="14" id="pagina-14"><span>Página 14 de 20.</span></span>seus silêncios, um pequeno intervalo de elevação. Um tempo em que a família, ou a pessoa sozinha, para de correr, escuta um ensinamento de Jesus, conversa sobre ele com palavras próprias e eleva o pensamento em favor de si e dos outros.</p>
 <p>Ele não é escudo que impede doença, acidente ou problema. Não é limpeza espiritual garantida. Não é ritual para prosperidade. Não é prova de que aquela casa é melhor do que a do vizinho. É um hábito de paz. E hábito de paz, repetido com sinceridade, muda o clima de uma casa do mesmo jeito que uma janela aberta muda o ar de um quarto fechado. Devagar, sem barulho e sem promessa exagerada.</p>
 <h3>Um roteiro simples, sem solenidade.</h3>
 <p>Se você quer começar, comece pequeno. Melhor quinze minutos bem feitos do que uma hora que vira peso e faz todo mundo fugir na semana seguinte.</p>
 <p>Escolha um dia e uma hora possíveis para a sua casa, não para a casa ideal dos outros. Pode ser domingo de manhã, quarta à noite ou sábado depois do almoço. O melhor horário é aquele que a sua vida real consegue sustentar. Avise quem mora com você, sem impor. Quem quiser participar, participa. Quem não quiser, pode ficar em outro cômodo, sem constrangimento e sem comentário atravessado depois.</p>
-<p>Desligue a televisão e coloque o celular no silencioso, se for possível. Não precisa arrumar a casa inteira. Um canto limpo, uma cadeira, a mesa da cozinha ou a beira da cama já servem. Não precisa de altar, vela, incenso, objeto comprado ou roupa especial. Se a sua família gosta de um copo de água sobre a mesa, isso é costume de </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="14" id="pagina-14"><span>Página 14 de 19.</span></div><p class="continuacao-pagina">muitas casas espíritas e pode ser mantido com simplicidade, sem transformar a água em remédio garantido nem em obrigação. Se não gosta, não precisa. A forma nada vale, o pensamento é tudo. </p>
+<p>Desligue a televisão e coloque o celular no silencioso, se for possível. Não precisa arrumar a casa inteira. Um canto limpo, uma cadeira, a mesa da cozinha ou a beira da cama já servem. Não precisa de altar, vela, incenso, objeto comprado ou roupa especial. Se a sua família gosta de um copo de água sobre a mesa, isso é costume de muitas casas espíritas e pode ser mantido com simplicidade, sem transformar a água em remédio garantido nem em obrigação. Se não gosta, não precisa. A forma nada vale, o pensamento é tudo. </p>
 <p>Comece com uma prece curta de abertura, com as suas palavras ou com uma prece conhecida que todos compreendam. Depois, leia um trecho curto de <em>O Evangelho Segundo o Espiritismo</em>. Um item, uma página, um ensinamento. Quem lê pode revezar a cada semana, inclusive quem lê devagar. Ninguém precisa ler bonito. Precisa ler com atenção.</p>
 <p>Em seguida, conversem sobre o que foi lido, com palavras próprias. O que esse ensinamento tem a ver com a nossa semana? Onde ele toca a nossa casa? Há alguma atitude pequena que a gente pode melhorar? Não é aula, não é sermão e não é hora de apontar o defeito do outro usando o Evangelho como arma. Se o comentário virar  acusação, o momento perde o sentido. Fale de si, com honestidade, e escute o outro sem interromper.</p>
 <p>Depois, façam a prece de agradecimento e pedidos. Agradeçam pelo que foi possível, mesmo nas semanas difíceis. Peçam por quem mora na casa, por quem está doente, por quem está sem trabalho, por quem partiu e por quem vocês nem conhecem, mas sabem que sofre. Vibrem por hospitais, presídios, ruas, casas em conflito e corações em desespero, desejando luz e amparo, sem tentar controlar a vida de ninguém.</p>
 <p>Encerrem com uma prece curta de agradecimento. E pronto. Voltem para a vida. Façam um café, conversem de outra coisa, deixem a criança brincar. O Evangelho no Lar não precisa terminar com cara de velório. Ele pode terminar com a sensação boa de quem abriu a janela.</p>
-<p>Se uma semana falhar, não se culpe. Retome na seguinte. Se o horário parar de funcionar, mude o horário. Se a leitura estiver longa, encurte. Se a criança não aguenta ficar, diminua o tempo e inclua ela do jeito dela, com uma frase de agradecimento ou um desenho sobre o que entendeu. Simplicidade acima de solenidade, sempre.</p>
+<div class="pagina-marco" data-pagina="15" id="pagina-15"><span>Página 15 de 20.</span></div><p>Se uma semana falhar, não se culpe. Retome na seguinte. Se o horário parar de funcionar, mude o horário. Se a leitura estiver longa, encurte. Se a criança não aguenta ficar, diminua o tempo e inclua ela do jeito dela, com uma frase de agradecimento ou um desenho sobre o que entendeu. Simplicidade acima de solenidade, sempre.</p>
 <p>Para ajudar quem trava nas palavras, deixamos aqui um modelo de prece escrito nas palavras desta coleção. É apenas uma sugestão. Você pode usar, adaptar ou deixar de lado e falar do seu jeito.</p>
 <blockquote class="citacao"><p>Meu Deus, obrigado pela vida, pela casa que nos abriga e pelas pessoas que caminham conosco. Ajuda-nos a compreender o ensinamento que acabamos de ler e a colocá-lo em prática com simplicidade. Dá-nos coragem para o que precisa ser enfrentado, paciência para o que precisa ser esperado e sabedoria para distinguir uma coisa da outra. Ampara quem está doente, quem está sem trabalho, quem chora uma perda e quem se sente sozinho. Ilumina também quem já partiu e guarda no coração a nossa saudade. Que a paz deste momento continue na nossa conversa, no nosso trabalho e no nosso descanso. Assim seja.
 &gt;&gt; Sugestão de prece desta coleção, para uso livre e adaptação.</p></blockquote>
 <p>Repare que essa prece agradece, pede força e lembra dos outros, sem prometer resultado e sem exigir nada de Deus. É assim que a gente sugere rezar em casa. Com confiança, com humildade e com os pés na vida.</p>
-<div class="pagina-marco" data-pagina="15" id="pagina-15"><span>Página 15 de 19.</span></div><h3>Quem pode participar?</h3>
+<h3>Quem pode participar?</h3>
 <p>Todo mundo que quiser, e ninguém por obrigação.</p>
 <p>Essa frase deveria estar escrita na porta de todo Evangelho no Lar. Porque prece imposta vira teatro, e teatro espiritual cansa, revolta e afasta justamente quem a gente queria aproximar.</p>
 <p>Se o seu marido, a sua esposa, o seu filho adulto ou a sua mãe não compartilham da fé espírita, respeite. Convide com carinho, explique com simplicidade e aceite o não  sem fazer cara feia. A pessoa pode participar só da leitura, só ficar ouvindo, ou não participar. O respeito pela liberdade dela também é Evangelho vivido, talvez mais do que a leitura daquela noite.</p>
 <p>Com criança, o cuidado é ainda maior. Nada de assustar com espírito, castigo ou doença se ela não ficar quieta. Nada de obrigar a decorar prece longa. Criança participa com o que consegue. Uma frase de agradecimento, uma pergunta curiosa, um desenho, um minuto de silêncio abraçada em alguém. Se ela quiser sair para brincar, deixe. O Evangelho no Lar que traumatiza uma criança está ensinando o contrário do que Jesus ensinou.</p>
 <p>Com visita, o mesmo respeito. Se alguém estiver na sua casa no horário combinado, avise com naturalidade e deixe a pessoa livre para participar ou não. Sem constrangimento, sem pregação forçada e sem transformar o visitante em plateia da sua fé.</p>
-<p>E quem mora sozinho? Pode fazer o seu momento com a mesma dignidade. Prepare um café ou um chá, sente-se num canto tranquilo, leia um trecho curto, pense sobre ele, reze por você e pelos outros e encerre agradecendo. A questão 656 já nos disse que a adoração particular não é menos valiosa. Casa com uma pessoa só também é lar. E lar de uma pessoa só também merece paz.</p>
+<div class="pagina-marco" data-pagina="16" id="pagina-16"><span>Página 16 de 20.</span></div><p>E quem mora sozinho? Pode fazer o seu momento com a mesma dignidade. Prepare um café ou um chá, sente-se num canto tranquilo, leia um trecho curto, pense sobre ele, reze por você e pelos outros e encerre agradecendo. A questão 656 já nos disse que a adoração particular não é menos valiosa. Casa com uma pessoa só também é lar. E lar de uma pessoa só também merece paz.</p>
 <p>Quem mora em república, em quarto alugado, na casa de parentes ou num espaço pequeno também pode adaptar. Um fone de ouvido com a leitura baixinho, um caderno de anotações, quinze minutos antes de dormir. Deus não está medindo o tamanho do imóvel.</p>
 <h3>E quando a casa está em conflito?</h3>
 <p>Há casas em que o problema não é falta de Evangelho no Lar. É briga todo dia, grito, bebida, dívida, ciúme, violência, doença sem tratamento e cansaço acumulado. Nessas casas, começar um momento de leitura pode parecer impossível, e às vezes é mesmo preciso cuidar primeiro do concreto.</p>
 <p>Se há violência, procure proteção e ajuda. Se há dependência química, procure tratamento e grupo de apoio. Se há doença mental sem acompanhamento, procure profissional de saúde. Se há fome, dívida impagável ou risco de perder a moradia, procure assistência social, defensoria, rede de apoio e trabalho possível. O Evangelho no Lar acompanha esses cuidados. Ele não os substitui e não deve ser usado para adiar decisões necessárias.</p>
 <p>Também é preciso dizer, com todas as letras, que nem todo barulho, doença ou briga de família é obsessão espiritual. Obsessão, na Doutrina, é a influência persistente de um Espírito sobre uma pessoa, e esse é um assunto sério, que não deve ser diagnosticado por medo, por sonho ou por comentário de vizinho. Casa range, cano faz barulho, criança tem pesadelo, casal briga por dinheiro e gente adoece por causas do corpo e da mente. Antes de espiritualizar o problema, cuide do problema.</p>
-<div class="pagina-marco" data-pagina="16" id="pagina-16"><span>Página 16 de 19.</span></div><p>Isso não nega a dimensão espiritual da vida. Apenas impede que o medo tome o lugar do bom senso. Se, mesmo cuidando do concreto, a família quiser orientação espiritual, procure uma casa espírita séria, que acolha sem cobrar, sem prometer milagre e sem culpar a vítima. Desconfie de quem vende limpeza, cobra por prece ou garante resultado.</p>
+<p>Isso não nega a dimensão espiritual da vida. Apenas impede que o medo tome o lugar do bom senso. Se, mesmo cuidando do concreto, a família quiser orientação espiritual, procure uma casa espírita séria, que acolha sem cobrar, sem prometer milagre e sem culpar a vítima. Desconfie de quem vende limpeza, cobra por prece ou garante resultado.</p>
 <p>O Evangelho no Lar, numa casa em conflito, pode começar bem pequeno. Uma pessoa só, em silêncio, lendo um trecho e rezando pela paz, sem anunciar como vitória sobre os outros. Às vezes, a paz entra pela porta dos fundos, na atitude de quem parou de gritar, pediu desculpa primeiro ou procurou ajuda. E isso também é resposta de prece.</p>
 <h2>Reflexões para a vida.</h2>
 <h3>Na beira da cama de um hospital.</h3>
 <p>Poucos lugares ensinam tanto sobre prece quanto a beira de uma cama de hospital.</p>
 <p>Ali, a gente descobre que palavra bonita não consola tanto quanto presença. Que segurar a mão vale mais do que discurso. Que rezar baixinho, com a voz embargada, pode ser a prece mais sincera da vida.</p>
-<p>Se você está acompanhando alguém doente, reze. Reze pela pessoa, pela equipe que cuida, pela sua própria força. Mas também cuide do concreto. Pergunte ao médico o que não entendeu. Anote os remédios e os horários. Aceite revezar com outra pessoa para descansar. Coma alguma coisa. Beba água. Quem cuida também precisa de cuidado, e desmaiar de exaustão não ajuda quem está na cama.</p>
+<div class="pagina-marco" data-pagina="17" id="pagina-17"><span>Página 17 de 20.</span></div><p>Se você está acompanhando alguém doente, reze. Reze pela pessoa, pela equipe que cuida, pela sua própria força. Mas também cuide do concreto. Pergunte ao médico o que não entendeu. Anote os remédios e os horários. Aceite revezar com outra pessoa para descansar. Coma alguma coisa. Beba água. Quem cuida também precisa de cuidado, e desmaiar de exaustão não ajuda quem está na cama.</p>
 <p>E se o desfecho não for o que você pediu, não transforme a dor em culpa. Você não falhou na prece porque a pessoa partiu. Você amou, acompanhou, pediu e esteve presente. Isso tem um valor que nenhuma estatística mede.</p>
 <p>A prece, no hospital, não é uma moeda para comprar a cura. É uma companhia para atravessar o que vier, com o coração menos sozinho.</p>
 <h3>No fim do mês.</h3>
@@ -319,12 +318,12 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Mas, junto com a prece, faça a sua parte possível. Organize as contas numa folha de papel, mesmo que doa olhar. Ligue para negociar. Corte o que pode ser cortado sem destruir a dignidade. Procure trabalho, bico, curso, rede de apoio, assistência social. Aceite ajuda sem se sentir menor. E, quando a situação melhorar um pouco, lembre de ajudar outra pessoa, nem que seja com pouco.</p>
 <p>Desconfie de quem promete prosperidade em troca de oferta, de prece paga ou de ritual caro. A Doutrina não vende bênção. Prece sincera é gratuita, e o trabalho honesto continua sendo um caminho digno de melhoria.</p>
 <p>Às vezes, a resposta para a prece do fim do mês não é um dinheiro caindo do céu. É uma ideia, uma oportunidade, uma pessoa que indica um trabalho, uma negociação que finalmente anda ou a coragem de pedir ajuda antes que a dívida vire bola de neve. Reconhecer essas respostas também é uma forma de gratidão.</p>
-<div class="pagina-marco" data-pagina="17" id="pagina-17"><span>Página 17 de 19.</span></div><h3>Por quem nos magoou.</h3>
+<h3>Por quem nos magoou.</h3>
 <p>Rezar por quem nos magoou é uma das tarefas mais difíceis da vida espiritual.</p>
 <p>Não porque a gente precise fingir que não doeu. Não porque precise voltar a conviver, confiar ou entregar de novo a chave da casa e do coração. Rezar por essa pessoa pode ser apenas isto. Pedir a Deus que a ilumine, que ela não continue fazendo mal e que a mágoa não continue morando na gente como inquilina que não paga aluguel.</p>
 <p>Às vezes, a prece começa bem pequena. “Meu Deus, eu ainda não consigo desejar o bem para essa pessoa, mas me ajuda a não desejar o mal.” Isso já é um começo honesto. Deus conhece o tamanho do passo que cada um consegue dar.</p>
 <p>E, se a ofensa foi grave, com violência, abuso ou crime, a prece não dispensa justiça, proteção e distância. Perdoar, quando um dia for possível, não é voltar para o lugar do perigo. É libertar o próprio coração sem entregar de novo a própria segurança.</p>
-<p>O Evangelho no Lar pode incluir, nas vibrações, um pedido discreto por quem nos feriu, sem nome exposto diante da família se isso constranger alguém. O pensamento sincero não precisa de plateia.</p>
+<div class="pagina-marco" data-pagina="18" id="pagina-18"><span>Página 18 de 20.</span></div><p>O Evangelho no Lar pode incluir, nas vibrações, um pedido discreto por quem nos feriu, sem nome exposto diante da família se isso constranger alguém. O pensamento sincero não precisa de plateia.</p>
 <h3>Na casa de quem mora sozinho.</h3>
 <p>Quem mora sozinho às vezes acha que Evangelho no Lar é coisa de família reunida em volta da mesa. Não é.</p>
 <p>Se a sua casa tem só você, ela continua sendo o seu lar. Prepare o seu momento com carinho. Escolha um dia e uma hora. Faça um chá, sente-se confortável, leia um trecho curto, converse consigo mesmo sobre o que leu, reze agradecendo e pedindo, vibre por quem sofre e encerre em paz.</p>
@@ -340,11 +339,11 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>“Meu Deus, cuida de quem eu amo.”</p>
 <p>Qualquer uma dessas frases, dita com sinceridade, é prece. E, se nem frase sair, o silêncio voltado para Deus também pode ser prece, porque o pensamento é tudo e Deus lê o coração antes da boca.</p>
 <p>Não tenha vergonha da prece pequena. Na vida espiritual, tamanho não é documento. Intenção é.</p>
-<div class="pagina-marco" data-pagina="18" id="pagina-18"><span>Página 18 de 19.</span></div><h2>Vamos refletir?</h2>
+<h2>Vamos refletir?</h2>
 <p>Sem pressa e sem obrigação de responder tudo de uma vez, pense um pouco sobre estas perguntas. Se quiser, anote as respostas num caderno, só para você.</p>
 <ul><li>Quando você reza, você costuma mais louvar, pedir ou agradecer?</li>
 <li>Existe algum pedido que você fez com sinceridade e cuja resposta não veio do jeito que esperava?</li>
-<li>O que a sua prece tem pedido para mudar em você, e não só nos outros?</li>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="19" id="pagina-19"><span>Página 19 de 20.</span></span>O que a sua prece tem pedido para mudar em você, e não só nos outros?</li>
 <li>Que providência prática você tem adiado enquanto espera uma resposta do céu?</li>
 <li>Quem mora na sua casa e como essa pessoa se sentiria diante de um Evangelho no Lar?</li>
 <li>Qual seria o dia e a hora mais possíveis para um momento curto de leitura e prece na sua casa?</li>
@@ -359,10 +358,10 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Se este livro cumpriu o seu papel, agora você sabe que aquilo foi prece. Prece curta, sincera e completa, porque o pensamento estava inteiro dentro da frase.</p>
 <p>Voltemos também ao homem na sala de espera do hospital, repetindo por dentro que a esposa voltasse bem. Aquilo foi prece. E à família que falhou algumas semanas no Evangelho no Lar e pensou em desistir. Ela não falhou como quem perde uma proteção. Ela só descobriu que hábito de paz se constrói retomando, não se culpando.</p>
 <p>A Doutrina Espírita, nas páginas que percorremos, ensina que a prece pode louvar, pedir e agradecer, que a intenção é tudo, que não é orar muito, mas orar bem, que basta pedir não é garantia de obter, que coragem, paciência e resignação são respostas profundas, que rezar pelos outros é ato de amor sem invasão e que a forma nada vale, porque o pensamento é tudo.</p>
-<p>Guarde o que consola, questione o que não entender e adapte o Evangelho no Lar à sua casa real, com respeito por quem mora nela. Reze com as suas palavras. </p><div class="pagina-marco pagina-marco-continuacao" data-pagina="19" id="pagina-19"><span>Página 19 de 19.</span></div><p class="continuacao-pagina">Agradeça pelo bem pequeno. Peça sem barganhar. Aja junto com a prece. Procure tratamento, ajuda, justiça e proteção quando precisar. E, nas semanas em que o momento de paz falhar, retome sem culpa na semana seguinte. </p>
+<p>Guarde o que consola, questione o que não entender e adapte o Evangelho no Lar à sua casa real, com respeito por quem mora nela. Reze com as suas palavras. Agradeça pelo bem pequeno. Peça sem barganhar. Aja junto com a prece. Procure tratamento, ajuda, justiça e proteção quando precisar. E, nas semanas em que o momento de paz falhar, retome sem culpa na semana seguinte. </p>
 <p>Você não precisa saber rezar bonito para ser ouvido. Precisa apenas elevar o pensamento com sinceridade, do jeito que consegue hoje.</p>
 <p>Que Deus escute a sua prece curta, a sua prece chorada e a sua prece silenciosa. Que a sua casa, grande ou pequena, cheia ou só com você, encontre alguns minutos de paz por semana. E que essa paz, devagar, aprenda a morar também nos outros dias.</p>
-<h2>Uma palavra ao leitor.</h2>
+<div class="pagina-marco" data-pagina="20" id="pagina-20"><span>Página 20 de 20.</span></div><h2>Uma palavra ao leitor.</h2>
 <p>Este pequeno estudo foi elaborado com o propósito de aproximar os ensinamentos da Doutrina Espírita das situações que enfrentamos em nosso cotidiano.</p>
 <p>As citações e referências apresentadas foram utilizadas como fundamentos para o desenvolvimento do tema. As explicações, os exemplos e as reflexões representam uma interpretação proposta nesta publicação.</p>
 <p>Isso não significa que sejam a única maneira de compreender os ensinamentos apresentados.</p>
@@ -380,7 +379,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=34">Voltar à biblioteca.</a>
+<a href="index.html?v=35">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/e-se-eu-nao-souber-rezar.pdf">Baixar PDF grátis.</a>
 </div>
 </div>
