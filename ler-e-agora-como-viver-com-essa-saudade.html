@@ -65,17 +65,11 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 }
 
 /* Identificação das páginas do PDF na leitura, para anotação pela página. */
+/* Âncora invisível de página: só alimenta o selo da barra, sem aparecer no texto. */
+.pagina-marco{display:block;width:0;height:0;margin:0;padding:0;border:0;overflow:hidden;scroll-margin-top:150px}
+.pagina-marco.pagina-marco-inline{display:inline-block;width:0;height:1em;overflow:hidden;vertical-align:baseline;font-size:inherit;line-height:0}
 .barra .pagina-atual{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:800;font-size:15px;line-height:1.2;color:var(--teal);background:#e5c766;border:2px solid #e5c766;border-radius:999px;padding:11px 14px;white-space:nowrap}
-.pagina-marco{display:flex;align-items:center;gap:14px;margin:.9em 0 .7em;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;font-weight:800;letter-spacing:.4px;color:var(--teal);text-align:center;scroll-margin-top:150px}
-.pagina-marco::before,.pagina-marco::after{content:"";flex:1;border-top:1.5px solid #d9c37a}
-.pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
-.capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
-.capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-/* Marcador no meio de frase: referência pequena sobrescrita, sem pílula e sem quebrar a leitura. */
-.pagina-marco.pagina-marco-inline{display:inline;margin:0 .08em 0 .18em;padding:0;border:0;background:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.58em;font-weight:800;line-height:0;letter-spacing:0;color:var(--teal2);vertical-align:super;white-space:nowrap;scroll-margin-top:150px}
-.pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
-.pagina-marco.pagina-marco-inline span{padding:0;border:0;background:none;border-radius:0}
-@media (max-width:600px){
+.capa @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
   .barra .voltar{grid-area:voltar;justify-self:start}
@@ -98,26 +92,26 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=36">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=37">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 16.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
 <button aria-label="Aumentar a letra." id="maior" type="button">A+</button>
 <a class="baixar" download="" href="pdfs/e-agora-como-viver-com-essa-saudade.pdf">Baixar PDF grátis.</a>
 </nav>
-<header class="capa"><div class="pagina-marco" data-pagina="1" id="pagina-1"><span>Página 1 de 16.</span></div>
+<header class="capa"><span class="pagina-marco" data-pagina="1" id="pagina-1" aria-hidden="true"></span>
 <div class="colecao">Biblioteca Espírita. Temas Espíritas para o Dia a Dia.</div>
 <h1>E agora, como viver com essa saudade?</h1>
 <p class="subtitulo">Uma conversa sobre luto, amor que continua e esperança de reencontro à luz do Espiritismo.</p>
 <p class="dica">Para ler com a tela deitada, toque em <strong>Virar para ler deitado.</strong> e depois deite o celular. Para voltar, toque em <strong>Voltar para ler em pé.</strong></p>
 </header>
 <main>
-<div class="pagina-marco" data-pagina="2" id="pagina-2"><span>Página 2 de 16.</span></div><h2>Como esta coleção foi feita.</h2>
+<span class="pagina-marco" data-pagina="2" id="pagina-2" aria-hidden="true"></span><h2>Como esta coleção foi feita.</h2>
 <p>Estes e-books foram idealizados, revisados e editados por mim, a partir de temas que eu escolhi e de leituras que acompanhei página por página.</p>
 <p>A produção contou com a ajuda importante de uma inteligência artificial, o Muse, que auxiliou na pesquisa das fontes, na organização do texto e na escrita.</p>
 <p>As citações foram conferidas nas obras indicadas, e as paráfrases estão identificadas, para você saber o que é palavra da fonte e o que é explicação nossa. É um trabalho de estudo e divulgação, feito com respeito pela Doutrina Espírita e por quem lê.</p>
 <p>Roberson.</p>
-<div class="pagina-marco" data-pagina="3" id="pagina-3"><span>Página 3 de 16.</span></div><h2>Apresentação.</h2>
+<span class="pagina-marco" data-pagina="3" id="pagina-3" aria-hidden="true"></span><h2>Apresentação.</h2>
 <p>Este livro foi escrito para quem ficou.</p>
 <p>Ficou com a cadeira vazia na mesa. Ficou com o número ainda salvo no celular, que a mão procura sem pensar. Ficou com a roupa no guarda-roupa, com a xícara preferida no armário e com uma saudade que aparece nas horas mais inesperadas, no meio do mercado, no banho, numa música que toca no rádio do vizinho.</p>
 <p>Talvez a sua perda seja recente e você ainda esteja naquela fase em que a cabeça sabe, mas o coração não acredita. Talvez já tenha passado um ano, ou dez, e a saudade continue visitando, mais mansa em alguns dias e cortante em outros. Talvez você tenha perdido um pai, uma mãe, um filho, um marido, uma esposa, um irmão ou um amigo que era família sem ser de sangue.</p>
@@ -132,7 +126,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>É assim que o luto mora na casa. Ele não aparece só no cemitério e nas datas marcadas. Ele aparece no café, no lado da cama que ficou frio, na vaga do carro, no remédio que sobrou na gaveta e na notícia que a gente queria contar para a pessoa que não está mais aqui para ouvir.</p>
 <p>Junto com a saudade, quase sempre vêm outras companhias.</p>
 <p>Vem a culpa. A culpa de não ter percebido antes, de não ter ido visitar naquele fim de semana, de ter brigado por uma bobagem, de ter dito a palavra errada ou de não ter dito a palavra certa. E, mais tarde, vem outra culpa, mais silenciosa. A culpa de voltar a rir, de sair de casa, de sentir um dia bom e pensar que isso é traição.</p>
-<div class="pagina-marco" data-pagina="4" id="pagina-4"><span>Página 4 de 16.</span></div><p>Vem a revolta. Tem dia em que a pessoa olha para o céu e pergunta onde estava Deus. Tem dia em que ouve alguém dizer que foi melhor assim e sente vontade de  responder atravessado. Tem dia em que a fé, que sustentou a vida inteira, parece ter ficado do outro lado da porta.</p>
+<span class="pagina-marco" data-pagina="4" id="pagina-4" aria-hidden="true"></span><p>Vem a revolta. Tem dia em que a pessoa olha para o céu e pergunta onde estava Deus. Tem dia em que ouve alguém dizer que foi melhor assim e sente vontade de  responder atravessado. Tem dia em que a fé, que sustentou a vida inteira, parece ter ficado do outro lado da porta.</p>
 <p>Vem o medo. Medo de esquecer a voz, o rosto, o jeito de rir. Medo de que a pessoa esteja sofrendo onde está. Medo de nunca mais encontrar quem se ama. E, para algumas pessoas, vem um desejo tão forte de contato que qualquer promessa de recado parece uma tábua no meio do rio.</p>
 <p>E vem a pergunta prática, que ninguém faz em voz alta no velório. E agora? Como é que eu vivo com essa saudade? Como cuido das contas, do inventário, das roupas, das datas difíceis e do trabalho, com esse buraco no peito?</p>
 <p>A pergunta central deste livro pode ser dita assim. A saudade é falta de fé? A vida de quem eu amo acabou mesmo? O amor continua do outro lado? E como seguir vivendo sem apagar a lembrança e sem parar a própria vida?</p>
@@ -146,7 +140,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Repare no que a frase não diz. Ela não diz bem-aventurados os que não choram. Não diz bem-aventurados os que seguram o choro para mostrar fé, nem os que se despedem sem uma lágrima e voltam para casa como se nada tivesse acontecido. Ela fala de quem chora e promete consolo.</p>
 <p>Isso importa muito para quem está de luto. Se você chorou no velório, chorou no caminho de volta e continua chorando meses depois, diante de uma foto ou de uma camisa esquecida na cadeira, você não está atrasado na fé. Você está exatamente entre aqueles a quem a promessa de consolo foi feita.</p>
 <p>Há gente bem-intencionada que, querendo ajudar, diz para a pessoa enlutada não chorar, porque o choro faz mal para quem partiu, porque é preciso ser forte, porque Deus sabe o que faz. A intenção pode ser boa, mas o efeito costuma ser outro. A pessoa passa a chorar escondida e ainda carrega uma culpa nova, a de estar chorando errado.</p>
-<div class="pagina-marco" data-pagina="5" id="pagina-5"><span>Página 5 de 16.</span></div><p>Guardar a ordem certa ajuda. Primeiro o consolo. Depois, com calma, a explicação. Quem inverte a ordem, explicando antes de acolher, costuma machucar justamente quem já está machucado.</p>
+<span class="pagina-marco" data-pagina="5" id="pagina-5" aria-hidden="true"></span><p>Guardar a ordem certa ajuda. Primeiro o consolo. Depois, com calma, a explicação. Quem inverte a ordem, explicando antes de acolher, costuma machucar justamente quem já está machucado.</p>
 <h3>A dor é legítima.</h3>
 <p><em>O Livro dos Espíritos</em>trata diretamente da perda dos entes queridos, na parte quarta, capítulo I, questão 934. A pergunta reconhece que essa perda é causa legítima de dor, tanto mais legítima quanto é irreparável e independente da nossa vontade. E a resposta começa assim. </p>
 <blockquote class="citacao"><p>“Essa causa de dor atinge assim o rico, como o pobre”.
@@ -162,7 +156,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte segunda, capítulo III, questão 149.</p></blockquote>
 <p>Em palavras simples, a pessoa não vira fumaça, não se dissolve no nada e não deixa de ser ela mesma. Ela volta à condição de Espírito, que é a nossa condição verdadeira, da qual a vida no corpo é uma etapa.</p>
 <p>A questão seguinte, a 150, pergunta se a alma, após a morte, conserva a sua individualidade. Individualidade é aquilo que faz você ser você, com a sua história, o seu jeito, as suas lembranças e os seus afetos.</p>
-<div class="pagina-marco" data-pagina="6" id="pagina-6"><span>Página 6 de 16.</span></div><blockquote class="citacao"><p>“Sim; jamais a perde. Que seria ela, se não a conservasse?”
+<span class="pagina-marco" data-pagina="6" id="pagina-6" aria-hidden="true"></span><blockquote class="citacao"><p>“Sim; jamais a perde. Que seria ela, se não a conservasse?”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte segunda, capítulo III, questão 150.</p></blockquote>
 <p>Jamais a perde. Quem você ama continua sendo quem é. Não vira uma luz genérica, sem nome e sem memória. A Doutrina afirma que a pessoa se reconhece, lembra, sente e segue aprendendo, agora sem o peso do corpo doente, velho ou ferido.</p>
 <p>E a questão 153 resume a ideia de vida eterna de um jeito que consola sem complicar.</p>
@@ -177,7 +171,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="citacao"><p>“Sim, conforme a afeição que lhes votava e a que eles lhe consagravam.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte segunda, capítulo III, questão 160.</p></blockquote>
 <p>Conforme a afeição. O reencontro, na Doutrina, não é um sorteio nem uma fila sem rosto. Ele passa pelo afeto. Quem amou e foi amado tende a se reencontrar, a ser recebido, a ajudar e a ser ajudado na travessia. A mesma resposta diz, em paráfrase, que muitas vezes os conhecidos vêm receber quem chega e ajudam no desligamento das faixas da matéria.</p>
-<p>E o amor que ligava duas pessoas aqui não fica para trás com o corpo. A questão 297, no capítulo VI da parte segunda, pergunta se a afeição mútua que dois seres se <span class="pagina-marco pagina-marco-inline" data-pagina="7" id="pagina-7" role="note" aria-label="Página 7 de 16." title="Página 7 de 16."><span aria-hidden="true">p.7</span></span>consagraram na Terra continua no mundo dos Espíritos. A resposta distingue o afeto verdadeiro do vínculo só físico e afirma o seguinte.</p>
+<p>E o amor que ligava duas pessoas aqui não fica para trás com o corpo. A questão 297, no capítulo VI da parte segunda, pergunta se a afeição mútua que dois seres se <span class="pagina-marco pagina-marco-inline" data-pagina="7" id="pagina-7" aria-hidden="true"></span>consagraram na Terra continua no mundo dos Espíritos. A resposta distingue o afeto verdadeiro do vínculo só físico e afirma o seguinte.</p>
 <blockquote class="citacao"><p>“As afeições entre os Espíritos são mais sólidas e duráveis do que na Terra, porque não se acham subordinadas aos caprichos dos interesses materiais e do amor-próprio.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte segunda, capítulo VI, questão 297.</p></blockquote>
 <p>Mais sólidas e duráveis. Aqui, o amor tropeça no cansaço, no dinheiro curto, no orgulho e na falta de tempo. Lá, livre dessas amarras, a afeição verdadeira se mostra com mais clareza. Isso não quer dizer que todo relacionamento difícil vire, de repente, uma história perfeita. Quer dizer que o amor de verdade não depende do corpo para continuar existindo.</p>
@@ -192,7 +186,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>E a prece? No capítulo XXVII de <em>O Evangelho Segundo o Espiritismo</em>, item 18, Kardec explica a prece pelos mortos e pelos Espíritos sofredores.</p>
 <blockquote class="citacao"><p>“Os Espíritos sofredores reclamam preces e estas lhes são proveitosas,  porque, verificando que há quem neles pense, menos abandonados se sentem, menos infelizes.”
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVII, item 18.</p></blockquote>
-<div class="pagina-marco" data-pagina="8" id="pagina-8"><span>Página 8 de 16.</span></div><p>Menos abandonados, menos infelizes. A prece diz a quem partiu que ele não foi esquecido, que continua fazendo parte da família, que o amor daqui segue torcendo  por ele. E diz também a quem ficou que ainda há algo a fazer, mesmo quando não há mais nada a fazer pelo corpo. Para quem se sentiu impotente diante da doença ou do acidente, descobrir que a prece é uma ação real consola de um jeito profundo.</p>
+<span class="pagina-marco" data-pagina="8" id="pagina-8" aria-hidden="true"></span><p>Menos abandonados, menos infelizes. A prece diz a quem partiu que ele não foi esquecido, que continua fazendo parte da família, que o amor daqui segue torcendo  por ele. E diz também a quem ficou que ainda há algo a fazer, mesmo quando não há mais nada a fazer pelo corpo. Para quem se sentiu impotente diante da doença ou do acidente, descobrir que a prece é uma ação real consola de um jeito profundo.</p>
 <p>Não é preciso palavra difícil nem fórmula decorada. No capítulo XXVIII, item 59, ao apresentar a prece por alguém que acaba de morrer, Kardec avisa onde está a força dela.</p>
 <blockquote class="citacao"><p>“a eficácia está na sinceridade do pensamento e não na quantidade das palavras que se profiram mais ou menos pomposamente e em que, amiúde, nenhuma parte toma o coração”.
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo XXVIII, item 59.</p></blockquote>
@@ -207,7 +201,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>E o trecho final liga a prece ao consolo de quem ficou.</p>
 <blockquote class="citacao"><p>“se pedirdes a Deus que os abençoe, em vós sentireis fortes consolações, dessas que secam as lágrimas”.
 &gt;&gt; Allan Kardec, <em>O Evangelho Segundo o Espiritismo</em>, capítulo V, item 21, instrução de Sanson, 1863.</p></blockquote>
-<div class="pagina-marco" data-pagina="9" id="pagina-9"><span>Página 9 de 16.</span></div><p>Consolações que secam as lágrimas. Não de uma vez, não por obrigação e não no prazo que os outros acham certo. Aos poucos, como a chuva que para sem a gente perceber a hora exata.</p>
+<span class="pagina-marco" data-pagina="9" id="pagina-9" aria-hidden="true"></span><p>Consolações que secam as lágrimas. Não de uma vez, não por obrigação e não no prazo que os outros acham certo. Aos poucos, como a chuva que para sem a gente perceber a hora exata.</p>
 <h3>O cuidado com promessas de recado.</h3>
 <p>Chegamos a um ponto que precisa de carinho e de firmeza ao mesmo tempo.</p>
 <p>Quem está de luto sente, muitas vezes, um desejo enorme de uma notícia. Um sonho claro, um sinal, uma mensagem, qualquer coisa que confirme que a pessoa está bem e que o amor continua. Esse desejo é humano e não tem nada de errado nele.</p>
@@ -221,7 +215,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Guarde também isto. Ninguém precisa pagar para que quem partiu descanse. A prece sincera, a lembrança carinhosa e o bem feito em nome da pessoa amada já são, para a Doutrina, ajuda real e gratuita. Quem cobra pela sua dor está vendendo o que não lhe pertence.</p>
 <h2>Entendendo a lição.</h2>
 <h3>Saudade não é falta de fé.</h3>
-<p>Talvez você já tenha ouvido, ou já tenha pensado sozinho, que se tivesse mais fé não estaria sofrendo tanto. <span class="pagina-marco pagina-marco-inline" data-pagina="10" id="pagina-10" role="note" aria-label="Página 10 de 16." title="Página 10 de 16."><span aria-hidden="true">p.10</span></span>Que espírita de verdade aceita a morte com alegria. Que chorar atrapalha quem partiu. Que a saudade é apego e apego é atraso.</p>
+<p>Talvez você já tenha ouvido, ou já tenha pensado sozinho, que se tivesse mais fé não estaria sofrendo tanto. <span class="pagina-marco pagina-marco-inline" data-pagina="10" id="pagina-10" aria-hidden="true"></span>Que espírita de verdade aceita a morte com alegria. Que chorar atrapalha quem partiu. Que a saudade é apego e apego é atraso.</p>
 <p>Vamos olhar para isso com calma, porque essa ideia machuca muita gente boa.</p>
 <p>Fé não é anestesia. Acreditar que a vida continua não apaga a falta que a pessoa faz na mesa, na cama, na conversa e no abraço. Um pai pode ter certeza do reencontro e, ainda assim, chorar ao passar pela porta do quarto do filho. Uma viúva pode confiar em Deus e, ainda assim, acordar de madrugada procurando a mão do marido. Isso não é contradição. É amor sentindo a ausência do corpo, enquanto a fé sustenta a esperança do espírito.</p>
 <p>A própria Doutrina chama a dor da perda de legítima, como vimos na questão 934. E Jesus, na frase que abre o capítulo V, promete consolo a quem chora, e não cobrança a quem chora. Se chorar fosse falta de fé, a promessa seria outra.</p>
@@ -234,7 +228,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Também não existe jeito certo de sofrer. Tem gente que precisa falar da pessoa todos os dias. Tem gente que não consegue falar e prefere silêncio. Tem gente que guarda tudo, foto, roupa e bilhete. Tem gente que precisa doar logo para conseguir respirar dentro de casa. Comparar o seu luto com o luto do irmão, da cunhada ou da vizinha só aumenta a solidão.</p>
 <p>O que ajuda é observar os sinais do corpo e da vida. Dormir um pouco, comer alguma coisa, tomar o remédio, aceitar uma visita, sair para caminhar, voltar aos  poucos às tarefas. Não como obrigação de estar bem, mas como cuidado com quem ficou, que também é uma vida que Deus confiou às suas mãos. A sua.</p>
 <p>E quando alguém disser que já passou tempo demais, você pode responder com educação e firmeza. Para quem ama, o tempo se mede de outro jeito. A saudade não obedece ao calendário dos outros.</p>
-<div class="pagina-marco" data-pagina="11" id="pagina-11"><span>Página 11 de 16.</span></div><h3>Quando a morte chega cedo demais.</h3>
+<span class="pagina-marco" data-pagina="11" id="pagina-11" aria-hidden="true"></span><h3>Quando a morte chega cedo demais.</h3>
 <p>Há perdas que a gente, com o tempo, consegue colocar numa prateleira da compreensão. A avó de noventa anos, que viveu bem, cercada de netos, deixa  saudade, mas também deixa uma sensação de ciclo cumprido. Outras perdas não cabem em prateleira nenhuma. A criança, o jovem no começo da vida, a mãe de filhos pequenos, a morte repentina, o acidente, a violência. Diante dessas, qualquer explicação rápida soa como ofensa.</p>
 <p>Este livro não vai dizer que foi melhor assim. Não vai dizer que a criança cumpriu a missão, que o jovem foi poupado de males futuros ou que a família precisava dessa prova, como se alguém pudesse ler o destino alheio e entregar o resumo pronto. Nós não sabemos determinar a causa espiritual da perda de ninguém, e fingir que sabemos é uma forma de violência com roupa de espiritualidade.</p>
 <p>O que a Doutrina permite dizer, com responsabilidade, é mais simples e mais humano. A vida daquela pessoa continua. A individualidade dela permanece. O amor que a ligava a você não se apagou. E o reencontro é uma esperança legítima, não uma fantasia proibida.</p>
@@ -244,7 +238,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Este trecho é para quem perdeu alguém assim, e também para quem, no meio do luto, tem pensado em desistir da própria vida. Vamos falar com delicadeza e sem rodeio.</p>
 <p>Se você perdeu uma pessoa por suicídio, talvez carregue perguntas que não têm resposta neste mundo. Por que eu não percebi? Por que ela não me procurou? Será que, se eu tivesse feito diferente, ela estaria aqui? Essas perguntas são comuns e nascem do amor, mas elas costumam ser injustas com quem ficou. Quem parte assim, em geral, estava atravessando uma dor ou uma doença que estreitou o mundo por dentro. A decisão não resume a pessoa, não apaga o bem que ela fez e não transfere para a família uma culpa que não é dela.</p>
 <p>Também não cabe aqui condenação eterna. Em paráfrase das questões 948 e 957 de <em>O Livro dos Espíritos</em>, a Doutrina ensina que Deus pode abrandar os rigores da sua justiça conforme a causa e que as consequências do suicídio são muito diversas, sem penas determinadas, correspondendo às circunstâncias de cada caso. Ou seja, não há uma sentença única, fria e igual para todos. Há um Deus justo e misericordioso, que conhece a dor que ninguém viu. A sua prece por quem partiu continua valendo, e vale muito, porque quem sofre precisa de amor, e não de abandono.</p>
-<div class="pagina-marco" data-pagina="12" id="pagina-12"><span>Página 12 de 16.</span></div><p>Ao mesmo tempo, este livro não apresenta o suicídio como solução, nem como caminho de reencontro. A vida que continua não é atalho para fugir da dor daqui. Quem está sofrendo precisa de ajuda aqui, agora, com gente de verdade ao lado.</p>
+<span class="pagina-marco" data-pagina="12" id="pagina-12" aria-hidden="true"></span><p>Ao mesmo tempo, este livro não apresenta o suicídio como solução, nem como caminho de reencontro. A vida que continua não é atalho para fugir da dor daqui. Quem está sofrendo precisa de ajuda aqui, agora, com gente de verdade ao lado.</p>
 <p>Por isso, se você tem pensado em desistir da vida, pare esta leitura e procure ajuda imediatamente. Fale com alguém de confiança, um familiar, um amigo, um vizinho, e diga com todas as palavras o que está sentindo. No Brasil, o CVV, Centro de Valorização da Vida, atende pelo telefone 188, de graça, a qualquer hora do dia ou da noite, em todo o país, com sigilo. Se houver risco imediato, procure um serviço de urgência ou peça a alguém que fique com você e o acompanhe. Pedir ajuda não é fraqueza nem falta de fé. É cuidado com a vida, e a sua vida importa para Deus e para quem ama você, mesmo que hoje a dor não deixe enxergar isso.</p>
 <h3>E se eu não sonhar nem sentir nada?</h3>
 <p>Há quem sonhe com a pessoa amada e acorde consolado. Há quem sinta uma presença, um perfume, uma calma repentina. E há quem não sonhe, não sinta e não perceba nada, por meses e anos, e comece a se perguntar se fez alguma coisa errada.</p>
@@ -256,7 +250,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <h3>A cadeira vazia e as datas difíceis.</h3>
 <p>O luto tem endereço e tem calendário.</p>
 <p>O endereço é a cadeira vazia, o lugar na mesa, o banco da igreja, o lado do sofá. O calendário é o aniversário da pessoa, o aniversário de casamento, o Dia das Mães, o  Dia dos Pais, o Natal, o Ano Novo e a data da partida, que o corpo parece lembrar antes da cabeça.</p>
-<p>Nessas datas, não se cobre uma atuação. Você pode ir ao almoço da família e ficar pouco tempo. Pode não ir e explicar, com simplicidade, que este ano ainda não dá. Pode criar um jeito novo de marcar o dia, acender uma vela, fazer a receita que a pessoa gostava, visitar um lugar bonito, doar alguma coisa em nome dela ou <span class="pagina-marco pagina-marco-inline" data-pagina="13" id="pagina-13" role="note" aria-label="Página 13 de 16." title="Página 13 de 16."><span aria-hidden="true">p.13</span></span>simplesmente fazer uma prece e descansar. Não existe ritual obrigatório. Existe o que ajuda você a atravessar o dia sem se violentar.</p>
+<p>Nessas datas, não se cobre uma atuação. Você pode ir ao almoço da família e ficar pouco tempo. Pode não ir e explicar, com simplicidade, que este ano ainda não dá. Pode criar um jeito novo de marcar o dia, acender uma vela, fazer a receita que a pessoa gostava, visitar um lugar bonito, doar alguma coisa em nome dela ou <span class="pagina-marco pagina-marco-inline" data-pagina="13" id="pagina-13" aria-hidden="true"></span>simplesmente fazer uma prece e descansar. Não existe ritual obrigatório. Existe o que ajuda você a atravessar o dia sem se violentar.</p>
 <p>Também ajuda avisar as pessoas próximas. Muita gente não sabe o que dizer e acaba dizendo o que machuca, ou some com medo de incomodar. Dizer o que você precisa, hoje eu quero companhia, hoje eu quero silêncio, pode falar o nome dela  comigo, eu gosto de ouvir histórias dela, facilita para todo mundo. Falar o nome de quem partiu não faz mal. Para muita gente enlutada, o maior medo é que o mundo esqueça. Ouvir o nome dito com carinho é uma forma de consolo.</p>
 <p>E quando a data difícil passar e você perceber que sobreviveu a ela, reconheça isso. Não como vitória sobre a saudade, porque saudade não é inimiga. Como prova de que a vida, devagar, está encontrando um novo arranjo ao redor da falta.</p>
 <h3>Roupas, objetos, contas e inventário.</h3>
@@ -268,7 +262,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Uma das culpas mais silenciosas do luto aparece num dia comum. A pessoa está no trabalho, alguém conta uma história engraçada e ela ri. Ri de verdade, por alguns segundos, e logo depois vem o pensamento. Como eu posso rir, se ela se foi? Que tipo de pessoa eu sou?</p>
 <p>Você é uma pessoa viva, e rir não apaga o amor.</p>
 <p>Voltar ao trabalho, cuidar dos filhos, fazer a feira, arrumar a casa, aceitar um convite e, um dia, sentir alegria de novo não são traições. São sinais de que a vida, que Deus lhe confiou, continua pedindo cuidado. Quem partiu, se nos ama como acreditamos, não deseja a nossa paralisia como prova de amor. Prova de amor é lembrar, rezar, fazer o bem e viver com dignidade o tempo que ainda temos aqui.</p>
-<div class="pagina-marco" data-pagina="14" id="pagina-14"><span>Página 14 de 16.</span></div><p>Isso não quer dizer voltar correndo, como se nada tivesse acontecido. O retorno pode ser aos poucos, com dias bons e dias em que a saudade derruba no meio do expediente. Se o trabalho permitir, converse com o chefe ou com um colega de confiança. Se a concentração falhar, anote, peça uma pausa, respire. Luto cansa o corpo e embaralha a cabeça, e isso não é preguiça.</p>
+<span class="pagina-marco" data-pagina="14" id="pagina-14" aria-hidden="true"></span><p>Isso não quer dizer voltar correndo, como se nada tivesse acontecido. O retorno pode ser aos poucos, com dias bons e dias em que a saudade derruba no meio do expediente. Se o trabalho permitir, converse com o chefe ou com um colega de confiança. Se a concentração falhar, anote, peça uma pausa, respire. Luto cansa o corpo e embaralha a cabeça, e isso não é preguiça.</p>
 <p>E quando a alegria voltar, nem que seja por minutos, receba sem culpa. A alegria de quem ficou não diminui a importância de quem partiu. Ela mostra que o amor, com o tempo, aprende a conviver com a vida que segue.</p>
 <h3>Quando o luto adoece.</h3>
 <p>Luto é dor do coração, mas ele também pode virar doença do corpo e da mente.</p>
@@ -284,7 +278,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <li>Que data difícil está se aproximando e como você gostaria de atravessá-la, do seu jeito?</li>
 <li>Há algum objeto, roupa ou papel que pede uma decisão, e qual seria o primeiro passo pequeno para cuidar disso?</li>
 <li>Quem são as pessoas com quem você pode falar o nome de quem partiu, sem medo de incomodar?</li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="15" id="pagina-15" role="note" aria-label="Página 15 de 16." title="Página 15 de 16."><span aria-hidden="true">p.15</span></span>O seu corpo está pedindo algum cuidado que você tem adiado, como sono,</li></ul>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="15" id="pagina-15" aria-hidden="true"></span>O seu corpo está pedindo algum cuidado que você tem adiado, como sono,</li></ul>
 <ul><li>comida, exame ou ajuda profissional?</li>
 <li>Que bem pequeno você poderia fazer, em nome de quem partiu, para o amor continuar trabalhando no mundo?</li>
 <li><p>Quando a alegria voltar por alguns minutos, você consegue recebê-la sem culpa, como parte da vida que segue?</p></li></ul>
@@ -302,7 +296,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>As citações e referências apresentadas foram utilizadas como fundamentos para o desenvolvimento do tema. As explicações, os exemplos e as reflexões representam uma interpretação proposta nesta publicação.</p>
 <p>Isso não significa que sejam a única maneira de compreender os ensinamentos apresentados.</p>
 <p>O Espiritismo nos convida ao estudo, ao raciocínio e à fé alicerçada na compreensão.</p>
-<div class="pagina-marco" data-pagina="16" id="pagina-16"><span>Página 16 de 16.</span></div><p>Por isso, nosso convite é que você não se limite a estas páginas. Consulte as obras citadas, examine os ensinamentos e procure desenvolver suas próprias reflexões.</p>
+<span class="pagina-marco" data-pagina="16" id="pagina-16" aria-hidden="true"></span><p>Por isso, nosso convite é que você não se limite a estas páginas. Consulte as obras citadas, examine os ensinamentos e procure desenvolver suas próprias reflexões.</p>
 <p>Leia, questione, compare e pense.</p>
 <p>Afinal, mais importante do que simplesmente conhecer uma lição é descobrir como podemos aplicá-la em nossa própria vida.</p>
 <p>Que esta leitura seja um convite ao conhecimento, à reflexão e à transformação interior.</p>
@@ -317,7 +311,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=36">Voltar à biblioteca.</a>
+<a href="index.html?v=37">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/e-agora-como-viver-com-essa-saudade.pdf">Baixar PDF grátis.</a>
 </div>
 </div>
