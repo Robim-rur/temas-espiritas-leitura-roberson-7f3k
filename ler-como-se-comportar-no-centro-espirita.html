@@ -71,10 +71,10 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-/* Marcador no meio de frase: dentro do parágrafo, sem faixa em branco separando a continuação. */
-.pagina-marco.pagina-marco-inline{display:inline-block;margin:0 .35em;font-size:.72em;vertical-align:baseline;scroll-margin-top:150px}
+/* Marcador no meio de frase: referência pequena sobrescrita, sem pílula e sem quebrar a leitura. */
+.pagina-marco.pagina-marco-inline{display:inline;margin:0 .08em 0 .18em;padding:0;border:0;background:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.58em;font-weight:800;line-height:0;letter-spacing:0;color:var(--teal2);vertical-align:super;white-space:nowrap;scroll-margin-top:150px}
 .pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
-.pagina-marco.pagina-marco-inline span{padding:1px 8px}
+.pagina-marco.pagina-marco-inline span{padding:0;border:0;background:none;border-radius:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -98,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=35">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=36">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 17.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -207,7 +207,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Agora vamos para o outro lado da ponte. Se você é médium, passista, atendente fraterno, dirigente, recepcionista ou trabalhador de qualquer tarefa da noite, o seu preparo não começa quando você senta na cadeira. Começa quando acorda.</p>
 <p>Durma o melhor que puder na véspera. Corpo exausto, cabeça pesada e irritação acumulada não combinam com tarefa de acolhimento. Nem sempre dá para dormir bem, porque a vida aperta, mas dá para não virar a noite em festa, tela ou discussão sabendo que no dia seguinte há trabalho. Quem serve precisa cuidar do instrumento, e o primeiro instrumento é o próprio corpo.</p>
 <p>Alimente-se com leveza durante o dia, especialmente perto do horário do trabalho. Comida pesada, excesso e pressa deixam o corpo lento e a mente dispersa. Evite álcool no dia do trabalho. Não é puritanismo. Álcool altera percepção, sono, humor e equilíbrio, e quem vai lidar com dor alheia precisa estar lúcido. O mesmo cuidado vale para qualquer substância que tire clareza. Remédio prescrito, porém, não se suspende por conta própria para trabalhar. Se um remédio dá sono ou tontura, converse com o médico e com a direção da casa, sem vergonha.</p>
-<p>Cuide dos pensamentos e das conversas. Dia de trabalho não é dia de alimentar briga em grupo de mensagens, fofoca sobre colega, notícia de violência em repetição  ou mágoa remoída por horas. Ninguém controla tudo o que acontece, mas pode escolher o que fica repetindo por dentro. Uma leitura edificante, uma prece curta, <span class="pagina-marco pagina-marco-inline" data-pagina="12" id="pagina-12"><span>Página 12 de 17.</span></span>uma música serena e um esforço sincero para não responder atravessado já mudam o clima interior.</p>
+<p>Cuide dos pensamentos e das conversas. Dia de trabalho não é dia de alimentar briga em grupo de mensagens, fofoca sobre colega, notícia de violência em repetição  ou mágoa remoída por horas. Ninguém controla tudo o que acontece, mas pode escolher o que fica repetindo por dentro. Uma leitura edificante, uma prece curta, <span class="pagina-marco pagina-marco-inline" data-pagina="12" id="pagina-12" role="note" aria-label="Página 12 de 17." title="Página 12 de 17."><span aria-hidden="true">p.12</span></span>uma música serena e um esforço sincero para não responder atravessado já mudam o clima interior.</p>
 <p>Faça uma prece antes de sair de casa e outra ao chegar, se a casa tiver esse momento. Prece não é senha para obrigar Espírito a aparecer. É alinhamento. Pedir amparo, lembrar por que serve, entregar as preocupações que não serão resolvidas naquela noite e colocar-se à disposição do bem, sem vaidade.</p>
 <p>Chegue cedo. Pontualidade do trabalhador é respeito com a assistência e com a equipe. Quem chega em cima da hora entra correndo, procura cadeira, cumprimenta alto, pergunta o que perdeu e quebra o recolhimento de quem já estava em silêncio. Chegar antes permite arrumar a sala, conferir a lista, conversar o necessário com a direção, ir ao banheiro, beber água e sentar com calma.</p>
 <p>Roupa adequada, higiene e discrição ajudam. Banho, roupa limpa e confortável, perfume leve, unhas e mãos cuidadas, especialmente quem dá passe. Não é vaidade. É respeito por quem vai sentar na frente, muitas vezes doente, sensível a cheiro forte e a qualquer sinal de descuido. Se a casa usa uniforme ou roupa clara para trabalhadores, use sem transformar isso em título de superioridade. Uniforme organiza. Não santifica.</p>
@@ -216,7 +216,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Começou a tarefa, obedeça à direção. Cada casa tem um dirigente, uma ordem e um jeito de conduzir. Se você discorda de algo, converse depois, em particular, com respeito. Durante o trabalho, não corrija colega na frente da assistência, não mude a ordem da fila por preferência, não invente procedimento e não transforme sua opinião em regra.</p>
 <p>Não dê recado por conta própria. Essa é uma das tentações mais perigosas do trabalhador. A pessoa recebe o passe, chora, e o passista sente vontade de dizer que viu um Espírito ao lado dela, que o problema é o marido, que ela deve parar o remédio, que um parente desencarnado mandou um aviso. Não faça isso. Impressão pessoal não é comunicação conferida. Recado fora da reunião, sem direção, sem estudo e sem responsabilidade, pode assustar, separar família, interromper tratamento e criar dependência.</p>
 <p>Não diagnostique. Trabalhador espírita não diz se é obsessão, depressão, doença do corpo ou castigo de vida passada. Ele acolhe, orienta dentro da Doutrina, sugere estudo, prece e ajuda profissional quando necessário e encaminha para o atendimento fraterno ou para a direção da casa. Quem diagnostica sem preparo pode atrasar o tratamento certo e ainda colocar culpa em quem já está sofrendo.</p>
-<p>Guarde sigilo. O que a pessoa conta no atendimento fraterno, o que ela chora na fila, o que a família revela na porta, nada disso vira conversa de corredor, grupo de  <span class="pagina-marco pagina-marco-inline" data-pagina="13" id="pagina-13"><span>Página 13 de 17.</span></span>mensagens ou exemplo em palestra com nome disfarçado que todo mundo reconhece. Sigilo é caridade. Quebrar sigilo é trair confiança e afastar gente que nunca mais volta.</p>
+<p>Guarde sigilo. O que a pessoa conta no atendimento fraterno, o que ela chora na fila, o que a família revela na porta, nada disso vira conversa de corredor, grupo de  <span class="pagina-marco pagina-marco-inline" data-pagina="13" id="pagina-13" role="note" aria-label="Página 13 de 17." title="Página 13 de 17."><span aria-hidden="true">p.13</span></span>mensagens ou exemplo em palestra com nome disfarçado que todo mundo reconhece. Sigilo é caridade. Quebrar sigilo é trair confiança e afastar gente que nunca mais volta.</p>
 <p>Estude sempre. Reunião de estudo, leitura da Codificação, curso da casa, conversa com trabalhadores mais experientes. Médium que não estuda fica refém do que sente. Trabalhador que não estuda repete costume como se fosse Doutrina. Dirigente que não estuda manda sem critério. Estudo contínuo não é enfeite de currículo espiritual. É segurança para todos.</p>
 <p>Falte quando estiver doente ou muito abalado, avisando a casa com antecedência. Vir com febre, gripe forte, crise de choro ou revolta intensa achando que isso é devotamento pode prejudicar você, os colegas e a assistência. Avisar e descansar também é disciplina. A casa deve ter escala e substituto, e o trabalhador deve ajudar a formar outros, em vez de se julgar indispensável. Ninguém é dono da tarefa. Quem se julga insubstituível já começou a trocar serviço por vaidade.</p>
 <p>E não se julgue superior a quem busca ajuda. Hoje você dá passe. Amanhã pode estar na fila, chorando. A diferença entre trabalhador e assistido, numa noite, é só a tarefa. Diante de Deus, todos estamos aprendendo.</p>
@@ -281,7 +281,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Coleção Temas Espíritas para o Dia a Dia. Idealização, revisão e edição de Roberson, com a colaboração do Muse, inteligência artificial.</p>
 <h2>Referências bibliográficas.</h2>
 <ul class="referencias">
-<li>KARDEC, Allan. <em>O Livro dos Médiuns</em>. Segunda parte, capítulo XX, “Da influência moral do médium”, item 226; capítulo XXVIII, “Do charlatanismo e do embuste”, item 306; capítulo <span class="pagina-marco pagina-marco-inline" data-pagina="17" id="pagina-17"><span>Página 17 de 17.</span></span>XXIX, “Das reuniões e das sociedades espíritas”, itens 324 e 331. Citações literais conferidas na Codificação, em domínio público.</li>
+<li>KARDEC, Allan. <em>O Livro dos Médiuns</em>. Segunda parte, capítulo XX, “Da influência moral do médium”, item 226; capítulo XXVIII, “Do charlatanismo e do embuste”, item 306; capítulo <span class="pagina-marco pagina-marco-inline" data-pagina="17" id="pagina-17" role="note" aria-label="Página 17 de 17." title="Página 17 de 17."><span aria-hidden="true">p.17</span></span>XXIX, “Das reuniões e das sociedades espíritas”, itens 324 e 331. Citações literais conferidas na Codificação, em domínio público.</li>
 <li>KARDEC, Allan. <em>O Evangelho Segundo o Espiritismo</em>. Capítulo XVII, “Sede perfeitos”, item 4; capítulo XXVI, “Dai gratuitamente o que gratuitamente recebestes”, itens 7 e 8. Citações literais conferidas na Codificação, em domínio público.</li>
 <li>XAVIER, Francisco Cândido. <em>O Consolador</em>. Pelo Espírito Emmanuel. Questão 98, sobre o passe. Obra complementar consultada em paráfrase referenciada.</li>
 <li>XAVIER, Francisco Cândido. <em>Nos Domínios da Mediunidade</em>. Pelo Espírito André Luiz. Capítulo 17. Obra complementar consultada em paráfrase referenciada.</li>
@@ -292,7 +292,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=35">Voltar à biblioteca.</a>
+<a href="index.html?v=36">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/como-se-comportar-no-centro-espirita.pdf">Baixar PDF grátis.</a>
 </div>
 </div>

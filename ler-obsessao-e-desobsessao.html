@@ -71,10 +71,10 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-/* Marcador no meio de frase: dentro do parágrafo, sem faixa em branco separando a continuação. */
-.pagina-marco.pagina-marco-inline{display:inline-block;margin:0 .35em;font-size:.72em;vertical-align:baseline;scroll-margin-top:150px}
+/* Marcador no meio de frase: referência pequena sobrescrita, sem pílula e sem quebrar a leitura. */
+.pagina-marco.pagina-marco-inline{display:inline;margin:0 .08em 0 .18em;padding:0;border:0;background:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.58em;font-weight:800;line-height:0;letter-spacing:0;color:var(--teal2);vertical-align:super;white-space:nowrap;scroll-margin-top:150px}
 .pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
-.pagina-marco.pagina-marco-inline span{padding:1px 8px}
+.pagina-marco.pagina-marco-inline span{padding:0;border:0;background:none;border-radius:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -98,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=35">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=36">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 20.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -127,7 +127,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>A ideia que atravessa estas páginas é simples. Obsessão, quando existe, não é sentença nem vergonha. É uma relação de influência que pede esclarecimento, paciência, reforma íntima, prece, ajuda séria e, muitas vezes, tratamento de saúde. O obsessor também é um Espírito sofredor, não um demônio eterno. E a pessoa obsidiada continua sendo uma pessoa, com dignidade, história e direito a cuidado.</p>
 <h2>A questão central.</h2>
 <p>Imagine um homem que sempre foi trabalhador e calmo, mas nos últimos meses anda diferente.</p>
-<p>Ele dorme mal, acorda irritado, perde a paciência com a esposa por qualquer coisa e depois se arrepende. No trabalho, distrai-se, erra tarefas simples e volta para casa com a cabeça pesada. Começou a beber mais do que bebia. À noite, pensamentos de  mágoa contra um irmão voltam como uma conversa que ele não consegue desligar.  <span class="pagina-marco pagina-marco-inline" data-pagina="4" id="pagina-4"><span>Página 4 de 20.</span></span>Ele diz que sente um peso nas costas, que a casa ficou estranha e que, às vezes, tem vontade de largar tudo e sumir. </p>
+<p>Ele dorme mal, acorda irritado, perde a paciência com a esposa por qualquer coisa e depois se arrepende. No trabalho, distrai-se, erra tarefas simples e volta para casa com a cabeça pesada. Começou a beber mais do que bebia. À noite, pensamentos de  mágoa contra um irmão voltam como uma conversa que ele não consegue desligar.  <span class="pagina-marco pagina-marco-inline" data-pagina="4" id="pagina-4" role="note" aria-label="Página 4 de 20." title="Página 4 de 20."><span aria-hidden="true">p.4</span></span>Ele diz que sente um peso nas costas, que a casa ficou estranha e que, às vezes, tem vontade de largar tudo e sumir. </p>
 <p>A família se divide. A esposa acha que é depressão e pede que ele procure um médico. A mãe diz que é encosto e quer levá-lo a um lugar onde prometem tirar tudo numa sessão. Um amigo manda vídeos de madrugada falando de obsessor, de inveja e de trabalho feito. No grupo de mensagens, cada um tem um diagnóstico. Um diz que é falta de fé. Outro diz que é castigo de vida passada. Outro garante que, se pagar certo valor, resolve.</p>
 <p>O homem, no meio disso, sente vergonha. Ele não quer ser chamado de louco, de fraco ou de obsidiado. Também não quer continuar assim. E a pergunta que ele faz, baixinho, é esta. O que está acontecendo comigo? É doença, é cansaço, é problema da vida, é influência espiritual, ou é um pouco de tudo? Se for obsessão, tem saída? Preciso ter medo? Alguém pode me ajudar sem me explorar e sem me culpar?</p>
 <p>É assim que o assunto costuma chegar. Não chega como capítulo de livro. Chega misturado com insônia, briga, luto, vício, desemprego, doença, medo e gente opinando com certeza demais.</p>
@@ -180,7 +180,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Além disso, o próprio Kardec reconhece, no item 245, em paráfrase, que há Espíritos que se apegam a pessoas honestas por inveja do bem, e, no item 254, ao responder se a obsessão é sempre sinal de indignidade, a resposta registrada é negativa. Em paráfrase, o Espírito consultado diz que não afirmou ser sinal de indignidade, mas que há um obstáculo a remover, e compara a situação à de um doente que pede saúde ao médico, mas precisa fazer a sua parte no tratamento. Fazer a sua parte não é ser culpado pela doença. É participar da própria recuperação, com ajuda.</p>
 <p>Também é preciso dizer, com todas as letras, que nem toda contrariedade é obsessão. No item 253 de <em>O Livro dos Médiuns</em>, Kardec adverte o seguinte.</p>
 <blockquote class="citacao"><p>“Cumpre, todavia, se não atribuam à ação direta dos Espíritos todas as contrariedades que se possam experimentar, as quais, não raro, decorrem da incúria, ou da imprevidência.”</p><footer>Allan Kardec, <em>O Livro dos Médiuns</em>, segunda parte, capítulo XXIII, item 253.</footer></blockquote>
-<p>Incúria e imprevidência são palavras antigas para descuido e falta de previsão. O exemplo que Kardec conta em seguida, em paráfrase, é o de um agricultor que,  <span class="pagina-marco pagina-marco-inline" data-pagina="9" id="pagina-9"><span>Página 9 de 20.</span></span>havia doze anos, perdia gado e atribuía tudo a feitiço, depois de novenas, missas e exorcismos sem resultado. A resposta que ele obteve foi prosaica. Os currais estavam infestados e ele não os reparava porque custava dinheiro.</p>
+<p>Incúria e imprevidência são palavras antigas para descuido e falta de previsão. O exemplo que Kardec conta em seguida, em paráfrase, é o de um agricultor que,  <span class="pagina-marco pagina-marco-inline" data-pagina="9" id="pagina-9" role="note" aria-label="Página 9 de 20." title="Página 9 de 20."><span aria-hidden="true">p.9</span></span>havia doze anos, perdia gado e atribuía tudo a feitiço, depois de novenas, missas e exorcismos sem resultado. A resposta que ele obteve foi prosaica. Os currais estavam infestados e ele não os reparava porque custava dinheiro.</p>
 <p>A lição continua atual. Antes de atribuir tudo a Espírito, confira o telhado, o remédio, o sono, a dívida, o exame atrasado, a conversa que falta, o hábito que adoece e a ajuda que ainda não foi procurada. Espiritismo não é desculpa para fugir da vida prática. É convite a enfrentá-la com mais lucidez.</p>
 <h3>Nem tudo é obsessão. E nem tudo é só matéria.</h3>
 <p>Uma das maiores dificuldades neste assunto é o diagnóstico apressado, dos dois lados.</p>
@@ -279,7 +279,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <li>Há alguma mágoa que eu alimento todos os dias, como quem rega uma planta que só dá espinho?</li>
 <li>Consigo rezar por quem me perturba, encarnado ou desencarnado, sem desejo de vingança?</li>
 <li><p>Que hábito meu abre porta para pensamentos que me fazem mal, e qual é o primeiro passo pequeno para mudá-lo?</p></li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="18" id="pagina-18"><span>Página 18 de 20.</span></span>Tenho buscado companhias, conteúdos e ambientes que me acalmam, ou só os que aumentam meu medo?</li>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="18" id="pagina-18" role="note" aria-label="Página 18 de 20." title="Página 18 de 20."><span aria-hidden="true">p.18</span></span>Tenho buscado companhias, conteúdos e ambientes que me acalmam, ou só os que aumentam meu medo?</li>
 <li>Se uma suposta mensagem mandasse abandonar remédio, gastar dinheiro, romper com a família ou desobedecer à lei, eu teria coragem de recusar?</li>
 <li>Estou disposto a estudar Kardec com calma, em vez de viver de vídeo assustador de madrugada?</li>
 <li>Na minha família, estamos acolhendo quem sofre, ou rotulando, gritando e culpando?</li>
@@ -314,7 +314,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <li>KARDEC, Allan. <em>A Gênese, os milagres e as predições segundo o Espiritismo</em>. Capítulo XIV, “Os fluidos”, item 46, sobre obsessões e possessões. Tradução de Guillon Ribeiro. Edição histórica da Federação Espírita Brasileira.</li>
 <li>XAVIER, Francisco Cândido. <em>Fonte Viva</em>. Pelo Espírito Emmanuel. Capítulo 110, “Vigiemos e oremos”. Obra complementar, consultada em paráfrase referenciada.</li>
 <li><p>XAVIER, Francisco Cândido. <em>Libertação</em>. Pelo Espírito André Luiz. Capítulo 3, “Entendimento”. Obra complementar, consultada em paráfrase referenciada.</p></li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="20" id="pagina-20"><span>Página 20 de 20.</span></span>FRANCO, Divaldo Pereira. <em>Plenitude</em>. Pelo Espírito Joanna de Ângelis. Capítulo X, “Terapia desobsessiva”. Obra complementar, consultada em paráfrase referenciada.</li>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="20" id="pagina-20" role="note" aria-label="Página 20 de 20." title="Página 20 de 20."><span aria-hidden="true">p.20</span></span>FRANCO, Divaldo Pereira. <em>Plenitude</em>. Pelo Espírito Joanna de Ângelis. Capítulo X, “Terapia desobsessiva”. Obra complementar, consultada em paráfrase referenciada.</li>
 <li>FRANCO, Divaldo Pereira. <em>Nos Bastidores da Obsessão</em>. Pelo Espírito Manoel Philomeno de Miranda. Prolegômenos e capítulo 12, “Desobsessão e responsabilidade”. Obra complementar, consultada em paráfrase referenciada.</li>
 <li>TEIXEIRA, Raul. Palestra “Os três degraus da obsessão”, a partir de <em>O Livro dos Médiuns</em>, capítulo XXIII. Material complementar, consultado em paráfrase referenciada.</li>
 <li>SIMONETTI, Richard. <em>Quem Tem Medo da Obsessão?</em> Capítulos 12, “Terreno fértil”, e 26, “O guarda-chuva”. Obra complementar, consultada em paráfrase referenciada.</li>
@@ -325,7 +325,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=35">Voltar à biblioteca.</a>
+<a href="index.html?v=36">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/obsessao-e-desobsessao.pdf">Baixar PDF grátis.</a>
 </div>
 </div>

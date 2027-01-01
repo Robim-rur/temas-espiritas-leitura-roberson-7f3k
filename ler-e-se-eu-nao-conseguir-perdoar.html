@@ -71,10 +71,10 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-/* Marcador no meio de frase: dentro do parágrafo, sem faixa em branco separando a continuação. */
-.pagina-marco.pagina-marco-inline{display:inline-block;margin:0 .35em;font-size:.72em;vertical-align:baseline;scroll-margin-top:150px}
+/* Marcador no meio de frase: referência pequena sobrescrita, sem pílula e sem quebrar a leitura. */
+.pagina-marco.pagina-marco-inline{display:inline;margin:0 .08em 0 .18em;padding:0;border:0;background:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.58em;font-weight:800;line-height:0;letter-spacing:0;color:var(--teal2);vertical-align:super;white-space:nowrap;scroll-margin-top:150px}
 .pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
-.pagina-marco.pagina-marco-inline span{padding:1px 8px}
+.pagina-marco.pagina-marco-inline span{padding:0;border:0;background:none;border-radius:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -98,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=35">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=36">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 19.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -379,7 +379,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Elas servem para examinar os próprios pensamentos e atitudes, uma por dia, com calma, talvez com um caderno ao lado.</p>
 <ul><li>Qual é a mágoa que eu ainda carrego, e há quanto tempo ela mora comigo?</li>
 <li><p>O que essa mágoa tem custado ao meu sono, ao meu humor e à minha saúde?</p></li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="18" id="pagina-18"><span>Página 18 de 19.</span></span>Eu confundo perdão com esquecimento, achando que só perdoei se não lembrar mais?</li>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="18" id="pagina-18" role="note" aria-label="Página 18 de 19." title="Página 18 de 19."><span aria-hidden="true">p.18</span></span>Eu confundo perdão com esquecimento, achando que só perdoei se não lembrar mais?</li>
 <li>Eu confundo perdão com confiança, achando que perdoar me obriga a entregar de novo o que foi traído?</li>
 <li>Eu confundo perdão com reconciliação, achando que só perdoei se voltar a conviver como antes?</li>
 <li>Há alguma justiça ou reparação legítima que eu ainda preciso buscar, sem transformar isso em vingança?</li>
@@ -425,7 +425,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=35">Voltar à biblioteca.</a>
+<a href="index.html?v=36">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/e-se-eu-nao-conseguir-perdoar.pdf">Baixar PDF grátis.</a>
 </div>
 </div>

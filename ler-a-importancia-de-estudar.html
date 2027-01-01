@@ -71,10 +71,10 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-/* Marcador no meio de frase: dentro do parágrafo, sem faixa em branco separando a continuação. */
-.pagina-marco.pagina-marco-inline{display:inline-block;margin:0 .35em;font-size:.72em;vertical-align:baseline;scroll-margin-top:150px}
+/* Marcador no meio de frase: referência pequena sobrescrita, sem pílula e sem quebrar a leitura. */
+.pagina-marco.pagina-marco-inline{display:inline;margin:0 .08em 0 .18em;padding:0;border:0;background:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.58em;font-weight:800;line-height:0;letter-spacing:0;color:var(--teal2);vertical-align:super;white-space:nowrap;scroll-margin-top:150px}
 .pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
-.pagina-marco.pagina-marco-inline span{padding:1px 8px}
+.pagina-marco.pagina-marco-inline span{padding:0;border:0;background:none;border-radius:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -98,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=35">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=36">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 16.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -126,7 +126,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Antes de começar, uma explicação curta sobre como este livro cita as fontes. As citações literais vêm entre aspas, só da Codificação de Allan Kardec, com obra, capítulo e item ou questão, para você conferir. As paráfrases explicam um ensinamento com as nossas palavras, sem aspas, identificadas pelo rótulo “Paráfrase.” e pela fonte indicada embaixo. Os comentários são reflexões desta coleção. Eles não são palavras de Kardec, de Jesus, de Chico Xavier ou de qualquer Espírito, nem a única maneira de compreender os ensinamentos.</p>
 <p>Vamos conversar sobre a ordem de leitura para quem está começando, sobre estudo sozinho e em grupo, sobre o critério de passar tudo pelo crivo da razão e sobre o médium em desenvolvimento, que precisa estudar antes e durante a prática. No fim, a ideia é uma só. Estudo sem prática vira teoria fria. Prática sem estudo vira risco. Juntos, estudo e prática viram caminho.</p>
 <h2>A questão central.</h2>
-<p>Imagine uma moça que começou a frequentar um centro espírita porque perdeu a mãe e não se conformava com a saudade. Na primeira palestra, ouviu falar de vida <span class="pagina-marco pagina-marco-inline" data-pagina="4" id="pagina-4"><span>Página 4 de 16.</span></span>após a morte e saiu consolada. Na segunda, ouviu falar de obsessão e saiu assustada.  Na terceira, alguém comentou sobre mediunidade e ela pensou: será que eu também sou médium? Em casa, procurou vídeos na internet. Um dizia uma coisa, outro dizia o contrário. Um falava com calma, outro gritava certezas. Ela terminou a noite mais confusa do que começou, com medo de dormir e sem saber em quem acreditar.</p>
+<p>Imagine uma moça que começou a frequentar um centro espírita porque perdeu a mãe e não se conformava com a saudade. Na primeira palestra, ouviu falar de vida <span class="pagina-marco pagina-marco-inline" data-pagina="4" id="pagina-4" role="note" aria-label="Página 4 de 16." title="Página 4 de 16."><span aria-hidden="true">p.4</span></span>após a morte e saiu consolada. Na segunda, ouviu falar de obsessão e saiu assustada.  Na terceira, alguém comentou sobre mediunidade e ela pensou: será que eu também sou médium? Em casa, procurou vídeos na internet. Um dizia uma coisa, outro dizia o contrário. Um falava com calma, outro gritava certezas. Ela terminou a noite mais confusa do que começou, com medo de dormir e sem saber em quem acreditar.</p>
 <p>Agora imagine um rapaz que descobriu a mediunidade cedo. Sente calafrios, ouve o nome chamado, tem sonhos que depois acontecem. Um conhecido chamou para uma reunião em casa, sem estudo, sem direção, só com curiosidade. Ele foi. Saiu de lá abalado, com dor de cabeça e uma sensação ruim que durou dias. Depois, num centro sério, ouviu que precisava estudar primeiro, frequentar as reuniões públicas, fazer o Evangelho no Lar e esperar a hora certa. Ele achou aquilo devagar demais. Queria trabalhar logo, ajudar logo, provar logo que tinha dom. Ficou entre a pressa e o medo, sem saber se o estudo era proteção ou enrolação.</p>
 <p>Essas duas cenas mostram a questão central deste livro. Por que estudar é tão importante no Espiritismo? Estudar não atrasa a fé? Não basta sentir, rezar e ter boa intenção? Para quem tem mediunidade, estudar não esfria o dom? E para quem só quer consolo, por que enfrentar livros grossos, com palavras antigas, se a palestra já consola?</p>
 <p>A resposta curta é esta. Sentir é importante, rezar é importante e boa intenção é importante. Mas, sem conhecimento, a gente não sabe o que está sentindo, não sabe a quem está ouvindo e não sabe o que fazer com o que recebe. O estudo não substitui o coração. Ele ilumina o coração. Ele ajuda a separar consolo de ilusão, intuição de imaginação, mediunidade de desequilíbrio, Espírito bom de Espírito enganador e ensinamento sério de frase bonita sem fundamento.</p>
@@ -199,7 +199,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="parafrase"><p>Paráfrase. o Espiritismo toca todas as áreas da vida e pode ser estudado, analisado e praticado com clareza, sem complicação desnecessária, para que o iniciante compreenda os princípios e suas consequências morais.</p><footer>Paráfrase de Richard Simonetti, <em>Conheça o Espiritismo</em>.</footer></blockquote>
 <p>Léon Denis, em <em>Depois da Morte</em>, dedica um capítulo inteiro ao estudo e outro à educação. Para ele, o estudo é fonte de alegria serena, liberta das preocupações vulgares e ajuda a esquecer as tribulações, quando feito com disciplina e elevação.</p>
 <blockquote class="parafrase"><p>Paráfrase. o estudo, feito com constância e elevação, traz alegria serena, liberta a mente das preocupações pequenas e consola nas tribulações, porque amplia a visão da vida e do destino do Espírito.</p><footer>Paráfrase de Léon Denis, <em>Depois da Morte</em>, capítulo 53.</footer></blockquote>
-<p>Cada autor fala de um lugar. Emmanuel chama para a prática. André Luiz mostra a escola do além. Joanna volta o olhar para dentro. Raul Teixeira protege o médium.  <span class="pagina-marco pagina-marco-inline" data-pagina="11" id="pagina-11"><span>Página 11 de 16.</span></span>Simonetti traduz para o iniciante. Léon Denis eleva o estudo a caminho de libertação. Juntos, eles confirmam Kardec. Estudar é educar-se para viver melhor e servir melhor.</p>
+<p>Cada autor fala de um lugar. Emmanuel chama para a prática. André Luiz mostra a escola do além. Joanna volta o olhar para dentro. Raul Teixeira protege o médium.  <span class="pagina-marco pagina-marco-inline" data-pagina="11" id="pagina-11" role="note" aria-label="Página 11 de 16." title="Página 11 de 16."><span aria-hidden="true">p.11</span></span>Simonetti traduz para o iniciante. Léon Denis eleva o estudo a caminho de libertação. Juntos, eles confirmam Kardec. Estudar é educar-se para viver melhor e servir melhor.</p>
 <h3>Médium em desenvolvimento: estudo antes e durante.</h3>
 <p>Quem está desenvolvendo a mediunidade precisa ouvir uma coisa com carinho e firmeza. Sensibilidade não é prontidão. Sentir presença, sonhar, chorar numa reunião ou ter intuição forte não significa estar pronto para trabalhar numa reunião mediúnica. Desenvolvimento mediúnico é processo. Tem etapa, tem direção, tem estudo, tem reforma íntima e tem tempo.</p>
 <p>Antes da prática, o estudo ensina o que é mediunidade, quais são seus tipos, seus limites, seus riscos e suas responsabilidades. Ensina a diferença entre animismo, quando o conteúdo vem do próprio médium, e comunicação de Espírito. Ensina que nem toda sensação é mediunidade e nem todo sofrimento é obsessão. Ensina a procurar médico e psicólogo quando o corpo e a mente pedem cuidado, sem vergonha e sem achar que fé dispensa tratamento.</p>
@@ -209,7 +209,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <h2>Reflexões para a vida.</h2>
 <h3>Na dor, o estudo consola sem enganar.</h3>
 <p>Quem sofre quer resposta. Quer saber por que perdeu quem amava, por que adoeceu, por que o filho se desviou, por que a vida apertou tanto. O estudo não entrega resposta pronta para cada caso, e desconfie de quem promete entregar. O que o estudo faz é dar horizonte. Mostra que a vida não termina na morte, que o sofrimento não é castigo cego, que há lei de causa e efeito, reencarnação, progresso e amparo espiritual. Isso não tira a dor de uma vez. Mas tira o desespero de achar que tudo é injustiça sem sentido.</p>
-<p>Quem estuda sofre diferente. Continua chorando, porque amor chora. Continua sentindo falta, porque saudade é real. Mas não se revolta contra Deus com a mesma <span class="pagina-marco pagina-marco-inline" data-pagina="12" id="pagina-12"><span>Página 12 de 16.</span></span>facilidade, não procura culpado para tudo e não entrega a própria paz a qualquer  promessa de solução rápida. O conhecimento vira chão. Não é chão duro. É chão firme para pisar enquanto o coração se refaz.</p>
+<p>Quem estuda sofre diferente. Continua chorando, porque amor chora. Continua sentindo falta, porque saudade é real. Mas não se revolta contra Deus com a mesma <span class="pagina-marco pagina-marco-inline" data-pagina="12" id="pagina-12" role="note" aria-label="Página 12 de 16." title="Página 12 de 16."><span aria-hidden="true">p.12</span></span>facilidade, não procura culpado para tudo e não entrega a própria paz a qualquer  promessa de solução rápida. O conhecimento vira chão. Não é chão duro. É chão firme para pisar enquanto o coração se refaz.</p>
 <h3>Na família, o estudo melhora a convivência.</h3>
 <p>Muita briga de família nasce de ignorância sobre si e sobre o outro. A gente julga rápido, fala sem pensar, guarda mágoa e chama isso de sinceridade. O estudo espírita, quando entra de verdade, ensina indulgência, perdão, paciência e responsabilidade pelas próprias palavras. Ensina que cada Espírito está num ponto da caminhada e que ninguém muda por grito.</p>
 <p>Isso não resolve todos os conflitos. Há situações que pedem limite, distância, ajuda profissional e até justiça. Estudar não é aceitar abuso em nome da caridade. Estudar  é discernir. É saber quando conversar, quando calar, quando perdoar, quando se afastar e quando procurar ajuda. Conhecimento sem discernimento vira desculpa. Discernimento com amor vira caminho.</p>
@@ -247,7 +247,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <ul>
 <li>O que eu já estudei do Espiritismo com atenção, e o que eu só ouvi falar?</li>
 <li>Eu aceito qualquer mensagem porque emociona, ou passo pelo crivo da razão?</li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="15" id="pagina-15"><span>Página 15 de 16.</span></span>Qual livro da Codificação eu poderia começar ou retomar, um pouco cada dia?</li>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="15" id="pagina-15" role="note" aria-label="Página 15 de 16." title="Página 15 de 16."><span aria-hidden="true">p.15</span></span>Qual livro da Codificação eu poderia começar ou retomar, um pouco cada dia?</li>
 <li>Minha dúvida maior hoje é sobre a Doutrina, sobre mim mesmo ou sobre minha mediunidade?</li>
 <li>Eu estudo para me transformar ou para vencer discussão?</li>
 <li>Quando não entendo, eu pergunto ou finjo que entendi?</li>
@@ -289,7 +289,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=35">Voltar à biblioteca.</a>
+<a href="index.html?v=36">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/a-importancia-de-estudar.pdf">Baixar PDF grátis.</a>
 </div>
 </div>

@@ -71,10 +71,10 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-/* Marcador no meio de frase: dentro do parágrafo, sem faixa em branco separando a continuação. */
-.pagina-marco.pagina-marco-inline{display:inline-block;margin:0 .35em;font-size:.72em;vertical-align:baseline;scroll-margin-top:150px}
+/* Marcador no meio de frase: referência pequena sobrescrita, sem pílula e sem quebrar a leitura. */
+.pagina-marco.pagina-marco-inline{display:inline;margin:0 .08em 0 .18em;padding:0;border:0;background:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.58em;font-weight:800;line-height:0;letter-spacing:0;color:var(--teal2);vertical-align:super;white-space:nowrap;scroll-margin-top:150px}
 .pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
-.pagina-marco.pagina-marco-inline span{padding:1px 8px}
+.pagina-marco.pagina-marco-inline span{padding:0;border:0;background:none;border-radius:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -98,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=35">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=36">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 16.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -177,7 +177,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="citacao"><p>“Sim, conforme a afeição que lhes votava e a que eles lhe consagravam.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte segunda, capítulo III, questão 160.</p></blockquote>
 <p>Conforme a afeição. O reencontro, na Doutrina, não é um sorteio nem uma fila sem rosto. Ele passa pelo afeto. Quem amou e foi amado tende a se reencontrar, a ser recebido, a ajudar e a ser ajudado na travessia. A mesma resposta diz, em paráfrase, que muitas vezes os conhecidos vêm receber quem chega e ajudam no desligamento das faixas da matéria.</p>
-<p>E o amor que ligava duas pessoas aqui não fica para trás com o corpo. A questão 297, no capítulo VI da parte segunda, pergunta se a afeição mútua que dois seres se <span class="pagina-marco pagina-marco-inline" data-pagina="7" id="pagina-7"><span>Página 7 de 16.</span></span>consagraram na Terra continua no mundo dos Espíritos. A resposta distingue o afeto verdadeiro do vínculo só físico e afirma o seguinte.</p>
+<p>E o amor que ligava duas pessoas aqui não fica para trás com o corpo. A questão 297, no capítulo VI da parte segunda, pergunta se a afeição mútua que dois seres se <span class="pagina-marco pagina-marco-inline" data-pagina="7" id="pagina-7" role="note" aria-label="Página 7 de 16." title="Página 7 de 16."><span aria-hidden="true">p.7</span></span>consagraram na Terra continua no mundo dos Espíritos. A resposta distingue o afeto verdadeiro do vínculo só físico e afirma o seguinte.</p>
 <blockquote class="citacao"><p>“As afeições entre os Espíritos são mais sólidas e duráveis do que na Terra, porque não se acham subordinadas aos caprichos dos interesses materiais e do amor-próprio.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte segunda, capítulo VI, questão 297.</p></blockquote>
 <p>Mais sólidas e duráveis. Aqui, o amor tropeça no cansaço, no dinheiro curto, no orgulho e na falta de tempo. Lá, livre dessas amarras, a afeição verdadeira se mostra com mais clareza. Isso não quer dizer que todo relacionamento difícil vire, de repente, uma história perfeita. Quer dizer que o amor de verdade não depende do corpo para continuar existindo.</p>
@@ -221,7 +221,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Guarde também isto. Ninguém precisa pagar para que quem partiu descanse. A prece sincera, a lembrança carinhosa e o bem feito em nome da pessoa amada já são, para a Doutrina, ajuda real e gratuita. Quem cobra pela sua dor está vendendo o que não lhe pertence.</p>
 <h2>Entendendo a lição.</h2>
 <h3>Saudade não é falta de fé.</h3>
-<p>Talvez você já tenha ouvido, ou já tenha pensado sozinho, que se tivesse mais fé não estaria sofrendo tanto. <span class="pagina-marco pagina-marco-inline" data-pagina="10" id="pagina-10"><span>Página 10 de 16.</span></span>Que espírita de verdade aceita a morte com alegria. Que chorar atrapalha quem partiu. Que a saudade é apego e apego é atraso.</p>
+<p>Talvez você já tenha ouvido, ou já tenha pensado sozinho, que se tivesse mais fé não estaria sofrendo tanto. <span class="pagina-marco pagina-marco-inline" data-pagina="10" id="pagina-10" role="note" aria-label="Página 10 de 16." title="Página 10 de 16."><span aria-hidden="true">p.10</span></span>Que espírita de verdade aceita a morte com alegria. Que chorar atrapalha quem partiu. Que a saudade é apego e apego é atraso.</p>
 <p>Vamos olhar para isso com calma, porque essa ideia machuca muita gente boa.</p>
 <p>Fé não é anestesia. Acreditar que a vida continua não apaga a falta que a pessoa faz na mesa, na cama, na conversa e no abraço. Um pai pode ter certeza do reencontro e, ainda assim, chorar ao passar pela porta do quarto do filho. Uma viúva pode confiar em Deus e, ainda assim, acordar de madrugada procurando a mão do marido. Isso não é contradição. É amor sentindo a ausência do corpo, enquanto a fé sustenta a esperança do espírito.</p>
 <p>A própria Doutrina chama a dor da perda de legítima, como vimos na questão 934. E Jesus, na frase que abre o capítulo V, promete consolo a quem chora, e não cobrança a quem chora. Se chorar fosse falta de fé, a promessa seria outra.</p>
@@ -256,7 +256,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <h3>A cadeira vazia e as datas difíceis.</h3>
 <p>O luto tem endereço e tem calendário.</p>
 <p>O endereço é a cadeira vazia, o lugar na mesa, o banco da igreja, o lado do sofá. O calendário é o aniversário da pessoa, o aniversário de casamento, o Dia das Mães, o  Dia dos Pais, o Natal, o Ano Novo e a data da partida, que o corpo parece lembrar antes da cabeça.</p>
-<p>Nessas datas, não se cobre uma atuação. Você pode ir ao almoço da família e ficar pouco tempo. Pode não ir e explicar, com simplicidade, que este ano ainda não dá. Pode criar um jeito novo de marcar o dia, acender uma vela, fazer a receita que a pessoa gostava, visitar um lugar bonito, doar alguma coisa em nome dela ou <span class="pagina-marco pagina-marco-inline" data-pagina="13" id="pagina-13"><span>Página 13 de 16.</span></span>simplesmente fazer uma prece e descansar. Não existe ritual obrigatório. Existe o que ajuda você a atravessar o dia sem se violentar.</p>
+<p>Nessas datas, não se cobre uma atuação. Você pode ir ao almoço da família e ficar pouco tempo. Pode não ir e explicar, com simplicidade, que este ano ainda não dá. Pode criar um jeito novo de marcar o dia, acender uma vela, fazer a receita que a pessoa gostava, visitar um lugar bonito, doar alguma coisa em nome dela ou <span class="pagina-marco pagina-marco-inline" data-pagina="13" id="pagina-13" role="note" aria-label="Página 13 de 16." title="Página 13 de 16."><span aria-hidden="true">p.13</span></span>simplesmente fazer uma prece e descansar. Não existe ritual obrigatório. Existe o que ajuda você a atravessar o dia sem se violentar.</p>
 <p>Também ajuda avisar as pessoas próximas. Muita gente não sabe o que dizer e acaba dizendo o que machuca, ou some com medo de incomodar. Dizer o que você precisa, hoje eu quero companhia, hoje eu quero silêncio, pode falar o nome dela  comigo, eu gosto de ouvir histórias dela, facilita para todo mundo. Falar o nome de quem partiu não faz mal. Para muita gente enlutada, o maior medo é que o mundo esqueça. Ouvir o nome dito com carinho é uma forma de consolo.</p>
 <p>E quando a data difícil passar e você perceber que sobreviveu a ela, reconheça isso. Não como vitória sobre a saudade, porque saudade não é inimiga. Como prova de que a vida, devagar, está encontrando um novo arranjo ao redor da falta.</p>
 <h3>Roupas, objetos, contas e inventário.</h3>
@@ -284,7 +284,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <li>Que data difícil está se aproximando e como você gostaria de atravessá-la, do seu jeito?</li>
 <li>Há algum objeto, roupa ou papel que pede uma decisão, e qual seria o primeiro passo pequeno para cuidar disso?</li>
 <li>Quem são as pessoas com quem você pode falar o nome de quem partiu, sem medo de incomodar?</li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="15" id="pagina-15"><span>Página 15 de 16.</span></span>O seu corpo está pedindo algum cuidado que você tem adiado, como sono,</li></ul>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="15" id="pagina-15" role="note" aria-label="Página 15 de 16." title="Página 15 de 16."><span aria-hidden="true">p.15</span></span>O seu corpo está pedindo algum cuidado que você tem adiado, como sono,</li></ul>
 <ul><li>comida, exame ou ajuda profissional?</li>
 <li>Que bem pequeno você poderia fazer, em nome de quem partiu, para o amor continuar trabalhando no mundo?</li>
 <li><p>Quando a alegria voltar por alguns minutos, você consegue recebê-la sem culpa, como parte da vida que segue?</p></li></ul>
@@ -317,7 +317,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=35">Voltar à biblioteca.</a>
+<a href="index.html?v=36">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/e-agora-como-viver-com-essa-saudade.pdf">Baixar PDF grátis.</a>
 </div>
 </div>

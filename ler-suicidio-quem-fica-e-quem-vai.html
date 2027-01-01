@@ -71,10 +71,10 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-/* Marcador no meio de frase: dentro do parágrafo, sem faixa em branco separando a continuação. */
-.pagina-marco.pagina-marco-inline{display:inline-block;margin:0 .35em;font-size:.72em;vertical-align:baseline;scroll-margin-top:150px}
+/* Marcador no meio de frase: referência pequena sobrescrita, sem pílula e sem quebrar a leitura. */
+.pagina-marco.pagina-marco-inline{display:inline;margin:0 .08em 0 .18em;padding:0;border:0;background:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.58em;font-weight:800;line-height:0;letter-spacing:0;color:var(--teal2);vertical-align:super;white-space:nowrap;scroll-margin-top:150px}
 .pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
-.pagina-marco.pagina-marco-inline span{padding:1px 8px}
+.pagina-marco.pagina-marco-inline span{padding:0;border:0;background:none;border-radius:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -98,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=35">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=36">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 17.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -126,7 +126,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Antes de começar, uma explicação curta sobre como este livro cita as fontes. As citações literais vêm entre aspas, só da Codificação de Allan Kardec, com obra, capítulo e item ou questão, para você conferir. As paráfrases explicam um ensinamento de autores complementares com as nossas palavras, sem aspas, identificadas pelo rótulo curto “Paráfrase.” e pela fonte indicada embaixo. Os comentários são reflexões desta coleção. Eles não são palavras de Kardec, de Jesus, de Chico Xavier ou de qualquer Espírito, nem a única maneira de compreender os ensinamentos.</p>
 <p>A ideia que atravessa estas páginas é simples. Quem pensa em desistir da vida não é uma pessoa perdida, nem uma pessoa indigna. É uma pessoa em sofrimento, muitas vezes doente, que precisa ser ouvida, protegida e ajudada. Quem ama essa pessoa não é culpado, nem tem a obrigação de salvá-la sozinho. E quem morreu por suicídio não está fora do alcance da misericórdia de Deus. Há socorro, há aprendizado e há recomeço, nesta vida e na vida espiritual.</p>
 <h2>A questão central.</h2>
-<p>Imagine uma mulher que, por fora, parece dar conta de tudo. Trabalha, cuida da casa, responde às mensagens, sorri nas fotos. Por dentro, há meses ela dorme mal, <span class="pagina-marco pagina-marco-inline" data-pagina="4" id="pagina-4"><span>Página 4 de 17.</span></span>acorda cansada, perdeu o gosto pelas coisas e sente um peso que não sabe explicar.  Um dia, ela pensa que, se sumisse, o peso acabaria. Depois sente vergonha do próprio pensamento, acha que é falta de fé e guarda tudo em silêncio, com medo de assustar a família e de ser julgada.</p>
+<p>Imagine uma mulher que, por fora, parece dar conta de tudo. Trabalha, cuida da casa, responde às mensagens, sorri nas fotos. Por dentro, há meses ela dorme mal, <span class="pagina-marco pagina-marco-inline" data-pagina="4" id="pagina-4" role="note" aria-label="Página 4 de 17." title="Página 4 de 17."><span aria-hidden="true">p.4</span></span>acorda cansada, perdeu o gosto pelas coisas e sente um peso que não sabe explicar.  Um dia, ela pensa que, se sumisse, o peso acabaria. Depois sente vergonha do próprio pensamento, acha que é falta de fé e guarda tudo em silêncio, com medo de assustar a família e de ser julgada.</p>
 <p>Imagine também o marido dela. Ele percebe que ela anda calada, deixou de sair e chora escondido. Quer ajudar, mas tem medo de dizer a palavra errada. Às vezes tenta animar com frases prontas. Às vezes fica bravo, porque o medo vira impaciência. À noite, reza pedindo que Deus tire aquilo dela, mas não sabe se deve procurar médico, psicólogo ou o CAPS.</p>
 <p>E imagine, numa outra casa, uma mãe que perdeu o filho. Ela repete a última conversa na cabeça e procura o sinal que não viu. Pergunta onde errou. Quer saber se o filho está sofrendo, se Deus o perdoou, se a prece dela chega até ele e se pode fazer alguma coisa por ele agora. Ao mesmo tempo, tem medo de ouvir uma resposta dura demais.</p>
 <p>A pergunta central deste livro pode ser dita assim. E se eu não quiser mais viver? O que o Espiritismo ensina sobre essa dor, sobre a vida que continua depois da morte do corpo e sobre as consequências de interromper a própria existência? Como conversar com quem está em risco, o que dizer, o que evitar e onde buscar ajuda? E como quem fica pode atravessar o luto sem culpa, e o que pode fazer, com amor, por quem desencarnou pelo suicídio?</p>
@@ -136,7 +136,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>O Espiritismo parte de uma certeza que muda a maneira de olhar para este tema. A vida não acaba com a morte do corpo. O Espírito continua existindo, com sua consciência, suas lembranças, seus afetos e também com as dores que ainda não foram cuidadas. Por isso, interromper a própria vida não é apagar a existência. É interromper uma etapa dela, sem resolver o que estava doendo por dentro.</p>
 <p>Em <em>O Livro dos Espíritos</em>, quarta parte, capítulo I, intitulado “Desgosto da vida. Suicídio.”, Kardec pergunta, na questão 944, se o homem tem o direito de dispor da sua vida. A resposta registrada é direta.</p>
 <blockquote class="citacao"><p>“Não; só a Deus assiste esse direito. O suicídio voluntário importa numa transgressão desta lei.”</p><footer>Allan Kardec, <em>O Livro dos Espíritos</em>, quarta parte, capítulo I, questão 944.</footer></blockquote>
-<p>Repare que a resposta fala da lei da vida, não do valor da pessoa. Ela afirma que a existência corporal tem um sentido, que não somos donos absolutos do tempo de <span class="pagina-marco pagina-marco-inline" data-pagina="5" id="pagina-5"><span>Página 5 de 17.</span></span>viver e que encurtar esse tempo por vontade própria contraria essa lei. Isso é o ensinamento doutrinário, e este livro não o enfraquece. </p>
+<p>Repare que a resposta fala da lei da vida, não do valor da pessoa. Ela afirma que a existência corporal tem um sentido, que não somos donos absolutos do tempo de <span class="pagina-marco pagina-marco-inline" data-pagina="5" id="pagina-5" role="note" aria-label="Página 5 de 17." title="Página 5 de 17."><span aria-hidden="true">p.5</span></span>viver e que encurtar esse tempo por vontade própria contraria essa lei. Isso é o ensinamento doutrinário, e este livro não o enfraquece. </p>
 <p>Mas repare também no que a resposta não faz. Ela não autoriza ninguém a julgar uma pessoa concreta, a apontar o dedo para uma família ou a declarar o destino eterno de quem morreu. Saber que uma lei foi transgredida não é o mesmo que conhecer todas as circunstâncias de um coração. Quem conhece por inteiro a dor, a doença, o medo e a consciência de cada pessoa é Deus. A nós cabe estudar, prevenir, acolher e orar.</p>
 <h3>Consciência diminuída pede cuidado, não rótulo.</h3>
 <p>Logo depois, na questão 944a, Kardec pergunta pelo caso de quem não sabe o que faz, de quem age sem consciência plena do ato. A ideia registrada ali é a de que, quando a pessoa não tem consciência do que faz, não há a mesma responsabilidade de quem age com plena lucidez. Este livro apresenta essa ideia em paráfrase, com linguagem atual, porque a palavra usada no século XIX virou rótulo que machuca. Nós não vamos rotular pessoa nenhuma.</p>
@@ -168,7 +168,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Desgosto da vida não é frescura, não é preguiça e não é falta de gratidão. É sinal de sofrimento que precisa ser levado a sério. Quem ouve uma pessoa dizer que não aguenta mais, que queria sumir, que seria melhor se não estivesse aqui, deve escutar sem rir, sem mudar de assunto e sem responder com bronca. Muitas vezes, a pessoa está testando se pode confiar. Se encontra acolhimento, pode contar mais. Se encontra julgamento, aprende a esconder melhor, e o risco aumenta no silêncio.</p>
 <p>Desespero também não é escolha fria. É estreitamento. A dor ocupa tanto espaço na cabeça que as saídas somem da vista. A pessoa pode até saber, em teoria, que existem CAPS, médico, psicólogo e CVV, mas, no momento de maior aperto, não consegue enxergar passo nenhum. Por isso, ajuda concreta importa tanto. Acompanhar, ligar junto, marcar a consulta, ficar por perto, tirar a pessoa do isolamento. Quem está em desespero precisa de ponte, não de sermão.</p>
 <h3>Doença mental pede tratamento, não acusação.</h3>
-<p>Este livro não diagnostica ninguém. Só um profissional de saúde, avaliando a pessoa, pode dizer se há depressão, ansiedade, transtorno bipolar, esquizofrenia,  <span class="pagina-marco pagina-marco-inline" data-pagina="8" id="pagina-8"><span>Página 8 de 17.</span></span>trauma, dependência de álcool ou de outras drogas ou outra condição. Mas é importante saber, de forma geral, que doenças mentais existem, são tratáveis e podem aumentar muito o sofrimento e o risco quando não são cuidadas.</p>
+<p>Este livro não diagnostica ninguém. Só um profissional de saúde, avaliando a pessoa, pode dizer se há depressão, ansiedade, transtorno bipolar, esquizofrenia,  <span class="pagina-marco pagina-marco-inline" data-pagina="8" id="pagina-8" role="note" aria-label="Página 8 de 17." title="Página 8 de 17."><span aria-hidden="true">p.8</span></span>trauma, dependência de álcool ou de outras drogas ou outra condição. Mas é importante saber, de forma geral, que doenças mentais existem, são tratáveis e podem aumentar muito o sofrimento e o risco quando não são cuidadas.</p>
 <p>Depressão não é tristeza comum de um dia ruim. Pode durar semanas ou meses, com tristeza ou vazio persistente, perda de interesse, cansaço, alteração de sono e de apetite, dificuldade de concentração, culpa exagerada e pensamentos de morte. Ansiedade intensa, uso de álcool e de outras drogas, falta de sono, dor crônica e luto recente também pesam e podem aumentar o risco. </p>
 <p>Nada disso é castigo. Nada disso prova débito de vida passada. Sofrimento não é sentença sobre o valor de uma pessoa, e este livro não atribui a dor de ninguém a uma culpa antiga que não podemos conhecer. O Espiritismo ensina que somos Espíritos em evolução, com história longa, mas isso não autoriza apontar a causa concreta do sofrimento de uma pessoa concreta. Quem faz isso, em nome da espiritualidade, está inventando explicação e aumentando a culpa de quem já está machucado.</p>
 <h3>Influência espiritual com equilíbrio, sem rotular.</h3>
@@ -229,7 +229,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <li>Conversar com pessoas de confiança, sem precisar contar tudo para todo mundo.</li>
 <li>Procurar terapia, grupo de enlutados ou grupo de apoio, onde a sua dor não precise ser explicada do zero.</li>
 <li>Buscar uma casa espírita séria, se desejar, para estudo, prece e acolhimento sem cobrança e sem promessa de mensagem.</li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="12" id="pagina-12"><span>Página 12 de 17.</span></span>Guardar fotos e objetos com carinho, no seu tempo, sem obrigação de desfazer tudo de uma vez nem de manter tudo intocado para sempre.</li>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="12" id="pagina-12" role="note" aria-label="Página 12 de 17." title="Página 12 de 17."><span aria-hidden="true">p.12</span></span>Guardar fotos e objetos com carinho, no seu tempo, sem obrigação de desfazer tudo de uma vez nem de manter tudo intocado para sempre.</li>
 <li>Escrever uma carta para quem partiu, dizendo o que ficou guardado, se isso fizer bem, e guardar ou descartar a carta como você decidir.</li>
 <li><p>Marcar as datas difíceis com um gesto simples de amor, como uma prece, uma visita, uma flor ou uma caridade em nome da pessoa.</p></li>
 <li>Pedir ajuda profissional quando a dor passar do que você consegue sustentar sozinho.</li>
@@ -263,7 +263,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <li>Tenho guardado em silêncio uma dor que já passou do que consigo sustentar sozinho?</li>
 <li>Sei a quem procurar na hora em que a dor apertar, com telefone e passo seguinte combinados?</li>
 <li>Conheço o CVV pelo 188, o CAPS e o posto de saúde da minha cidade?</li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="15" id="pagina-15"><span>Página 15 de 17.</span></span>Tenho tratado também o corpo e a mente, com sono, alimentação, avaliação e acompanhamento quando necessário?</li>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="15" id="pagina-15" role="note" aria-label="Página 15 de 17." title="Página 15 de 17."><span aria-hidden="true">p.15</span></span>Tenho tratado também o corpo e a mente, com sono, alimentação, avaliação e acompanhamento quando necessário?</li>
 <li>Já ouvi que a minha dor é falta de fé e passei a acreditar nisso como acusação?</li>
 <li><p>Consigo separar sofrimento de castigo e doença de culpa?</p></li>
 <li>Percebo sinais de alerta em alguém perto de mim e tenho adiado a conversa por medo?</li>
@@ -303,7 +303,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <li>KARDEC, Allan. <em>O Evangelho Segundo o Espiritismo</em>. Capítulo V, “Bem-aventurados os aflitos.”, itens 14 a 17. Capítulo XXVIII, “Coletânea de preces espíritas.”, itens 71 e 72.</li>
 <li>KARDEC, Allan. <em>O Céu e o Inferno</em>. Segunda parte, capítulo V, “Suicidas.”, ensinamento geral em paráfrase cuidadosa, sem reprodução dos casos narrados.</li>
 <li>XAVIER, Francisco Cândido. <em>O Consolador</em>. Pelo Espírito Emmanuel. Questão 154, em paráfrase restrita, sem detalhe de método.</li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="17" id="pagina-17"><span>Página 17 de 17.</span></span>XAVIER, Francisco Cândido. <em>No Mundo Maior</em>. Pelo Espírito André Luiz. Capítulo 13, “Psicose afetiva.”, em paráfrase referenciada.</li>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="17" id="pagina-17" role="note" aria-label="Página 17 de 17." title="Página 17 de 17."><span aria-hidden="true">p.17</span></span>XAVIER, Francisco Cândido. <em>No Mundo Maior</em>. Pelo Espírito André Luiz. Capítulo 13, “Psicose afetiva.”, em paráfrase referenciada.</li>
 <li><p>XAVIER, Francisco Cândido. <em>Missionários da Luz</em>. Pelo Espírito André Luiz. Capítulo 11, “Intercessão.”, em paráfrase referenciada.</p></li>
 <li>SIMONETTI, Richard. <em>Suicídio: tudo o que você precisa saber.</em> Partes “Efeitos.”, “Causas.”, “Ajuda.” e “Profilaxia.”, em paráfrase referenciada.</li>
 <li>FRANCO, Divaldo Pereira. <em>Receitas de paz</em>. Pelo Espírito Joanna de Ângelis. Capítulo 17, “Loucura e suicídio.”, em paráfrase referenciada.</li>
@@ -316,7 +316,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=35">Voltar à biblioteca.</a>
+<a href="index.html?v=36">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/suicidio-quem-fica-e-quem-vai.pdf">Baixar PDF grátis.</a>
 </div>
 </div>

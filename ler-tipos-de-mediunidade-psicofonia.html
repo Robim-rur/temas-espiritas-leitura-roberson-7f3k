@@ -71,10 +71,10 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-/* Marcador no meio de frase: dentro do parágrafo, sem faixa em branco separando a continuação. */
-.pagina-marco.pagina-marco-inline{display:inline-block;margin:0 .35em;font-size:.72em;vertical-align:baseline;scroll-margin-top:150px}
+/* Marcador no meio de frase: referência pequena sobrescrita, sem pílula e sem quebrar a leitura. */
+.pagina-marco.pagina-marco-inline{display:inline;margin:0 .08em 0 .18em;padding:0;border:0;background:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.58em;font-weight:800;line-height:0;letter-spacing:0;color:var(--teal2);vertical-align:super;white-space:nowrap;scroll-margin-top:150px}
 .pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
-.pagina-marco.pagina-marco-inline span{padding:1px 8px}
+.pagina-marco.pagina-marco-inline span{padding:0;border:0;background:none;border-radius:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -98,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=35">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=36">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 19.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -222,7 +222,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>A ideia de observar o que se fala, e não apenas por quem se fala, combina com Kardec e protege contra dois erros. O primeiro é desprezar uma palavra boa porque veio por pessoa simples. O segundo é aceitar uma palavra má porque veio por pessoa conhecida. O critério continua sendo o conteúdo e os frutos.</p>
 <p>Zalmino Zimmermann, em <em>Teoria da Mediunidade</em>, capítulo VIII, organiza o estudo da psicofonia e dos graus de consciência como classificação didática posterior.</p>
 <blockquote class="parafrase"><p>Paráfrase. A psicofonia é a aptidão mediúnica que permite a comunicação oral dos Espíritos, podendo ser consciente, semiconsciente ou inconsciente conforme o estado do médium, e ordinária ou xenoglóssica conforme a língua, sem que o Espírito entre no corpo do médium ou o tome, pois há interação transitória e uso dos recursos intelectuais e verbais do próprio médium.</p><footer>Paráfrase de Zalmino Zimmermann, <em>Teoria da Mediunidade</em>, capítulo VIII.</footer></blockquote>
-<p>Zimmermann também alerta, no mesmo capítulo, que resistência, desconfiança, interferência de Espíritos menos esclarecidos e mistura das ideias do médium <span class="pagina-marco pagina-marco-inline" data-pagina="13" id="pagina-13"><span>Página 13 de 19.</span></span>podem prejudicar a autenticidade da transmissão. Dificilmente há fidelidade total. Por isso, educação e disciplina do medianeiro são indispensáveis. Essa honestidade ajuda o leitor. Comunicação mediúnica não é gravação perfeita. É transmissão humana, com filtro, limite e necessidade de exame.</p>
+<p>Zimmermann também alerta, no mesmo capítulo, que resistência, desconfiança, interferência de Espíritos menos esclarecidos e mistura das ideias do médium <span class="pagina-marco pagina-marco-inline" data-pagina="13" id="pagina-13" role="note" aria-label="Página 13 de 19." title="Página 13 de 19."><span aria-hidden="true">p.13</span></span>podem prejudicar a autenticidade da transmissão. Dificilmente há fidelidade total. Por isso, educação e disciplina do medianeiro são indispensáveis. Essa honestidade ajuda o leitor. Comunicação mediúnica não é gravação perfeita. É transmissão humana, com filtro, limite e necessidade de exame.</p>
 <h3>Falar em língua desconhecida não é troféu.</h3>
 <p>De vez em quando, alguém conta que um médium falou em língua que não conhecia, com sotaque antigo ou palavras que ninguém na sala entendeu. O fato impressiona e logo vira prova, para uns, de Espírito elevado e, para outros, de fraude. Kardec é mais sóbrio.</p>
 <p>No capítulo XVI, item 190, ele coloca os médiuns poliglotas, capazes de falar ou escrever em línguas desconhecidas, entre as aptidões raras. No capítulo XIX, item 224, explica, em paráfrase, que o Espírito compreende o pensamento além das línguas, mas precisa do instrumento do médium para exprimir esse pensamento, e os órgãos e a memória do médium limitam a transmissão. Por isso, comunicações em língua estranha são acidentais e não devem ser provocadas por curiosidade ou como teste.</p>
@@ -256,7 +256,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>O caminho do meio é o da prudência. Sofrimento persistente merece avaliação de saúde, sempre. Cuidar da saúde não impede cuidar da vida espiritual. Uma pessoa pode fazer tratamento, tomar o remédio receitado, ir à terapia e, ao mesmo tempo, rezar, estudar e frequentar uma casa espírita séria. Quem manda escolher entre médico e fé está pedindo o que nem Kardec pediu.</p>
 <h3>Criança não é instrumento de curiosidade.</h3>
 <p>Criança e adolescente que falam coisas estranhas, têm sonhos marcantes ou sensibilidade aguçada merecem acolhimento, não rótulo. Kardec adverte, no capítulo XVIII, itens 221 e 222, sobre inconvenientes e perigos da mediunidade e sobre não desenvolver a faculdade em crianças.</p>
-<p>Nada de colocar criança em reunião de adultos para falar por Espírito, filmar para rede social, pedir recado de falecido ou transformar sensibilidade em atração da família. Criança precisa brincar, estudar, dormir bem, ser ouvida com carinho e, se houver sofrimento, mudança de comportamento ou medo persistente, ser avaliada <span class="pagina-marco pagina-marco-inline" data-pagina="16" id="pagina-16"><span>Página 16 de 19.</span></span>por profissionais de saúde e educação. Mediunidade não é brinquedo e infância não é palco.</p>
+<p>Nada de colocar criança em reunião de adultos para falar por Espírito, filmar para rede social, pedir recado de falecido ou transformar sensibilidade em atração da família. Criança precisa brincar, estudar, dormir bem, ser ouvida com carinho e, se houver sofrimento, mudança de comportamento ou medo persistente, ser avaliada <span class="pagina-marco pagina-marco-inline" data-pagina="16" id="pagina-16" role="note" aria-label="Página 16 de 19." title="Página 16 de 19."><span aria-hidden="true">p.16</span></span>por profissionais de saúde e educação. Mediunidade não é brinquedo e infância não é palco.</p>
 <h2>Reflexões para a vida.</h2>
 <h3>Na reunião, assistindo.</h3>
 <p>Quem assiste a uma fala mediúnica também tem responsabilidade. Não é plateia de espetáculo. É gente diante de gente, e de um comunicante que, segundo a Doutrina, também pode estar sofrendo.</p>
@@ -287,7 +287,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <li>Quando ouço uma fala mediúnica, julgo pelo conteúdo ou só pela voz, pelo nome e pela emoção?</li>
 <li>Eu já confundi psicofonia com incorporação e imaginei um Espírito morando no corpo do médium?</li>
 <li>Se sinto vontade de falar, já procurei estudo e orientação séria ou tentei sozinho, por vídeo e curiosidade?</li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="18" id="pagina-18"><span>Página 18 de 19.</span></span>Aceito exame e observação ou só aceito elogio?</li>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="18" id="pagina-18" role="note" aria-label="Página 18 de 19." title="Página 18 de 19."><span aria-hidden="true">p.18</span></span>Aceito exame e observação ou só aceito elogio?</li>
 <li>Já pedi recado na hora para decidir assunto de família, dinheiro, saúde ou justiça?</li>
 <li>Compartilho vídeos e áudios de comunicação sem saber se houve autorização e contexto?</li>
 <li>Cuido do sono, do corpo e da mente ou espero que a mediunidade resolva o que é cuidado de saúde?</li>
@@ -326,7 +326,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=35">Voltar à biblioteca.</a>
+<a href="index.html?v=36">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/tipos-de-mediunidade-psicofonia.pdf">Baixar PDF grátis.</a>
 </div>
 </div>

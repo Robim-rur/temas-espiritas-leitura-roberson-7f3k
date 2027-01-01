@@ -71,10 +71,10 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-/* Marcador no meio de frase: dentro do parágrafo, sem faixa em branco separando a continuação. */
-.pagina-marco.pagina-marco-inline{display:inline-block;margin:0 .35em;font-size:.72em;vertical-align:baseline;scroll-margin-top:150px}
+/* Marcador no meio de frase: referência pequena sobrescrita, sem pílula e sem quebrar a leitura. */
+.pagina-marco.pagina-marco-inline{display:inline;margin:0 .08em 0 .18em;padding:0;border:0;background:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.58em;font-weight:800;line-height:0;letter-spacing:0;color:var(--teal2);vertical-align:super;white-space:nowrap;scroll-margin-top:150px}
 .pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
-.pagina-marco.pagina-marco-inline span{padding:1px 8px}
+.pagina-marco.pagina-marco-inline span{padding:0;border:0;background:none;border-radius:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -98,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=35">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=36">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 20.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -190,7 +190,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>E <em>O Livro dos Espíritos</em>, na questão 727, diz a mesma coisa com uma frase que vale guardar.</p>
 <blockquote class="citacao"><p>“Contra os perigos e os sofrimentos é que o instinto de conservação foi dado a todos os seres. Fustigai o vosso espírito e não o vosso corpo, mortificai o vosso orgulho, sufocai o vosso egoísmo, que se assemelha a uma serpente a vos roer o coração,  e fareis muito mais pelo vosso adiantamento do que infligindo-vos rigores que já não são deste século.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte terceira, capítulo V, questão 727.</p></blockquote>
-<p>Em palavras de hoje, o trabalho espiritual é sobre o orgulho, o egoísmo e as atitudes, não sobre castigar o corpo. Abandonar remédio por conta própria, recusar exame, <span class="pagina-marco pagina-marco-inline" data-pagina="8" id="pagina-8"><span>Página 8 de 20.</span></span>adiar cirurgia necessária ou trocar tratamento por promessa milagrosa não é fé. É risco, e risco desnecessário.</p>
+<p>Em palavras de hoje, o trabalho espiritual é sobre o orgulho, o egoísmo e as atitudes, não sobre castigar o corpo. Abandonar remédio por conta própria, recusar exame, <span class="pagina-marco pagina-marco-inline" data-pagina="8" id="pagina-8" role="note" aria-label="Página 8 de 20." title="Página 8 de 20."><span aria-hidden="true">p.8</span></span>adiar cirurgia necessária ou trocar tratamento por promessa milagrosa não é fé. É risco, e risco desnecessário.</p>
 <p>As obras complementares dizem o mesmo, cada uma do seu jeito. Joanna de Ângelis, em <em>Plenitude</em>, capítulo VIII, reconhece que as terapias convencionais ajudam na recuperação e na manutenção relativa da saúde, e trata o equilíbrio entre o psiquismo e o corpo como parte do caminho, sem dispensar o cuidado médico. Emmanuel, na lição “Enfermidade”, de <em>Caminho Espírita</em>, afirma, em paráfrase, que ninguém deve cultivar desequilíbrio no corpo com a desculpa de purificar a vida interior, porque o corpo é instrumento de serviço que deve ser assistido e restaurado sempre que necessário.</p>
 <p>Portanto, guarde isto com carinho. Ir ao médico cedo é atitude espiritual. Seguir o tratamento é atitude espiritual. Pedir uma segunda opinião, quando algo não ficou claro, é atitude espiritual. Não abandonar o remédio porque alguém disse que fé de verdade dispensa remédio também é atitude espiritual, e das mais importantes.</p>
 <p>Fé, prece e passe acompanham. Não substituem.</p>
@@ -204,7 +204,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte quarta, capítulo I, questão 920.</p></blockquote>
 <p>Depende da pessoa suavizar os próprios males. Suavizar é palavra bonita e prática. É tomar o remédio na hora, é dormir o que der, é pedir ajuda antes de desabar, é aceitar a carona para a consulta, é dizer para a família que hoje a dor está maior e que você precisa de silêncio. Nada disso é falta de resignação. Tudo isso é resignação bem entendida, porque é cuidar do que está ao alcance.</p>
 <p>A questão 927 ajuda a colocar os pés no chão, ao dizer o que é, de verdade, a infelicidade.</p>
-<blockquote class="citacao"><p>“Verdadeiramente infeliz o homem só o é quando sofre a <span class="pagina-marco pagina-marco-inline" data-pagina="9" id="pagina-9"><span>Página 9 de 20.</span></span>falta do necessário à vida e à saúde do corpo.”
+<blockquote class="citacao"><p>“Verdadeiramente infeliz o homem só o é quando sofre a <span class="pagina-marco pagina-marco-inline" data-pagina="9" id="pagina-9" role="note" aria-label="Página 9 de 20." title="Página 9 de 20."><span aria-hidden="true">p.9</span></span>falta do necessário à vida e à saúde do corpo.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte quarta, capítulo I, questão 927.</p></blockquote>
 <p>Falta do necessário à vida e à saúde do corpo. Isso inclui remédio que não pode faltar, exame que não pode esperar, transporte para chegar ao hospital, comida  adequada, descanso. Buscar essas coisas, inclusive pelos direitos que a lei garante, pelo posto de saúde, pelo benefício, pela ajuda da comunidade, não é materialismo. É cuidar da vida, que é o bem que Deus nos confiou.</p>
 <p>Então, se um dia disserem a você que pessoa resignada não corre atrás de remédio, de benefício ou de vaga no tratamento, desconfie. Resignação não é passividade. É serenidade para lutar sem se destruir por dentro.</p>
@@ -244,7 +244,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <h3>E se eu tiver escolhido isso?</h3>
 <p>Em algum momento, quem estuda Espiritismo e adoece esbarra numa pergunta delicada. Se o Espírito, antes de nascer, escolhe as provas que vai enfrentar, será que eu escolhi esta doença?</p>
 <p>A pergunta merece resposta cuidadosa, porque, mal respondida, ela vira culpa.</p>
-<p>Em <em>O Livro dos Espíritos</em>, parte segunda, capítulo VI, as questões 258 e 259 tratam da escolha das provas. Em paráfrase fiel, o ensinamento é que o Espírito escolhe o <span class="pagina-marco pagina-marco-inline" data-pagina="12" id="pagina-12"><span>Página 12 de 20.</span></span>gênero das provas, o tipo geral de caminho que pode ajudá-lo a progredir, mas não escolhe nem prevê cada acontecimento de detalhe. Ele não assina uma lista com a doença, o dia, o exame e o resultado. Ele escolhe uma direção de aprendizado, dentro de um mundo onde muita coisa acontece pelo encontro das vidas, pelas causas naturais e pelas escolhas dos outros.</p>
+<p>Em <em>O Livro dos Espíritos</em>, parte segunda, capítulo VI, as questões 258 e 259 tratam da escolha das provas. Em paráfrase fiel, o ensinamento é que o Espírito escolhe o <span class="pagina-marco pagina-marco-inline" data-pagina="12" id="pagina-12" role="note" aria-label="Página 12 de 20." title="Página 12 de 20."><span aria-hidden="true">p.12</span></span>gênero das provas, o tipo geral de caminho que pode ajudá-lo a progredir, mas não escolhe nem prevê cada acontecimento de detalhe. Ele não assina uma lista com a doença, o dia, o exame e o resultado. Ele escolhe uma direção de aprendizado, dentro de um mundo onde muita coisa acontece pelo encontro das vidas, pelas causas naturais e pelas escolhas dos outros.</p>
 <p>Pense numa pessoa que decide fazer uma longa viagem de ônibus para aprender um ofício numa cidade distante. Ela escolheu a viagem e o destino geral. Não escolheu o pneu que furou, a chuva que atrasou, o passageiro difícil do banco ao lado nem a gripe que pegou no caminho. Dizer que ela escolheu a gripe seria injusto e falso.</p>
 <p>Com a doença é parecido. Mesmo para quem aceita a ideia da escolha das provas, ela nunca autoriza dizer que a pessoa pediu, conscientemente, aquela enfermidade específica, nem que ela merece o que está passando. E muito menos autoriza alguém de fora a afirmar que conhece a escolha feita por outro Espírito.</p>
 <p>Há ainda outro cuidado. Essa ideia não deve ser usada para calar a dor. Se você está sofrendo e alguém responde apenas que foi você quem escolheu, essa pessoa usou a Doutrina como pedra, e não como consolo. A Doutrina foi feita para consolar e esclarecer, nessa ordem.</p>
@@ -255,7 +255,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Isso não é fé. Isso é cobrança com nome de fé.</p>
 <p>O Espiritismo fala de fé raciocinada, fé que entende, que estuda e que não precisa fingir. Uma fé assim convive com o medo sem expulsar a pessoa do caminho. Ela permite dizer, com honestidade, que hoje está difícil acreditar, e mesmo assim tomar o remédio, ir à consulta e fazer a prece do jeito que der, nem que seja uma prece curta, cansada e sem palavras bonitas.</p>
 <p>Repare que, no capítulo XXVII, item 7, o que Deus concede sempre a quem pede com confiança é coragem, paciência e resignação, e não um atestado de desempenho espiritual. Coragem não é ausência de medo. Coragem é seguir com medo mesmo, um dia de cada vez. Paciência não é gostar da espera. É atravessar a espera sem se destruir. Resignação, como vimos, não é ficar parado. É lutar com serenidade pelo que pode ser feito.</p>
-<p>Se a doença avançar apesar do tratamento e da prece, isso não prova que a sua fé foi pequena. Corpos adoecem por causas que a medicina estuda e que nem sempre <span class="pagina-marco pagina-marco-inline" data-pagina="13" id="pagina-13"><span>Página 13 de 20.</span></span>consegue reverter, e a vida do Espírito continua além do corpo. Medir a fé pelo  resultado do exame é um erro que machuca duas vezes, uma no corpo e outra na alma.</p>
+<p>Se a doença avançar apesar do tratamento e da prece, isso não prova que a sua fé foi pequena. Corpos adoecem por causas que a medicina estuda e que nem sempre <span class="pagina-marco pagina-marco-inline" data-pagina="13" id="pagina-13" role="note" aria-label="Página 13 de 20." title="Página 13 de 20."><span aria-hidden="true">p.13</span></span>consegue reverter, e a vida do Espírito continua além do corpo. Medir a fé pelo  resultado do exame é um erro que machuca duas vezes, uma no corpo e outra na alma.</p>
 <p>A sua fé não está em julgamento. Você não precisa provar nada para merecer consolo.</p>
 <h3>Gratidão tem hora certa.</h3>
 <p>De vez em quando, alguém bem-intencionado diz a uma pessoa doente que ela deveria agradecer pela doença, porque a doença ensina, porque a doença aproxima de Deus, porque a doença é uma bênção disfarçada.</p>
@@ -268,7 +268,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p><em>O Livro dos Espíritos</em> reforça esse limite ao tratar dos males que atingem até os mais justos. A questão 924 reconhece que há males que independem da maneira de proceder da pessoa. A resposta não manda agradecer pelo mal. Ela fala de resignação, de consolação na própria consciência e de esperança de futuro melhor, ligadas a fazer o que é preciso para obtê-lo.</p>
 <p>Repare na diferença. Resignação, ali, não é gostar da doença nem chamar a dor de presente. É atravessar o que não se pode evitar hoje sem se destruir por dentro, enquanto se faz o que está ao alcance. E o que está ao alcance inclui tratamento, porque o capítulo V, item 26, coloca chamar o médico ao lado de tirar um espinho do pé, e o item 27 manda ajudar mutuamente nas provações e empregar esforços para atenuar o amargor. Quem atenuou o amargor não atrapalhou prova nenhuma. Cumpriu a Doutrina.</p>
 <p>Segundo, dor não garante crescimento. Isso também precisa de fundamento, para não virar frase solta.</p>
-<p>Em <em>O Livro dos Espíritos</em>, parte segunda, capítulo I, as questões 114 e 117 ensinam, em paráfrase, que são os próprios Espíritos que se melhoram e que o progresso <span class="pagina-marco pagina-marco-inline" data-pagina="14" id="pagina-14"><span>Página 14 de 20.</span></span>acontece mais ou menos depressa conforme o desejo de progredir e a submissão à vontade de Deus. O centro do crescimento, portanto, não é a dor sozinha. É a melhora interior, a vontade, as escolhas e o tempo.</p>
+<p>Em <em>O Livro dos Espíritos</em>, parte segunda, capítulo I, as questões 114 e 117 ensinam, em paráfrase, que são os próprios Espíritos que se melhoram e que o progresso <span class="pagina-marco pagina-marco-inline" data-pagina="14" id="pagina-14" role="note" aria-label="Página 14 de 20." title="Página 14 de 20."><span aria-hidden="true">p.14</span></span>acontece mais ou menos depressa conforme o desejo de progredir e a submissão à vontade de Deus. O centro do crescimento, portanto, não é a dor sozinha. É a melhora interior, a vontade, as escolhas e o tempo.</p>
 <p>Pense em duas pessoas com a mesma doença. Uma tem família presente, tratamento acessível, noite de sono possível e alguém que escuta sem cobrar lição. A outra está sozinha, sem dinheiro para o remédio, sem revezamento e ouvindo todo dia que precisa ser forte e agradecer. A dor pode ser parecida no corpo, mas o caminho não é o mesmo. Se uma delas, um dia, disser que aprendeu alguma coisa, esse aprendizado não nasceu da dor como cobrança. Nasceu do sustento, do cuidado, do amor recebido, das escolhas possíveis e do tempo que a vida deu para respirar.</p>
 <p>Por isso dizemos que a dor nem sempre produz crescimento. Às vezes ela só cansa, só limita, só entristece. Isso não é fracasso espiritual. É limite humano. Crescimento não se mede pela quantidade de sofrimento suportado em silêncio, e ninguém precisa virar exemplo para merecer consolo.</p>
 <p>Terceiro, gratidão não é obrigação nem prova de fé.</p>
@@ -369,7 +369,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=35">Voltar à biblioteca.</a>
+<a href="index.html?v=36">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/por-que-eu-adoeci.pdf">Baixar PDF grátis.</a>
 </div>
 </div>

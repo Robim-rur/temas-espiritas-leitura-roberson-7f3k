@@ -71,10 +71,10 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .pagina-marco span{background:#fffdf4;border:1.5px solid var(--dourado);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .capa .pagina-marco{margin:0 auto 24px;max-width:680px;color:#e5c766}
 .capa .pagina-marco span{background:rgba(247,242,223,.12);border-color:rgba(229,199,102,.8);color:#f7f2df}
-/* Marcador no meio de frase: dentro do parágrafo, sem faixa em branco separando a continuação. */
-.pagina-marco.pagina-marco-inline{display:inline-block;margin:0 .35em;font-size:.72em;vertical-align:baseline;scroll-margin-top:150px}
+/* Marcador no meio de frase: referência pequena sobrescrita, sem pílula e sem quebrar a leitura. */
+.pagina-marco.pagina-marco-inline{display:inline;margin:0 .08em 0 .18em;padding:0;border:0;background:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.58em;font-weight:800;line-height:0;letter-spacing:0;color:var(--teal2);vertical-align:super;white-space:nowrap;scroll-margin-top:150px}
 .pagina-marco.pagina-marco-inline::before,.pagina-marco.pagina-marco-inline::after{content:none}
-.pagina-marco.pagina-marco-inline span{padding:1px 8px}
+.pagina-marco.pagina-marco-inline span{padding:0;border:0;background:none;border-radius:0}
 @media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
@@ -98,7 +98,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=35">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=36">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 20.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -130,7 +130,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Imagine uma mulher no ponto de ônibus, bem cedo, com a marmita na bolsa e o celular apertado na mão.</p>
 <p>O filho dela vai fazer um exame importante. Ela já rezou em casa, rezou no banho, rezou enquanto passava o café. Agora, vendo o ônibus dobrar a esquina, ela pensa de novo no menino e diz baixinho: “Meu Deus, cuida dele.” Só isso. Não teve começo, meio e fim. Não teve palavra difícil. Não teve joelho no chão. Teve uma mãe, um medo e uma frase curta.</p>
 <p>Aquilo foi prece?</p>
-<p>Imagine agora um homem sentado na sala de espera de um hospital. A esposa está em cirurgia. Ele não é de frequentar igreja nem centro espírita. Não sabe o Pai  <span class="pagina-marco pagina-marco-inline" data-pagina="4" id="pagina-4"><span>Página 4 de 20.</span></span>Nosso inteiro sem tropeçar. Fica olhando para a porta fechada e repete por dentro:  “Por favor, que ela volte bem.” Ele nem sabe direito para quem está falando. Só sabe que precisava falar.</p>
+<p>Imagine agora um homem sentado na sala de espera de um hospital. A esposa está em cirurgia. Ele não é de frequentar igreja nem centro espírita. Não sabe o Pai  <span class="pagina-marco pagina-marco-inline" data-pagina="4" id="pagina-4" role="note" aria-label="Página 4 de 20." title="Página 4 de 20."><span aria-hidden="true">p.4</span></span>Nosso inteiro sem tropeçar. Fica olhando para a porta fechada e repete por dentro:  “Por favor, que ela volte bem.” Ele nem sabe direito para quem está falando. Só sabe que precisava falar.</p>
 <p>Aquilo foi prece?</p>
 <p>E imagine uma família que resolveu fazer o Evangelho no Lar na terça-feira, às oito da noite. Na primeira semana, a filha adolescente ficou no celular. Na segunda, o pai chegou atrasado do trabalho. Na terceira, ninguém lembrou. Na quarta, a mãe pensou em desistir, com a sensação de que tinha falhado numa tarefa espiritual e de que, por culpa dela, a casa estava sem proteção.</p>
 <p>É assim que o assunto costuma chegar. Não chega como teoria. Chega como dúvida no meio da vida.</p>
@@ -276,7 +276,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <blockquote class="citacao"><p>“Não creiais, todavia, que menos valiosa seja a adoração particular, pois que cada um pode adorar a Deus pensando nele.”
 &gt;&gt; Allan Kardec, <em>O Livro dos Espíritos</em>, parte terceira, capítulo II, questão 656.</p></blockquote>
 <p>O roteiro semanal, com leitura, comentário, prece e vibrações, é uma sugestão prática consolidada na tradição espírita brasileira. Não é um mandamento literal escrito por Kardec com dia, hora e ordem obrigatória. Saber disso liberta. A gente pode adaptar com respeito, sem medo de estar quebrando uma regra sagrada por ter encurtado a leitura numa semana de cansaço ou por ter mudado o dia por causa do plantão no trabalho.</p>
-<p>O objetivo do Evangelho no Lar não é transformar a sala num templo cheio de regras. É criar, dentro da casa real, com suas contas, suas brigas, suas crianças e <span class="pagina-marco pagina-marco-inline" data-pagina="14" id="pagina-14"><span>Página 14 de 20.</span></span>seus silêncios, um pequeno intervalo de elevação. Um tempo em que a família, ou a pessoa sozinha, para de correr, escuta um ensinamento de Jesus, conversa sobre ele com palavras próprias e eleva o pensamento em favor de si e dos outros.</p>
+<p>O objetivo do Evangelho no Lar não é transformar a sala num templo cheio de regras. É criar, dentro da casa real, com suas contas, suas brigas, suas crianças e <span class="pagina-marco pagina-marco-inline" data-pagina="14" id="pagina-14" role="note" aria-label="Página 14 de 20." title="Página 14 de 20."><span aria-hidden="true">p.14</span></span>seus silêncios, um pequeno intervalo de elevação. Um tempo em que a família, ou a pessoa sozinha, para de correr, escuta um ensinamento de Jesus, conversa sobre ele com palavras próprias e eleva o pensamento em favor de si e dos outros.</p>
 <p>Ele não é escudo que impede doença, acidente ou problema. Não é limpeza espiritual garantida. Não é ritual para prosperidade. Não é prova de que aquela casa é melhor do que a do vizinho. É um hábito de paz. E hábito de paz, repetido com sinceridade, muda o clima de uma casa do mesmo jeito que uma janela aberta muda o ar de um quarto fechado. Devagar, sem barulho e sem promessa exagerada.</p>
 <h3>Um roteiro simples, sem solenidade.</h3>
 <p>Se você quer começar, comece pequeno. Melhor quinze minutos bem feitos do que uma hora que vira peso e faz todo mundo fugir na semana seguinte.</p>
@@ -343,7 +343,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <p>Sem pressa e sem obrigação de responder tudo de uma vez, pense um pouco sobre estas perguntas. Se quiser, anote as respostas num caderno, só para você.</p>
 <ul><li>Quando você reza, você costuma mais louvar, pedir ou agradecer?</li>
 <li>Existe algum pedido que você fez com sinceridade e cuja resposta não veio do jeito que esperava?</li>
-<li><span class="pagina-marco pagina-marco-inline" data-pagina="19" id="pagina-19"><span>Página 19 de 20.</span></span>O que a sua prece tem pedido para mudar em você, e não só nos outros?</li>
+<li><span class="pagina-marco pagina-marco-inline" data-pagina="19" id="pagina-19" role="note" aria-label="Página 19 de 20." title="Página 19 de 20."><span aria-hidden="true">p.19</span></span>O que a sua prece tem pedido para mudar em você, e não só nos outros?</li>
 <li>Que providência prática você tem adiado enquanto espera uma resposta do céu?</li>
 <li>Quem mora na sua casa e como essa pessoa se sentiria diante de um Evangelho no Lar?</li>
 <li>Qual seria o dia e a hora mais possíveis para um momento curto de leitura e prece na sua casa?</li>
@@ -379,7 +379,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=35">Voltar à biblioteca.</a>
+<a href="index.html?v=36">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/e-se-eu-nao-souber-rezar.pdf">Baixar PDF grátis.</a>
 </div>
 </div>
