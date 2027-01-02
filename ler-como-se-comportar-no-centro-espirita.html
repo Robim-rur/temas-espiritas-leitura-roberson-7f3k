@@ -89,6 +89,28 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 @media (orientation:landscape) and (max-height:600px){
   .barra{display:flex;flex-wrap:wrap}
 }
+
+/* Correção foto celular deitado: barra compacta e citação visível. */
+blockquote{background:#f1e7c8;border:1px solid #d9c37a;border-left:6px solid var(--teal2);margin:.85em 0 .95em;padding:.8em .95em}
+blockquote.parafrase{border-left:6px solid var(--dourado)}
+blockquote p{margin:0}
+blockquote footer{text-align:left;margin-top:.35em}
+body.virado blockquote{margin:.85em 0 .95em;padding:.8em .95em}
+body.virado blockquote p{margin:0}
+body.virado blockquote footer{margin-top:.35em}
+body.virado .barra{flex-wrap:nowrap;gap:5px;padding:6px 8px}
+body.virado .barra a,body.virado .barra button,body.virado .barra .pagina-atual{font-size:13px;padding:7px 9px;white-space:nowrap}
+body.virado .barra .virar{flex:0 1 auto}
+body.virado .barra button{min-width:38px}
+body.virado .barra .baixar{margin-left:0}
+@media (orientation:landscape) and (max-height:600px){
+  .barra{flex-wrap:nowrap;gap:5px;padding:6px 8px}
+  .barra a,.barra button,.barra .pagina-atual{font-size:13px;padding:7px 9px;white-space:nowrap}
+  .barra .virar{flex:0 1 auto}
+  .barra button{min-width:38px}
+  .barra .baixar{margin-left:0}
+  .pagina-marco{scroll-margin-top:64px}
+}
 </style>
 </head>
 <body>
@@ -96,7 +118,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=43">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=44">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 16.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -263,7 +285,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=43">Voltar à biblioteca.</a>
+<a href="index.html?v=44">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/como-se-comportar-no-centro-espirita.pdf">Baixar PDF grátis.</a>
 </div>
 </div>
