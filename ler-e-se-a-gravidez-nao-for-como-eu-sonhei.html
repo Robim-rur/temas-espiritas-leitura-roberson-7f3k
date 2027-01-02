@@ -29,11 +29,11 @@ main h2:first-child{margin-top:0}
 main h3{font-size:1.22em;line-height:1.3;color:var(--teal2);font-weight:600;margin:1.35em 0 .55em}
 main ul{margin:0 0 1.1em 1.25em}
 main li{text-align:justify;margin-bottom:.55em}
-blockquote{margin:1.15em 0;padding:.95em 1.05em;border-radius:0 14px 14px 0;background:#fffdf4}
+blockquote{display:block;height:auto;min-height:0;max-height:none;align-self:start;justify-content:flex-start;margin:1.15em 0;padding:.95em 1.05em;border-radius:0 14px 14px 0;background:#fffdf4}
 blockquote.citacao{border-left:6px solid var(--teal2)}
 blockquote.parafrase{border-left:6px solid var(--dourado);border-top:1.5px dashed #d9c37a;border-right:1.5px dashed #d9c37a;border-bottom:1.5px dashed #d9c37a}
-blockquote p{margin-bottom:.55em;text-align:left;hyphens:none;overflow-wrap:break-word}
-blockquote footer{font-size:.86em;line-height:1.45;color:#5c6a6e;text-align:right}
+blockquote p{display:block;height:auto;min-height:0;margin:0 0 .55em;text-align:left;hyphens:none;overflow-wrap:break-word}
+blockquote footer{display:block;height:auto;min-height:0;margin:0;padding:0;font-size:.86em;line-height:1.45;color:#5c6a6e;text-align:right}
 ul.referencias{list-style:none;margin-left:0;font-size:.92em;line-height:1.55}
 ul.referencias li{margin-bottom:.8em}
 .fim{text-align:center;padding:26px 20px 40px;font-size:16px;color:#5c6a6e}
@@ -69,7 +69,7 @@ body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.
 .pagina-marco{display:block;width:0;height:0;margin:0;padding:0;border:0;overflow:hidden;scroll-margin-top:150px}
 .pagina-marco.pagina-marco-inline{display:inline;width:0;height:0;overflow:hidden;font-size:0;line-height:0;vertical-align:baseline}
 .barra .pagina-atual{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:800;font-size:15px;line-height:1.2;color:var(--teal);background:#e5c766;border:2px solid #e5c766;border-radius:999px;padding:11px 14px;white-space:nowrap}
-.capa @media (max-width:600px){
+@media (max-width:600px){
   .barra{display:grid;grid-template-columns:1.25fr auto auto 1fr;grid-template-areas:"voltar voltar pagina pagina" "virar menor maior baixar";gap:8px;padding:10px}
   .barra a,.barra button{font-size:14px;padding:10px 11px;text-align:center}
   .barra .voltar{grid-area:voltar;justify-self:start}
@@ -92,7 +92,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=41">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=42">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 18.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -218,7 +218,7 @@ body.virado .barra{display:flex;flex-wrap:wrap}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=41">Voltar à biblioteca.</a>
+<a href="index.html?v=42">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/e-se-a-gravidez-nao-for-como-eu-sonhei.pdf">Baixar PDF grátis.</a>
 </div>
 </div>
