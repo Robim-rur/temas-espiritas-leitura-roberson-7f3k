@@ -32,7 +32,7 @@ main li{text-align:justify;margin-bottom:.55em}
 blockquote{display:flow-root;position:relative;height:auto;min-height:0;max-height:none;align-self:start;justify-content:flex-start;margin:1.15em 0;padding:.95em 1.05em;border-radius:0 14px 14px 0;background:#fffdf4;text-indent:0}
 blockquote.citacao{border-left:6px solid var(--teal2)}
 blockquote.parafrase{border-left:6px solid var(--dourado);border-top:1.5px dashed #d9c37a;border-right:1.5px dashed #d9c37a;border-bottom:1.5px dashed #d9c37a}
-blockquote p{display:block;height:auto;min-height:0;margin:0 0 .55em;padding:0;text-align:left;text-indent:0;hyphens:none;overflow-wrap:break-word}
+blockquote p{display:block;height:auto;min-height:0;margin:0 0 .55em;padding:0;text-align:justify;text-align-last:left;text-indent:0;hyphens:auto;overflow-wrap:break-word}
 blockquote footer{display:block;height:auto;min-height:0;margin:0;padding:0;font-size:.86em;line-height:1.45;color:#5c6a6e;text-align:right;text-indent:0}
 ul.referencias{list-style:none;margin-left:0;font-size:.92em;line-height:1.55}
 ul.referencias li{margin-bottom:.8em}
@@ -51,7 +51,7 @@ body.virado .capa{padding:30px 28px 28px}
 body.virado .capa h1{font-size:38px}
 body.virado main{max-width:56rem;width:96%;padding:26px 34px 40px;line-height:1.6}
 body.virado blockquote{display:flow-root;margin:1.15em 0;padding:.95em 1.05em;text-indent:0}
-body.virado blockquote p{margin:0 0 .55em;padding:0;text-indent:0}
+body.virado blockquote p{margin:0 0 .55em;padding:0;text-indent:0;text-align:justify;text-align-last:left}
 body.virado blockquote footer{margin:0;padding:0;text-indent:0}
 main p,main li,main h2,main h3,.capa{position:relative}
 @media (orientation:landscape) and (max-height:600px){
@@ -96,7 +96,7 @@ blockquote.parafrase{border-left:6px solid var(--dourado)}
 blockquote p{margin:0}
 blockquote footer{text-align:left;margin-top:.35em}
 body.virado blockquote{margin:.85em 0 .95em;padding:.8em .95em}
-body.virado blockquote p{margin:0}
+body.virado blockquote p{margin:0;text-align:justify;text-align-last:left}
 body.virado blockquote footer{margin-top:.35em}
 body.virado .barra{flex-wrap:nowrap;gap:5px;padding:6px 8px}
 body.virado .barra a,body.virado .barra button,body.virado .barra .pagina-atual{font-size:13px;padding:7px 9px;white-space:nowrap}
@@ -118,7 +118,7 @@ body.virado .barra .baixar{margin-left:0}
 <div id="leitura">
 <div id="progresso"></div>
 <nav class="barra">
-<a class="voltar" href="index.html?v=44">Voltar à biblioteca.</a>
+<a class="voltar" href="index.html?v=45">Voltar à biblioteca.</a>
 <span class="pagina-atual" id="pagina-atual" title="Página atual do livro.">Página 1 de 20.</span>
 <button aria-pressed="false" class="virar" id="virar" type="button">Virar para ler deitado.</button>
 <button aria-label="Diminuir a letra." id="menor" type="button">A−</button>
@@ -313,7 +313,7 @@ body.virado .barra .baixar{margin-left:0}
 </main>
 <div class="fim">
 <p>Você chegou ao fim deste estudo.</p>
-<a href="index.html?v=44">Voltar à biblioteca.</a>
+<a href="index.html?v=45">Voltar à biblioteca.</a>
 <a class="baixar" download="" href="pdfs/por-que-a-caridade-e-tao-importante.pdf">Baixar PDF grátis.</a>
 </div>
 </div>
